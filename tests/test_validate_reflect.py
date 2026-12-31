@@ -189,3 +189,70 @@ def test_ace_playbook_guards_and_entity_rejection() -> None:
     assert statuses["r_leak_entity"].startswith("rejected_entity_leak")
     assert statuses["r_bad_ev"] == "rejected_invalid_evidence"
     assert statuses["r_too_long"] == "rejected_too_long"
+
+
+def test_reflect_normalizes_answer_word_evidence_to_grid_id(tmp_path: Path) -> None:
+    """reflect_on_round maps answer-word citations (e.g. BUMRAH) to canonical grid IDs (1A)."""
+    from xword.creator.reflect import ReflectorDeltaResponse, reflect_on_round
+    from xword.models import AttemptTrace, PersonaPlayResult, PublicEntry
+
+    cfg = load_config(Path("config.yaml"))
+    cfg.run.cache_dir = tmp_path / "cache"
+    cfg.llm.mode = "mock"
+    src = MockNewsSource()
+    corpus = DayCorpus(
+        news_date="2026-12-31",
+        source="mock",
+        articles=src.fetch_topic("2026-12-31", "sports")[:2],
+    )
+
+    def handler(task_tag: str, prompt: str, model_cls: type[BaseModel]) -> BaseModel:
+        return ReflectorDeltaResponse(
+            ops=[
+                PlaybookDeltaOp(
+                    op="add",
+                    id="cross_topic_paraphrase",
+                    rule="Favor crisp paraphrase clues when an answer sits outside a persona's specialty.",
+                    evidence=[PlaybookEvidence(round=1, word="BUMRAH", persona="Sports fan")],
+                )
+            ]
+        )
+
+    llm = LLMClient(cfg, mock_handler=handler)
+    entries = [
+        PublicEntry(id="1A", direction="across", row=1, col=1, length=6, clue="Pace ace"),
+    ]
+    traces = [
+        PersonaPlayResult(
+            persona="sports_fan",
+            words_solved=1,
+            gave_up=False,
+            final_streak=0,
+            attempts=[
+                AttemptTrace(
+                    word="1A",
+                    guess="BUMRAH",
+                    correct=True,
+                    pattern_before="______",
+                    confidence=0.9,
+                    turn=1,
+                )
+            ],
+        )
+    ]
+    pb, diff = reflect_on_round(
+        round_num=1,
+        entries=entries,
+        answers={"1A": "BUMRAH"},
+        tiers={"1A": 2},
+        traces=traces,
+        predictions_summary="sports_fan: E=5.5",
+        current_playbook=[],
+        seen_answers=set(),
+        corpus=corpus,
+        llm=llm,
+    )
+    assert len(pb) == 1
+    assert pb[0].evidence[0].word == "1A"
+    assert pb[0].evidence[0].persona == "sports_fan"
+    assert diff[0]["status"] == "applied"

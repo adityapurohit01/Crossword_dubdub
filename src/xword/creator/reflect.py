@@ -30,7 +30,8 @@ _REFLECT_SYSTEM = (
     "guess traces. Emit ONLY small, generalizable JSON delta ops ('add', 'update', 'remove') "
     "that help future puzzles land all three personas in 5-6 solved words. "
     "NEVER include specific puzzle answers, article titles, or proper-noun entity names in rules. "
-    "Keep each rule under 200 characters and cite valid evidence (round, word, persona)."
+    "Keep each rule under 200 characters. In `evidence`, set `word` to the canonical grid ID "
+    "(e.g. '1A', '3D') and `persona` to one of 'sports_fan', 'entertainment_fan', 'current_affairs_fan'."
 )
 
 
@@ -226,12 +227,24 @@ def reflect_on_round(
     )
 
     valid_words = {e.id for e in entries}
+    answer_to_id = {ans.upper(): eid for eid, ans in answers.items()}
     valid_personas = {tr.persona for tr in traces}
     forbidden_entities = extract_proper_noun_entities(corpus)
 
+    # Normalize LLM evidence citations if the model cited the answer string instead of grid ID
+    normalized_ops: list[PlaybookDeltaOp] = []
+    for op in resp.ops:
+        norm_ev = []
+        for ev in op.evidence:
+            w_key = ev.word.strip().upper()
+            mapped_w = w_key if w_key in valid_words else answer_to_id.get(w_key, ev.word)
+            p_key = ev.persona.strip().lower().replace(" ", "_")
+            norm_ev.append(ev.model_copy(update={"word": mapped_w, "persona": p_key}))
+        normalized_ops.append(op.model_copy(update={"evidence": norm_ev}))
+
     return apply_playbook_ops(
         playbook=updated_counts,
-        ops=resp.ops,
+        ops=normalized_ops,
         valid_words=valid_words,
         valid_personas=valid_personas,
         current_round=round_num,

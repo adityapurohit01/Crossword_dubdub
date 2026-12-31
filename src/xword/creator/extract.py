@@ -52,10 +52,11 @@ _EXTRACT_SYSTEM = (
 )
 
 _CLUE_SYSTEM = (
-    "You are an expert crossword clue writer. For each (answer, article), write 3 distinct "
-    "clues, each STRICTLY under 80 characters, witty where natural, one crisp idea, never "
-    "containing the answer or its root stem, and avoiding dry date/number trivia:\n"
-    "- tier1 (Plain): Directly points to the headline story plainly.\n"
+    "You are an expert newspaper crossword editor. For each (answer, article), write 3 distinct "
+    "crossword clues, each STRICTLY under 80 characters. Write crisp, playful, evocative "
+    "crossword-style clues (noun or verb phrases, NO full-sentence news summaries ending in a "
+    "period, NO dry month/date trivia, and never containing the answer or its root stem):\n"
+    "- tier1 (Plain): Directly points to the headline story cleanly.\n"
     "- tier2 (Paraphrase): Paraphrases the story without using headline names or headline triggers.\n"
     "- tier3 (Oblique / Body-Specific): Hinges on a specific, fair, unique detail found ONLY in "
     "the article body (absent from the headline).\n"
@@ -182,7 +183,7 @@ def extract_and_draft_candidates(
             art = article_map[c_item.article_id]
             clues: dict[int, str] = {}
             for tier_idx, raw_clue in ((1, c_item.tier1), (2, c_item.tier2), (3, c_item.tier3)):
-                txt = " ".join(raw_clue.strip().split())
+                txt = " ".join(raw_clue.strip().split()).rstrip(".")
                 if txt and len(txt) <= max_clue_chars and not clue_contains_answer(ans, txt):
                     clues[tier_idx] = txt
             if clues:

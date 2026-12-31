@@ -259,7 +259,12 @@ class LLMClient:
                 last_err = exc
                 if attempt >= self.config.llm.max_retries:
                     break
-                delay = self.config.llm.backoff_base_seconds * (2**attempt)
+                delay = min(20.0, self.config.llm.backoff_base_seconds * (2**attempt))
+                print(
+                    f"[LLM retry {attempt + 1}/{self.config.llm.max_retries}] "
+                    f"{provider}/{model} ({task_tag}): {type(exc).__name__}; sleeping {delay:.1f}s",
+                    flush=True,
+                )
                 time.sleep(delay)
 
         raise RuntimeError(
@@ -288,26 +293,31 @@ class LLMClient:
                 api_key=api_key,
                 http_options={"timeout": 60_000},
             )
-            interaction = client.interactions.create(
-                model=model,
-                input=prompt,
-                system_instruction=system_instruction,
-                generation_config={
-                    "temperature": temperature,
-                    "max_output_tokens": max_output_tokens,
-                },
-                response_format={
-                    "type": "text",
-                    "mime_type": "application/json",
-                    "schema": schema,
-                },
-                store=False,
-            )
-            usage = getattr(interaction, "usage", None)
-            in_tok = int(getattr(usage, "total_input_tokens", 0) or 0)
-            out_tok = int(getattr(usage, "total_output_tokens", 0) or 0)
-            text = interaction.output_text or ""
-            return text, in_tok, out_tok
+            try:
+                interaction = client.interactions.create(
+                    model=model,
+                    input=prompt,
+                    system_instruction=system_instruction,
+                    generation_config={
+                        "temperature": temperature,
+                        "max_output_tokens": max_output_tokens,
+                    },
+                    response_format={
+                        "type": "text",
+                        "mime_type": "application/json",
+                        "schema": schema,
+                    },
+                    store=False,
+                )
+                usage = getattr(interaction, "usage", None)
+                in_tok = int(getattr(usage, "total_input_tokens", 0) or 0)
+                out_tok = int(getattr(usage, "total_output_tokens", 0) or 0)
+                text = interaction.output_text or ""
+                return text, in_tok, out_tok
+            finally:
+                close_fn = getattr(client, "close", None)
+                if callable(close_fn):
+                    close_fn()
 
         if provider == "anthropic":
             import anthropic

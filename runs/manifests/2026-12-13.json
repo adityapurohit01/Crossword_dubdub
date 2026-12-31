@@ -1,0 +1,227 @@
+{
+  "news_date": "2026-12-13",
+  "source": "indian_express_archive",
+  "articles": [
+    {
+      "id": "0239aa407b0f",
+      "topic": "sports",
+      "title": "Watch: Virat Kohli recreates ‘let the bat do the talking’ celebration after century",
+      "url": "https://indianexpress.com/article/sports/cricket/watch-virat-kohli-recreates-let-the-bat-do-the-talking-celebration-after-century-11004039/",
+      "published_date": "2026-12-13",
+      "body_sha256": "7ae0a78245969221bbfeb965e3630e05cc78949eda1d19f6307545133dc3c7a4"
+    },
+    {
+      "id": "15270bb45806",
+      "topic": "sports",
+      "title": "Vintage Rohit-Kohli show leaves Lankans awestruck, crowd wanting more",
+      "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-virat-kohli-vintage-show-india-sri-lanka-1st-odi-11004152/",
+      "published_date": "2026-12-13",
+      "body_sha256": "b42fdc7b2124cb9cc0441027998c777137111950f803fee43fcf178f1700bb83"
+    },
+    {
+      "id": "17e944bddb9b",
+      "topic": "sports",
+      "title": "Kusal Mendis and Pavan Rathnayake spoil Rohit Sharma-Virat Kohli’s day out",
+      "url": "https://indianexpress.com/article/sports/cricket/kusal-mendis-pavan-rathnayake-hundreds-sri-lanka-defeat-india-11004260/",
+      "published_date": "2026-12-13",
+      "body_sha256": "aac7d93fafdd2f5f9e2af02588bd7b5afac6f46936023d30f008afae13013cc9"
+    },
+    {
+      "id": "1c84925d8952",
+      "topic": "sports",
+      "title": "IPL Auction: With Mitchell Marsh pulling out, LSG’s plans hit",
+      "url": "https://indianexpress.com/article/sports/cricket/ipl-auction-lucknow-super-giants-lsg-purse-target-players-list-11003591/",
+      "published_date": "2026-12-13",
+      "body_sha256": "3c53821940c7c8b8850b8dd5611cf6fd3e8ff866da12433640a6dd08b99293e0"
+    },
+    {
+      "id": "1d421f7877da",
+      "topic": "sports",
+      "title": "India vs Sri Lanka highlights, 1st ODI: Mendis, Rathnayake inspire SL to 6-wicket win",
+      "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-live-score-1st-odi-rohit-sharma-virat-kohli-visakhapatnam-11003646/",
+      "published_date": "2026-12-13",
+      "body_sha256": "d330d1afec38abf84cf995596452cad06a3e5e69e3e7db8c639012cf833899b4"
+    },
+    {
+      "id": "28c57a0208aa",
+      "topic": "sports",
+      "title": "After Gambhir’s tirade against commentators, BCCI issues diktat: stick to cricket",
+      "url": "https://indianexpress.com/article/sports/cricket/bcci-issues-diktat-stick-to-cricket-gautam-gambhir-tirade-pc-11004098/",
+      "published_date": "2026-12-13",
+      "body_sha256": "b61786fc95074492ab1a4c1cff2fee1623ef7ce5376c02b5766ada4d4c71150d"
+    },
+    {
+      "id": "34d24e2be87a",
+      "topic": "sports",
+      "title": "What Mitchell Marsh’s IPL retirement means for LSG and the league",
+      "url": "https://indianexpress.com/article/sports/cricket/mitchell-marsh-ipl-retirement-lucknow-super-giants-lsg-ipl-psl-11003675/",
+      "published_date": "2026-12-13",
+      "body_sha256": "69867a4d2282241813695d70e2df2be5cdf87b36c828602548279764b4d91d3b"
+    },
+    {
+      "id": "39c7b93e55eb",
+      "topic": "sports",
+      "title": "Virat Kohli hits 56th hundred, breaks Tendulkar’s List A century records in SL ODI",
+      "url": "https://indianexpress.com/article/sports/cricket/virat-kohli-ind-vs-sl-56th-hundred-breaks-tendulkar-list-a-records-11003913/",
+      "published_date": "2026-12-13",
+      "body_sha256": "2267d9f08b25d302cf9ff3e397dc214841e7487a35a86561003cf3dc09aaef7a"
+    },
+    {
+      "id": "60fc0383a8e5",
+      "topic": "sports",
+      "title": "Why Ishan Kishan over Shreyas Iyer in ODI XI is ideal for India",
+      "url": "https://indianexpress.com/article/sports/cricket/why-ishan-kishan-over-shreyas-iyer-ideal-india-odi-xi-2027-world-cup-11003808/",
+      "published_date": "2026-12-13",
+      "body_sha256": "69502b7d77b89752283ab78c0f76fc70215a72d18a950b03e7288c259de29dc8"
+    },
+    {
+      "id": "1180db3655f0",
+      "topic": "entertainment",
+      "title": "Not Guru Randhawa, but his body double crash-landed during jetpack stunt at Delhi concert",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/guru-randhawa-crash-lands-on-stage-jetpack-stunt-delhi-concert-11003531/",
+      "published_date": "2026-12-13",
+      "body_sha256": "a96cceadb6d11669ee6e1779693a9c14ca5869d14ace6448b615edb38a2f1203"
+    },
+    {
+      "id": "17f2e98ca027",
+      "topic": "entertainment",
+      "title": "Angelina Jolie attends Time100 Next India Gala with Nayanthara, Alia Bhatt, Aryan Khan. Watch",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/angelina-jolie-time100-next-india-gala-nita-ambani-alia-bhatt-aryan-khan-11003465/",
+      "published_date": "2026-12-13",
+      "body_sha256": "abcc2bd56244058afdc7514a307d9441db8f0219971b18673b1bc00aa306ea0d"
+    },
+    {
+      "id": "20f79c92f1eb",
+      "topic": "entertainment",
+      "title": "‘They eat into India’: Netizens feel Guru Randhwa ‘cooked’ Diljit Dosanjh at his concert",
+      "url": "https://indianexpress.com/article/entertainment/music/theyguru-randhwa-cooked-diljit-dosanjh-us-citizenship-eat-into-india-watch-11003702/",
+      "published_date": "2026-12-13",
+      "body_sha256": "1a004ad886309a153cea6a1ec8e815a0570303a0fcccc0e48a5d54fa91889987"
+    },
+    {
+      "id": "344207c0e7f7",
+      "topic": "entertainment",
+      "title": "Salman Khan admits Maatrubhumi fell short commercially: ‘Film was not appreciated’",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-admits-maatrubhumi-fell-short-commercially-film-was-not-appreciated-11003551/",
+      "published_date": "2026-12-13",
+      "body_sha256": "92fdbcc0ee62c5b70e670a15aee1b0d35ccb5660af36d5768aa899bf996b3ea2"
+    },
+    {
+      "id": "5ba7ef6a87bd",
+      "topic": "entertainment",
+      "title": "Ha Jung Woo and Cha Jung Won tie the knot; Yoo Jae Suk, Park Chan Wook attend wedding",
+      "url": "https://indianexpress.com/article/entertainment/korean/ha-jung-woo-and-cha-jung-won-tie-the-knot-yoo-jae-suk-park-chan-wook-attend-wedding-11003930/",
+      "published_date": "2026-12-13",
+      "body_sha256": "5e3bbfee8e6da81910e21f92870d0d551562521f09bfed0f08c08ab937d0bc1b"
+    },
+    {
+      "id": "62e19312cc12",
+      "topic": "entertainment",
+      "title": "Avengers Doomsday advance booking: Marvel film crosses Rs 190 crore in India pre-sales",
+      "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-advance-booking-marvel-film-crosses-rs-190-crore-in-india-pre-sales-11003966/",
+      "published_date": "2026-12-13",
+      "body_sha256": "5029915603d660c737373caa53ccbbe528be86fd60e6212fa971def69999932c"
+    },
+    {
+      "id": "84c68cd49505",
+      "topic": "entertainment",
+      "title": "Leo Thaddeus’ Chevittorma competes with Padayaatra at IFFK 2026: The story behind his pivot",
+      "url": "https://indianexpress.com/article/entertainment/malayalam/leo-thaddeus-chevittorma-interview-padayaatra-iffk-2026-story-behind-pivot-11003457/",
+      "published_date": "2026-12-13",
+      "body_sha256": "101aa10b56ec97fdeda22f2d1d495f20c83f896f22546e72634b6a6c117b0af4"
+    },
+    {
+      "id": "a00fe417a4c3",
+      "topic": "entertainment",
+      "title": "Kanika Mann gets evicted from Bigg Boss 20; Salman Khan calls her ‘manipulative, conniving’",
+      "url": "https://indianexpress.com/article/entertainment/television/kanika-mann-gets-evicted-from-bigg-boss-20-salman-khan-calls-her-manipulative-conniving-11003729/",
+      "published_date": "2026-12-13",
+      "body_sha256": "d5fbd1c80e3f85cd2b8d5a3bc662579ffd17acc76abcc2a23e02f03c2661471a"
+    },
+    {
+      "id": "ae84c1785a9a",
+      "topic": "entertainment",
+      "title": "Adoor Gopalakrishnan calls IFFK delegates ‘street crowd’ over applause for Mammootty",
+      "url": "https://indianexpress.com/article/entertainment/malayalam/adoor-gopalakrishnan-calls-iffk-delegates-street-crowd-over-applause-for-mammootty-11003639/",
+      "published_date": "2026-12-13",
+      "body_sha256": "5fb8dd5f0c0b59d3a15db8a239ed5fc531f504d9e4753b6fe36cd32bb24e7c58"
+    },
+    {
+      "id": "1e2d39373374",
+      "topic": "current_affairs",
+      "title": "‘Follow IBM’s lead’: JD Vance praises CEO Arvind Krishna over H-1B visa move, urges US firms to hire Americans",
+      "url": "https://indianexpress.com/article/world/jd-vance-praises-ibm-arvind-krishna-h1b-visa-hire-americans-indian-workers-green-cards-11003522/",
+      "published_date": "2026-12-13",
+      "body_sha256": "4b5a1b57f7639d963c671294259084326b258f05ac2d7c48008047b4f5d4240b"
+    },
+    {
+      "id": "350121e88d14",
+      "topic": "current_affairs",
+      "title": "OpenAI will not reveal hardware device in 2026 as planned: Report",
+      "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-will-not-reveal-hardware-device-in-2026-as-planned-report-11003430/",
+      "published_date": "2026-12-13",
+      "body_sha256": "efbf9899f0245bd32e4362f083929878fedb7d2ece8852cf5d2d580cbbc0ddcd"
+    },
+    {
+      "id": "3d12e76bed52",
+      "topic": "current_affairs",
+      "title": "November shatters temperature records globally",
+      "url": "https://indianexpress.com/article/india/november-global-temperature-record-2-degrees-celsius-india-second-warmest-imd-el-nino-11004182/",
+      "published_date": "2026-12-13",
+      "body_sha256": "894716f0e0cf3a0ac5cbf73aacb86fd75f3fd8252963b72fa088fbd50ab92c47"
+    },
+    {
+      "id": "3e48677a7414",
+      "topic": "current_affairs",
+      "title": "Walking pad, A4-sized tablet and light business laptop: 3 devices tested for indoor life",
+      "url": "https://indianexpress.com/article/technology/gadgets/walking-pad-a4-sized-tablet-and-light-business-laptop-3-devices-tested-for-indoor-life-11003909/",
+      "published_date": "2026-12-13",
+      "body_sha256": "6cfff18631d95c3f7e7c8d27d5ac5d58f722be96bd37ece5477f18a8baa19e34"
+    },
+    {
+      "id": "4a30714f3e3b",
+      "topic": "current_affairs",
+      "title": "US to require export licenses for quantum-related tech amid encryption fears",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/us-to-require-export-licenses-for-quantum-related-tech-amid-encryption-fears-11003436/",
+      "published_date": "2026-12-13",
+      "body_sha256": "d3864043249739e4f62cf0e03c5da27638f36aefe231e12cc805a0434d0c8211"
+    },
+    {
+      "id": "5e92e6cb6f39",
+      "topic": "current_affairs",
+      "title": "Suvendu Adhikari dares Mamata Banerjee to prove home not on port land",
+      "url": "https://indianexpress.com/article/india/will-withdraw-port-trust-land-claim-if-mamata-banerjee-kalighat-house-papers-predate-2011-suvendu-adhikari-11004235/",
+      "published_date": "2026-12-13",
+      "body_sha256": "7f8dff13ffd0cc51fe34754bac63eddc98e9ed18b10849c3833327048cb54e30"
+    },
+    {
+      "id": "78aa96a072f8",
+      "topic": "current_affairs",
+      "title": "VHP seeks equal autonomy for minority, non-minority educational institutions",
+      "url": "https://indianexpress.com/article/india/vhp-seeks-equal-autonomy-for-minority-non-minority-educational-institutions-11004256/",
+      "published_date": "2026-12-13",
+      "body_sha256": "542f0e8c8a1de4825c3395919b13ec33c394ed4cd150d49fef229b51ed07e193"
+    },
+    {
+      "id": "81b08aa2eb41",
+      "topic": "current_affairs",
+      "title": "‘I am a Tamil, not by birth, but by death’: Rahul Gandhi’s emotional appeal",
+      "url": "https://indianexpress.com/article/india/rahul-gandhi-tamil-father-blood-dmk-delimitation-betrayal-mk-stalin-scratched-record-rajiv-gandhi-11004231/",
+      "published_date": "2026-12-13",
+      "body_sha256": "4816d46ecbfdd28439603a46e2e9bb9d262894214e47513e2b20540a55cbcf28"
+    },
+    {
+      "id": "abb66867b68c",
+      "topic": "current_affairs",
+      "title": "Video: Entire US police department quits after officer tases 70-year-old woman",
+      "url": "https://indianexpress.com/article/world/us-news/video-us-oklahoma-police-department-resigns-officer-tases-70-year-old-woman-11004208/",
+      "published_date": "2026-12-13",
+      "body_sha256": "525020734de63edcebda372b5384920a43ebf3b818a79879c30288fc6fc72daa"
+    }
+  ],
+  "dropped_counts": {
+    "safety_violent_crime": 5,
+    "safety_deaths": 2
+  },
+  "manifest_sha256": "7045a09e0bf0478cd396696ed0123d796abe7ccc163e756910995126d8fb5a62"
+}

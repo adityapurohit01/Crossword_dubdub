@@ -1,0 +1,16 @@
+{
+  "puzzle-validator": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python scripts/validate_outputs_hook.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

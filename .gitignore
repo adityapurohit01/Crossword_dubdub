@@ -1,0 +1,25 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Raw news article bodies (NEVER commit full bodies)
+data/
+
+# Local LLM response cache
+.cache/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.tmp

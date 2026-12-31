@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "dev-2026-12-19",
+  "news_date": "2026-12-19",
+  "grid": [
+    "######F##",
+    "METR##L##",
+    "O##ABRAM#",
+    "M##M##M##",
+    "OURA#####",
+    "A##YUVRAJ",
+    "###A#####",
+    "#GANGULY#",
+    "###A#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "FLAM",
+      "clue": "Startup whose founders built Goa's new AI citizen help kiosk",
+      "topic": "current_affairs",
+      "source": {
+        "title": "No more queues: Goa CM Pramod Sawant launches AI citizen help kiosk on Goa Liberation Day",
+        "url": "https://indianexpress.com/article/business/sponsored-business/no-more-queues-goa-cm-pramod-sawant-launches-ai-citizen-help-kiosk-on-goa-liberation-day-11012829/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "METR",
+      "clue": "Safety evaluation group measuring the alignment of advanced frontier models",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018AI is going too fast\u2019: Google researcher quits, warns safety research is falling behind",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/ai-is-going-too-fast-google-researcher-quits-warns-safety-research-is-falling-behind-11012574/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "MOMOA",
+      "clue": "Aquaman star featured in the supporting credits of the sci-fi franchise",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune 3 box office day 1: Denis Villeneuve\u2019s film disappears in Avengers Doomsday\u2019s storm",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/dune-3-box-office-collection-day-1-rs-12-crore-in-india-timothee-chalamet-zendaya-11012315/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "RAMAYANA",
+      "clue": "Nitesh Tiwari shares epic sequel update revealing emotional bits are done",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nitesh Tiwari shares update on Ramayana Part 2: \u2018Shot some emotional bits, action left\u2019",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/nitesh-tiwari-update-ramayana-part-2-shot-some-emotional-bits-action-left-11012354/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "ABRAM",
+      "clue": "Celebrity offspring playing the mandolin and acting out classic movie scenes",
+      "topic": "entertainment",
+      "source": {
+        "title": "AbRam turns Raj from DDLJ at school annual day, Shah Rukh Khan dances with students. Watch",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/abram-turns-raj-from-ddlj-at-school-annual-day-shah-rukh-khan-dances-with-students-watch-11012804/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "OURA",
+      "clue": "Device maker whose ring battery surprisingly lasts over a week on one charge",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oura Ring 5 review: What a ring taught me about my sleep debt",
+        "url": "https://indianexpress.com/article/technology/tech-reviews/oura-ring-5-review-battery-life-sleep-readiness-price-india-11012382/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "YUVRAJ",
+      "clue": "Former India star who had a key pre-match chat with teenager Sooryavanshi.",
+      "topic": "sports",
+      "source": {
+        "title": "What is Wasim Akram\u2019s advice to coach Sooryavanshi: \u2018Not change the way\u2026\u2019",
+        "url": "https://indianexpress.com/article/sports/cricket/what-is-wasim-akrams-advice-to-coaching-sooryavanshi-not-change-the-way-11012376/",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "GANGULY",
+      "clue": "Former leader who hit five hundreds in the year 2000.",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill slams 12th ODI century, continues stellar record in Ahmedabad",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-12th-odi-century-record-ahmedabad-india-sri-lanka-11013003/",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5A",
+          "guess": "OURA"
+        },
+        {
+          "word": "6A",
+          "guess": "YUVRAJ"
+        },
+        {
+          "word": "7A",
+          "guess": "GANGULY"
+        },
+        {
+          "word": "2D",
+          "guess": "MAMOA"
+        },
+        {
+          "word": "4A",
+          "guess": "ABRAM"
+        },
+        {
+          "word": "2A",
+          "guess": "PEER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MOMOA"
+        },
+        {
+          "word": "4A",
+          "guess": "ABRAM"
+        },
+        {
+          "word": "3D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5A",
+          "guess": "OURA"
+        },
+        {
+          "word": "6A",
+          "guess": "YUVRAJ"
+        },
+        {
+          "word": "2A",
+          "guess": "METR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FLAM"
+        },
+        {
+          "word": "2A",
+          "guess": "METR"
+        },
+        {
+          "word": "3D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "4A",
+          "guess": "ABRAM"
+        },
+        {
+          "word": "5A",
+          "guess": "OURA"
+        },
+        {
+          "word": "2D",
+          "guess": "MOMOA"
+        },
+        {
+          "word": "7A",
+          "guess": "GANGULY"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+[
+  {
+    "persona": "sports_fan",
+    "words_solved": 5,
+    "gave_up": false,
+    "final_streak": 2,
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": "RAMAYANA",
+        "correct": true,
+        "pattern_before": "________",
+        "candidates": [
+          {
+            "guess": "RAMAYANA",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 1
+      },
+      {
+        "word": "5A",
+        "guess": "OURA",
+        "correct": true,
+        "pattern_before": "___A",
+        "candidates": [
+          {
+            "guess": "OURA",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 2
+      },
+      {
+        "word": "6A",
+        "guess": "YUVRAJ",
+        "correct": true,
+        "pattern_before": "Y_____",
+        "candidates": [
+          {
+            "guess": "YUVRAJ",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 3
+      },
+      {
+        "word": "7A",
+        "guess": "GANGULY",
+        "correct": true,
+        "pattern_before": "__N____",
+        "candidates": [
+          {
+            "guess": "GANGULY",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 4
+      },
+      {
+        "word": "2D",
+        "guess": "MAMOA",
+        "correct": false,
+        "pattern_before": "___O_",
+        "candidates": [
+          {
+            "guess": "MAMOA",
+            "confidence": 0.95
+          },
+          {
+            "guess": "JASON",
+            "confidence": 0.05
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 5
+      },
+      {
+        "word": "4A",
+        "guess": "ABRAM",
+        "correct": true,
+        "pattern_before": "A____",
+        "candidates": [
+          {
+            "guess": "ABRAM",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 6
+      },
+      {
+        "word": "2A",
+        "guess": "PEER",
+        "correct": false,
+        "pattern_before": "___R",
+        "candidates": [
+          {
+            "guess": "PEER",
+            "confidence": 0.1
+          }
+        ],
+        "confidence": 0.1,
+        "turn": 7
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "__A_",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "entertainment_fan",
+    "words_solved": 6,
+    "gave_up": false,
+    "final_streak": 2,
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "MOMOA",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "MOMOA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "4A",
+        "guess": "ABRAM",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "ABRAM",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "3D",
+        "guess": "RAMAYANA",
+        "correct": true,
+        "pattern_before": "_A______",
+        "candidates": [
+          {
+            "guess": "RAMAYANA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 3
+      },
+      {
+        "word": "5A",
+        "guess": "OURA",
+        "correct": true,
+        "pattern_before": "O__A",
+        "candidates": [
+          {
+            "guess": "OURA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "6A",
+        "guess": "YUVRAJ",
+        "correct": true,
+        "pattern_before": "Y_____",
+        "candidates": [
+          {
+            "guess": "YUVRAJ",
+            "confidence": 0.6
+          }
+        ],
+        "confidence": 0.6,
+        "turn": 5
+      },
+      {
+        "word": "2A",
+        "guess": "METR",
+        "correct": true,
+        "pattern_before": "M__R",
+        "candidates": [
+          {
+            "guess": "METR",
+            "confidence": 0.3
+          },
+          {
+            "guess": "MLAR",
+            "confidence": 0.2
+          }
+        ],
+        "confidence": 0.3,
+        "turn": 6
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "__A_",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 7
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "__N____",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "current_affairs_fan",
+    "words_solved": 7,
+    "gave_up": false,
+    "final_streak": 1,
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "FLAM",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "FLAM",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "2A",
+        "guess": "METR",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "METR",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "3D",
+        "guess": "RAMAYANA",
+        "correct": true,
+        "pattern_before": "R_______",
+        "candidates": [
+          {
+            "guess": "RAMAYANA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 3
+      },
+      {
+        "word": "4A",
+        "guess": "ABRAM",
+        "correct": true,
+        "pattern_before": "A__A_",
+        "candidates": [
+          {
+            "guess": "ABRAM",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "5A",
+        "guess": "OURA",
+        "correct": true,
+        "pattern_before": "___A",
+        "candidates": [
+          {
+            "guess": "OURA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 5
+      },
+      {
+        "word": "2D",
+        "guess": "MOMOA",
+        "correct": true,
+        "pattern_before": "M__O_",
+        "candidates": [
+          {
+            "guess": "MOMOA",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 6
+      },
+      {
+        "word": "7A",
+        "guess": "GANGULY",
+        "correct": true,
+        "pattern_before": "__N____",
+        "candidates": [
+          {
+            "guess": "GANGULY",
+            "confidence": 0.4
+          }
+        ],
+        "confidence": 0.4,
+        "turn": 7
+      },
+      {
+        "word": "6A",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "Y_____",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  }
+]

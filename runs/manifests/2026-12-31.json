@@ -1,0 +1,229 @@
+{
+  "news_date": "2026-12-31",
+  "source": "indian_rss",
+  "articles": [
+    {
+      "id": "2b651f7dafc1",
+      "topic": "sports",
+      "title": "Arbiters for World Blitz under fire after allowing incorrect draw claim against Bodhana",
+      "url": "https://indianexpress.com/article/sports/chess/world-blitz-arbiters-under-fire-bodhana-sivanandan-zhu-jiner-11027780/",
+      "published_date": "2026-12-31",
+      "body_sha256": "9aa0928db6e006ab5f12a35c5a5c4beb47175e6e7bb3ac5f555e43e957c5d64f"
+    },
+    {
+      "id": "31a88b65408c",
+      "topic": "sports",
+      "title": "When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi",
+      "url": "https://www.thehindu.com/sport/when-federations-comply-with-the-act-most-of-the-problems-will-be-resolved-nsb-chairman-chaturvedi/article71874152.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "22d8beb777e831068bb6bdbc2c5d5570981e2b8cd89fb26f72fe3c1fa762362d"
+    },
+    {
+      "id": "3a69ab80054f",
+      "topic": "sports",
+      "title": "Bodhana Sivanandan, 11, defeats 4 world champs to claim World Blitz silver",
+      "url": "https://indianexpress.com/article/sports/chess/bodhana-sivanandan11-defeats-4-world-champs-to-claim-world-blitz-silver-11027492/",
+      "published_date": "2026-12-31",
+      "body_sha256": "e1d8e50017d2aefcfc12a60a3c730452bdab6813d4debf3d29bf09a7501da93a"
+    },
+    {
+      "id": "5789b82b41e1",
+      "topic": "sports",
+      "title": "After controversy in semis, Magnus Carlsen claims 10th World Blitz title",
+      "url": "https://indianexpress.com/article/sports/chess/controversy-magnus-carlsen-10th-world-blitz-championship-11027524/",
+      "published_date": "2026-12-31",
+      "body_sha256": "13e005cf2d2a588717daa019710b6563280f86fc1b994a8b18f72cdf3d849aca"
+    },
+    {
+      "id": "663262e2a1f7",
+      "topic": "sports",
+      "title": "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
+      "url": "https://www.thehindu.com/sport/cricket/final-hurrah-at-home-for-roko/article71874109.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "157a4fa0c43aeabb00114a37fea0f4b3a52cc244c1b8e4f8ade75c2ca49ca031"
+    },
+    {
+      "id": "8b9ad712000d",
+      "topic": "sports",
+      "title": "Australia head coach McDonald stresses he needs Smith, Lyon on India tour",
+      "url": "https://indianexpress.com/article/sports/cricket/steve-smith-nathan-lyon-india-vs-australia-bgt-2027-plans-11027845/",
+      "published_date": "2026-12-31",
+      "body_sha256": "c3f8b6234ef07db42bba6ca189b28c5f5212ba4115dcf744105312d86c414f78"
+    },
+    {
+      "id": "97c991266018",
+      "topic": "sports",
+      "title": "New Zealand great Kane Williamson knighted for services to cricket",
+      "url": "https://www.thehindu.com/sport/cricket/new-zealand-great-kane-williamson-knighted-for-services-to-cricket/article71875258.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "391759d3d63989ca22c95d47b1295dc48bf56a9630c18faa7ff479b2b5aa5315"
+    },
+    {
+      "id": "a7376d4c9ca9",
+      "topic": "sports",
+      "title": "Ind vs SA T20I: Will regret not converting the start, says Smriti Mandhana",
+      "url": "https://www.thehindu.com/sport/cricket/ind-vs-sa-t20i-will-regret-not-converting-the-start-says-smriti-mandhana/article71874168.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "ae0b072da7008e4308317f73498243d1c8fe2b7b74f53edf50b2fec1ba53da55"
+    },
+    {
+      "id": "c5cc6f5738f0",
+      "topic": "sports",
+      "title": "South Africa crush India by 7 wickets to take women’s T20I series 2-1",
+      "url": "https://www.thehindu.com/sport/cricket/south-africa-crush-india-by-7-wickets-to-take-womens-t20i-series-2-1/article71874115.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "98bcf042f246a10628d8f042906dec04bc9362b9ab21a0d5ecf6350fa16dc6b8"
+    },
+    {
+      "id": "249c0fe8e062",
+      "topic": "entertainment",
+      "title": "Nigerian singer Seyi Vibez issues statement after 3 people die at his concert in Lagos",
+      "url": "https://indianexpress.com/article/entertainment/music/nigerian-singer-seyi-vibez-statement-after-3-people-die-at-lagos-concert-11027816/",
+      "published_date": "2026-12-31",
+      "body_sha256": "ff8781029714a3ef5b35c7b055cd83477a0d0ac91e5b8477e6e67dd5b4d3c7d1"
+    },
+    {
+      "id": "4bed69c0e173",
+      "topic": "entertainment",
+      "title": "Kim Seon-ho interview: On ‘Can This Love Be Translated?’ and all things romance",
+      "url": "https://www.thehindu.com/entertainment/movies/kim-seon-ho-interview-can-this-love-be-translated-go-youn-jung-yoo-young-eun-netflix-kdrama/article70564852.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "20d306792817d787557e2fab04454182bca1a290674bf0a0b21ff590e8b67f5f"
+    },
+    {
+      "id": "53f92f2c7d81",
+      "topic": "entertainment",
+      "title": "Mahira Khan ‘rejected’ India offers after Raees ban, calls Pakistani actors ‘soft targets’",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/mahira-khan-rejected-india-offers-after-raees-ban-calls-pakistani-actors-soft-targets-11027795/",
+      "published_date": "2026-12-31",
+      "body_sha256": "dbe341545c367324f66b5586e90cc3e9f6b2efff9d437d0d82d6bfb138bfb1a5"
+    },
+    {
+      "id": "5ea3b2667846",
+      "topic": "entertainment",
+      "title": "Dinesh Shailendra’s wife says ‘not a single rupee’ has come from Salman Khan for husband’s treatment",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/dinesh-shailendras-wife-says-not-a-single-rupee-has-come-from-salman-khan-for-husbands-treatment-11027882/",
+      "published_date": "2026-12-31",
+      "body_sha256": "2141a3bc3415d13279366de014b43eba0cd36b57dc4059a79ca0cdc140a07619"
+    },
+    {
+      "id": "641f7cf1b436",
+      "topic": "entertainment",
+      "title": "Kangana Ranaut calls Karan Johar ‘sore loser’; says he was ‘rattled’ after ‘movie mafia’ remark",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/kangana-ranaut-karan-johar-koffee-with-karan-nepotism-movie-mafia-fake-story-sore-loser-helpless-rattled-11027748/",
+      "published_date": "2026-12-31",
+      "body_sha256": "8d41354c75524d24a790f73023ac1647e13deaef82d225a082be48a5f69740d9"
+    },
+    {
+      "id": "8b9dc1948a45",
+      "topic": "entertainment",
+      "title": "Werwulf’s India release in trouble as CBFC refuses certification over graphic content: report",
+      "url": "https://indianexpress.com/article/entertainment/hollywood/werwulfs-india-release-in-trouble-as-cbfc-refuses-certification-over-graphic-content-report-11027891/",
+      "published_date": "2026-12-31",
+      "body_sha256": "a1dd1d0c594a90c4f431a26916005d897d043e2cbd77e2c519b339ec6bf7977a"
+    },
+    {
+      "id": "aed11f5fb3b8",
+      "topic": "entertainment",
+      "title": "A multi-media art exhibition in Thiruvananthapuram, where structures are shelters and cages",
+      "url": "https://www.thehindu.com/entertainment/art/a-art-exhibition-in-thiruvananthapuram-egg-nest-house-country-universe/article71872145.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "8e213abff69fce2ea8aacf5e01aa578d85223b694ba8c2c2f005a4c7cd994016"
+    },
+    {
+      "id": "b42ad883aa95",
+      "topic": "entertainment",
+      "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
+      "url": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "75e5ede04ed0790cc6f69904b2e6ea5ce3e5b4c6406a53dd720ed39c7075858b"
+    },
+    {
+      "id": "b995194e572e",
+      "topic": "entertainment",
+      "title": "Anup Jalota defends Neetu Kapoor for attending Dubai event with Pak celebs: ‘Let them enjoy music’",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/neetu-kapoor-dubai-event-pakistani-actor-humayun-saeed-anup-jalota-defends-11027754/",
+      "published_date": "2026-12-31",
+      "body_sha256": "5a82c56269d863dd75f2895773c2846c5e120b16883b2ccda2daa245423fc4cd"
+    },
+    {
+      "id": "02d07f4cddae",
+      "topic": "current_affairs",
+      "title": "Maharashtra FDA suspends licences of 39 food establishments; Burger King, Zepto, Blinkit outlets among those facing action in Mumbai",
+      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-suspends-licences-of-39-food-establishments-burger-king-zepto-blinkit-outlets-among-those-facing-action-in-mumbai/article71875560.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "d38e75a750c932f165fdcc7015b2bab2da8942578b365efc765566c792c929c7"
+    },
+    {
+      "id": "325fb4e3fbed",
+      "topic": "current_affairs",
+      "title": "2.5 crore books, AI-recreated Chief Ministers to feature in Keralam Assembly literary fest",
+      "url": "https://www.thehindu.com/news/national/kerala/25-crore-books-ai-recreated-chief-ministers-to-feature-in-keralam-assembly-literary-fest/article71875706.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "7cd33bd6dea6e463b62d78a955ca60a7e0864f1b6bdcb70735e189c2c4e67797"
+    },
+    {
+      "id": "6ad9e5782c56",
+      "topic": "current_affairs",
+      "title": "TGT-PGT row: Rahul accuses Uttar Pradesh government of ruining students' future; Akhilesh says youth disillusioned",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/tgt-pgt-row-rahul-accuses-uttar-pradesh-government-of-ruining-students-future-akhilesh-says-youth-disillusioned/article71875375.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "bc8b405b107ec196722e0bc4716ab9663ceee58989d42ac6de7be375d5ec607e"
+    },
+    {
+      "id": "709f77874bbb",
+      "topic": "current_affairs",
+      "title": "Trinamool’s Saugata Roy defeats BJP MP in National Jute Board election; Kirti-Mahua row continues",
+      "url": "https://www.thehindu.com/news/national/trinamools-saugata-roy-defeats-bjp-mp-in-national-jute-board-election-kirti-mahua-row-continues/article71872947.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "c802c8c8e5407b8bfb44b012d6fec30ff14dfce88aefea692554084eb5ef6ac1"
+    },
+    {
+      "id": "72f405db7753",
+      "topic": "current_affairs",
+      "title": "Madurai Central Prison riot: Normality returns, cells unlocked in remand blocks",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riot-normality-returns-cells-unlocked-in-remand-blocks/article71875151.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "a05a6a73b4eb610f9a6ec0ec0305adcc9609f607a0db5dacd8609f664afaf35f"
+    },
+    {
+      "id": "8f8e9d5813de",
+      "topic": "current_affairs",
+      "title": "Kanchi seer Vijayendra Saraswati calls for spiritually enriching Godavari Pushkarams",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-seer-vijayendra-saraswati-calls-for-spiritually-enriching-godavari-pushkarams/article71875369.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "9b99f0eca0530fb11a43ac5dbec3546ad9451474878a79c8307db493137e78e4"
+    },
+    {
+      "id": "999b38d210aa",
+      "topic": "current_affairs",
+      "title": "Jagga Reddy threatens to choose independent path if Congress ignores his contribution",
+      "url": "https://www.thehindu.com/news/national/telangana/jagga-reddy-threatens-to-choose-independent-path-if-congress-ignores-his-contribution/article71875643.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "ca413ed45a7ca2afd6d555f03523b06735722a884fc472e9845064981f9eed94"
+    },
+    {
+      "id": "a5083f4ca9d5",
+      "topic": "current_affairs",
+      "title": "Karnataka bioenergy board proposes co-ordinated development with Andhra Pradesh",
+      "url": "https://www.thehindu.com/news/cities/Mangalore/karnataka-bioenergy-board-proposes-co-ordinated-development-with-andhra-pradesh/article71875520.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "10c4e6506d8a065661817dc36c16180181d7b898f740978c4951cc5dfbb3c4fc"
+    },
+    {
+      "id": "ac8367f16902",
+      "topic": "current_affairs",
+      "title": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
+      "url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece",
+      "published_date": "2026-12-31",
+      "body_sha256": "94d59c71a9e28c9c7827b83c44eb803969db4b38a3cc9481b0bf8a2556b3af30"
+    }
+  ],
+  "dropped_counts": {
+    "safety_violent_crime": 6,
+    "safety_deaths": 6,
+    "safety_suicide": 1,
+    "too_short": 1
+  },
+  "manifest_sha256": "f3749df2bdf3775b6b9f9df5348c4b350d976a7d23e512555fa0c58c2b467e90"
+}

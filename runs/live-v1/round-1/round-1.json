@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "###S#####",
+    "##KERALA#",
+    "###N##A##",
+    "MARSH#N#J",
+    "#X#E##N#U",
+    "#A#X#SIKH",
+    "#R####N#U",
+    "##INDIGO#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SENSEX",
+      "clue": "BSE index dropping 446 points amid rising crude oil prices",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90",
+        "url": "https://indianexpress.com/article/business/sensex-nifty-today-crude-oil-prices-11016748/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "KERALA",
+      "clue": "Southern region tracking right behind UP in solar scheme grievances",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Govt logs 33 complaints of voltage fluctuations under PM Surya Ghar rooftop solar scheme",
+        "url": "https://indianexpress.com/article/business/33-complaints-on-pm-surya-ghar-portal-mostly-over-voltage-fluctuations-mnre-tells-parliament-11016819/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "LANNING",
+      "clue": "Player whose milestone was matched by an Indian captain in South Africa.",
+      "topic": "sports",
+      "source": {
+        "title": "Smriti Mandhana becomes player with joint-most hundreds in WODIs",
+        "url": "https://indianexpress.com/article/sports/cricket/smriti-mandhana-joint-most-hundreds-wodis-record-meg-lanning-11016924/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MARSH",
+      "clue": "Australian captain who announced his retirement from the IPL.",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Fraser-McGurk slams fastest century in BBL history",
+        "url": "https://indianexpress.com/article/sports/cricket/jake-fraser-mcgurk-fastest-century-bbl-ipl-psl-11016653/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "AXAR",
+      "clue": "Indian bowler who dismantled the opposition with four crucial wickets.",
+      "topic": "sports",
+      "source": {
+        "title": "India vs Sri Lanka highlights, 1st T20I: IND beat SL by 5 wickets and take 1-0 lead in Rajkot",
+        "url": "https://indianexpress.com/article/sports/cricket/ind-vs-sl-1st-t20i-live-cricket-score-india-vs-sri-lanka-match-scorecard-rajkot-11016504/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "JUHU",
+      "clue": "Affluent coastal locality featuring properties like Jalsa and Prime Beach",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nushrratt Bharuccha rents Vishal Bhardwaj\u2019s Mumbai house for Rs 4.33 lakh per month",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/nushrratt-bharuccha-rents-vishal-bhardwajs-mumbai-house-for-rs-4-33-lakh-per-month-11016697/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "SIKH",
+      "clue": "Religious background of Jimmy Shergill's family before he trimmed his hair",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jimmy Shergill\u2019s family cut ties with him after he cut his hair despite being a Sikh: \u2018I don\u2019t regret it\u2019",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/jimmy-shergills-family-cut-ties-with-him-after-he-cut-his-hair-despite-being-a-sikh-dont-regret-11016396/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "INDIGO",
+      "clue": "Carrier booked by ousted politicians heading back to Dhaka",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ex-MPs among 140 Awami League leaders book Kolkata-Dhaka flights after Sheikh Hasina\u2019s return plan",
+        "url": "https://indianexpress.com/article/world/bangladesh-awami-league-leaders-kolkata-dhaka-flights-sheikh-hasina-11017001/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "3D",
+          "guess": "LANNING"
+        },
+        {
+          "word": "7A",
+          "guess": "SIKH"
+        },
+        {
+          "word": "4A",
+          "guess": "MARSH"
+        },
+        {
+          "word": "5D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "6D",
+          "guess": "JUHU"
+        },
+        {
+          "word": "2A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SIKH"
+        },
+        {
+          "word": "6D",
+          "guess": "JUHU"
+        },
+        {
+          "word": "1D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "2A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "8A",
+          "guess": "AIRIND"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "2A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "6D",
+          "guess": "JUHU"
+        },
+        {
+          "word": "8A",
+          "guess": "INDIGO"
+        },
+        {
+          "word": "7A",
+          "guess": "SIKH"
+        },
+        {
+          "word": "4A",
+          "guess": "MARSH"
+        },
+        {
+          "word": "5D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

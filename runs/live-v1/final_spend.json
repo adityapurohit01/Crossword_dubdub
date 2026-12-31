@@ -1,0 +1,1097 @@
+{
+  "total_input_tokens": 775590,
+  "total_output_tokens": 58672,
+  "total_cost_usd": 0.37935700000000017,
+  "records": [
+    {
+      "timestamp": "2026-12-31T19:21:57.260078+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-31:sports",
+      "cached": false,
+      "input_tokens": 4868,
+      "output_tokens": 1570,
+      "cost_usd": 0.005385399999999999
+    },
+    {
+      "timestamp": "2026-12-31T19:22:02.220248+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-31:entertainment",
+      "cached": false,
+      "input_tokens": 4803,
+      "output_tokens": 981,
+      "cost_usd": 0.0038933999999999996
+    },
+    {
+      "timestamp": "2026-12-31T19:22:07.797536+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-31:current_affairs",
+      "cached": false,
+      "input_tokens": 4510,
+      "output_tokens": 1156,
+      "cost_usd": 0.004243
+    },
+    {
+      "timestamp": "2026-12-31T19:22:14.162250+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-31:sports",
+      "cached": false,
+      "input_tokens": 7728,
+      "output_tokens": 1630,
+      "cost_usd": 0.0063934
+    },
+    {
+      "timestamp": "2026-12-31T19:22:22.121513+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-31:entertainment",
+      "cached": false,
+      "input_tokens": 8350,
+      "output_tokens": 1770,
+      "cost_usd": 0.00693
+    },
+    {
+      "timestamp": "2026-12-31T19:22:26.699160+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-31:current_affairs",
+      "cached": false,
+      "input_tokens": 5950,
+      "output_tokens": 1322,
+      "cost_usd": 0.00509
+    },
+    {
+      "timestamp": "2026-12-31T19:22:35.181276+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:verify:2026-12-31",
+      "cached": false,
+      "input_tokens": 5301,
+      "output_tokens": 2948,
+      "cost_usd": 0.0089603
+    },
+    {
+      "timestamp": "2026-12-31T19:22:49.176265+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t1",
+      "cached": false,
+      "input_tokens": 7971,
+      "output_tokens": 406,
+      "cost_usd": 0.0034062999999999997
+    },
+    {
+      "timestamp": "2026-12-31T19:22:51.211370+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t2",
+      "cached": false,
+      "input_tokens": 7930,
+      "output_tokens": 356,
+      "cost_usd": 0.003269
+    },
+    {
+      "timestamp": "2026-12-31T19:22:53.095885+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t3",
+      "cached": false,
+      "input_tokens": 7891,
+      "output_tokens": 413,
+      "cost_usd": 0.0033997999999999997
+    },
+    {
+      "timestamp": "2026-12-31T19:22:57.081155+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t4",
+      "cached": false,
+      "input_tokens": 7850,
+      "output_tokens": 381,
+      "cost_usd": 0.0033075
+    },
+    {
+      "timestamp": "2026-12-31T19:23:01.100169+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t5",
+      "cached": false,
+      "input_tokens": 7812,
+      "output_tokens": 233,
+      "cost_usd": 0.0029261
+    },
+    {
+      "timestamp": "2026-12-31T19:23:05.116090+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t6",
+      "cached": false,
+      "input_tokens": 7765,
+      "output_tokens": 208,
+      "cost_usd": 0.0028495
+    },
+    {
+      "timestamp": "2026-12-31T19:23:09.358370+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t7",
+      "cached": false,
+      "input_tokens": 7721,
+      "output_tokens": 113,
+      "cost_usd": 0.0025987999999999996
+    },
+    {
+      "timestamp": "2026-12-31T19:23:11.372574+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t1",
+      "cached": false,
+      "input_tokens": 9251,
+      "output_tokens": 528,
+      "cost_usd": 0.0040953
+    },
+    {
+      "timestamp": "2026-12-31T19:23:15.260696+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t2",
+      "cached": false,
+      "input_tokens": 9204,
+      "output_tokens": 324,
+      "cost_usd": 0.0035711999999999996
+    },
+    {
+      "timestamp": "2026-12-31T19:23:19.681828+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t3",
+      "cached": false,
+      "input_tokens": 9166,
+      "output_tokens": 458,
+      "cost_usd": 0.0038948
+    },
+    {
+      "timestamp": "2026-12-31T19:23:23.816321+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t4",
+      "cached": false,
+      "input_tokens": 9122,
+      "output_tokens": 296,
+      "cost_usd": 0.0034766
+    },
+    {
+      "timestamp": "2026-12-31T19:23:58.732529+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t5",
+      "cached": false,
+      "input_tokens": 9082,
+      "output_tokens": 311,
+      "cost_usd": 0.0035020999999999997
+    },
+    {
+      "timestamp": "2026-12-31T19:24:00.724687+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t6",
+      "cached": false,
+      "input_tokens": 9043,
+      "output_tokens": 211,
+      "cost_usd": 0.0032404
+    },
+    {
+      "timestamp": "2026-12-31T19:24:02.380742+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t7",
+      "cached": false,
+      "input_tokens": 9002,
+      "output_tokens": 187,
+      "cost_usd": 0.0031681
+    },
+    {
+      "timestamp": "2026-12-31T19:24:04.138112+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t8",
+      "cached": false,
+      "input_tokens": 8961,
+      "output_tokens": 87,
+      "cost_usd": 0.0029057999999999996
+    },
+    {
+      "timestamp": "2026-12-31T19:24:06.079478+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t1",
+      "cached": false,
+      "input_tokens": 6040,
+      "output_tokens": 401,
+      "cost_usd": 0.0028145
+    },
+    {
+      "timestamp": "2026-12-31T19:24:08.116429+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t2",
+      "cached": false,
+      "input_tokens": 6002,
+      "output_tokens": 404,
+      "cost_usd": 0.0028106
+    },
+    {
+      "timestamp": "2026-12-31T19:24:10.041683+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t3",
+      "cached": false,
+      "input_tokens": 5955,
+      "output_tokens": 379,
+      "cost_usd": 0.002734
+    },
+    {
+      "timestamp": "2026-12-31T19:24:11.724242+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t4",
+      "cached": false,
+      "input_tokens": 5908,
+      "output_tokens": 256,
+      "cost_usd": 0.0024123999999999994
+    },
+    {
+      "timestamp": "2026-12-31T19:24:13.396159+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t5",
+      "cached": false,
+      "input_tokens": 5867,
+      "output_tokens": 209,
+      "cost_usd": 0.0022826
+    },
+    {
+      "timestamp": "2026-12-31T19:24:15.141097+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t6",
+      "cached": false,
+      "input_tokens": 5828,
+      "output_tokens": 232,
+      "cost_usd": 0.0023283999999999996
+    },
+    {
+      "timestamp": "2026-12-31T19:24:16.790864+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t7",
+      "cached": false,
+      "input_tokens": 5784,
+      "output_tokens": 161,
+      "cost_usd": 0.0021376999999999998
+    },
+    {
+      "timestamp": "2026-12-31T19:24:18.422683+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t8",
+      "cached": false,
+      "input_tokens": 5743,
+      "output_tokens": 87,
+      "cost_usd": 0.0019404
+    },
+    {
+      "timestamp": "2026-12-31T19:28:45.733130+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-29:sports",
+      "cached": false,
+      "input_tokens": 5173,
+      "output_tokens": 1487,
+      "cost_usd": 0.0052694
+    },
+    {
+      "timestamp": "2026-12-31T19:28:50.733140+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-29:entertainment",
+      "cached": false,
+      "input_tokens": 4842,
+      "output_tokens": 982,
+      "cost_usd": 0.0039076
+    },
+    {
+      "timestamp": "2026-12-31T19:28:56.306320+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-29:current_affairs",
+      "cached": false,
+      "input_tokens": 4801,
+      "output_tokens": 1078,
+      "cost_usd": 0.004135300000000001
+    },
+    {
+      "timestamp": "2026-12-31T19:29:02.033108+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-29:sports",
+      "cached": false,
+      "input_tokens": 9143,
+      "output_tokens": 1863,
+      "cost_usd": 0.0074004
+    },
+    {
+      "timestamp": "2026-12-31T19:29:08.699633+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-29:entertainment",
+      "cached": false,
+      "input_tokens": 7921,
+      "output_tokens": 1694,
+      "cost_usd": 0.0066113
+    },
+    {
+      "timestamp": "2026-12-31T19:29:15.372711+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-29:current_affairs",
+      "cached": false,
+      "input_tokens": 7072,
+      "output_tokens": 1417,
+      "cost_usd": 0.0056641
+    },
+    {
+      "timestamp": "2026-12-31T19:29:55.359844+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:verify:2026-12-29",
+      "cached": false,
+      "input_tokens": 5374,
+      "output_tokens": 2767,
+      "cost_usd": 0.008529700000000001
+    },
+    {
+      "timestamp": "2026-12-31T19:30:08.068330+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t1",
+      "cached": false,
+      "input_tokens": 9552,
+      "output_tokens": 473,
+      "cost_usd": 0.0040481
+    },
+    {
+      "timestamp": "2026-12-31T19:30:11.169145+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t2",
+      "cached": false,
+      "input_tokens": 9507,
+      "output_tokens": 502,
+      "cost_usd": 0.004107100000000001
+    },
+    {
+      "timestamp": "2026-12-31T19:30:12.950907+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t3",
+      "cached": false,
+      "input_tokens": 9467,
+      "output_tokens": 297,
+      "cost_usd": 0.0035826
+    },
+    {
+      "timestamp": "2026-12-31T19:30:14.792516+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t4",
+      "cached": false,
+      "input_tokens": 9426,
+      "output_tokens": 354,
+      "cost_usd": 0.0037127999999999996
+    },
+    {
+      "timestamp": "2026-12-31T19:30:16.924447+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t5",
+      "cached": false,
+      "input_tokens": 9384,
+      "output_tokens": 208,
+      "cost_usd": 0.0033352
+    },
+    {
+      "timestamp": "2026-12-31T19:30:19.691380+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:sports_fan:t6",
+      "cached": false,
+      "input_tokens": 9345,
+      "output_tokens": 187,
+      "cost_usd": 0.003271
+    },
+    {
+      "timestamp": "2026-12-31T19:30:22.458472+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t1",
+      "cached": false,
+      "input_tokens": 7901,
+      "output_tokens": 475,
+      "cost_usd": 0.0035578
+    },
+    {
+      "timestamp": "2026-12-31T19:30:23.994941+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t2",
+      "cached": false,
+      "input_tokens": 7861,
+      "output_tokens": 213,
+      "cost_usd": 0.0028908
+    },
+    {
+      "timestamp": "2026-12-31T19:30:26.232167+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t3",
+      "cached": false,
+      "input_tokens": 7821,
+      "output_tokens": 403,
+      "cost_usd": 0.0033537999999999997
+    },
+    {
+      "timestamp": "2026-12-31T19:30:28.333629+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t4",
+      "cached": false,
+      "input_tokens": 7780,
+      "output_tokens": 379,
+      "cost_usd": 0.0032815
+    },
+    {
+      "timestamp": "2026-12-31T19:30:30.138994+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t5",
+      "cached": false,
+      "input_tokens": 7735,
+      "output_tokens": 236,
+      "cost_usd": 0.0029105
+    },
+    {
+      "timestamp": "2026-12-31T19:30:31.488365+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t6",
+      "cached": false,
+      "input_tokens": 7697,
+      "output_tokens": 210,
+      "cost_usd": 0.0028341
+    },
+    {
+      "timestamp": "2026-12-31T19:30:33.590282+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t7",
+      "cached": false,
+      "input_tokens": 7655,
+      "output_tokens": 134,
+      "cost_usd": 0.0026315
+    },
+    {
+      "timestamp": "2026-12-31T19:30:35.856762+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:entertainment_fan:t8",
+      "cached": false,
+      "input_tokens": 7612,
+      "output_tokens": 84,
+      "cost_usd": 0.0024936
+    },
+    {
+      "timestamp": "2026-12-31T19:30:38.712438+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t1",
+      "cached": false,
+      "input_tokens": 11283,
+      "output_tokens": 362,
+      "cost_usd": 0.004289899999999999
+    },
+    {
+      "timestamp": "2026-12-31T19:30:42.306687+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t2",
+      "cached": false,
+      "input_tokens": 11244,
+      "output_tokens": 474,
+      "cost_usd": 0.0045582
+    },
+    {
+      "timestamp": "2026-12-31T19:31:02.553402+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t3",
+      "cached": false,
+      "input_tokens": 11203,
+      "output_tokens": 355,
+      "cost_usd": 0.004248399999999999
+    },
+    {
+      "timestamp": "2026-12-31T19:32:04.307063+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t4",
+      "cached": false,
+      "input_tokens": 11158,
+      "output_tokens": 355,
+      "cost_usd": 0.0042349
+    },
+    {
+      "timestamp": "2026-12-31T19:32:08.197052+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t5",
+      "cached": false,
+      "input_tokens": 11118,
+      "output_tokens": 233,
+      "cost_usd": 0.0039179
+    },
+    {
+      "timestamp": "2026-12-31T19:32:12.012488+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-1:current_affairs_fan:t6",
+      "cached": false,
+      "input_tokens": 11076,
+      "output_tokens": 231,
+      "cost_usd": 0.0039002999999999998
+    },
+    {
+      "timestamp": "2026-12-31T19:32:18.066584+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-30:sports",
+      "cached": false,
+      "input_tokens": 4068,
+      "output_tokens": 1078,
+      "cost_usd": 0.0039153999999999994
+    },
+    {
+      "timestamp": "2026-12-31T19:32:23.096783+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-30:entertainment",
+      "cached": false,
+      "input_tokens": 5285,
+      "output_tokens": 1021,
+      "cost_usd": 0.004138
+    },
+    {
+      "timestamp": "2026-12-31T19:32:28.678205+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-30:current_affairs",
+      "cached": false,
+      "input_tokens": 4555,
+      "output_tokens": 894,
+      "cost_usd": 0.0036015
+    },
+    {
+      "timestamp": "2026-12-31T19:32:36.803220+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-30:sports",
+      "cached": false,
+      "input_tokens": 8963,
+      "output_tokens": 1775,
+      "cost_usd": 0.0071264
+    },
+    {
+      "timestamp": "2026-12-31T19:32:41.914129+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-30:entertainment",
+      "cached": false,
+      "input_tokens": 8630,
+      "output_tokens": 1676,
+      "cost_usd": 0.006779
+    },
+    {
+      "timestamp": "2026-12-31T19:32:46.078564+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-30:current_affairs",
+      "cached": false,
+      "input_tokens": 6618,
+      "output_tokens": 1391,
+      "cost_usd": 0.0054629
+    },
+    {
+      "timestamp": "2026-12-31T19:32:52.593565+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:verify:2026-12-30",
+      "cached": false,
+      "input_tokens": 5061,
+      "output_tokens": 2832,
+      "cost_usd": 0.0085983
+    },
+    {
+      "timestamp": "2026-12-31T19:33:05.126583+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:sports_fan:t1",
+      "cached": false,
+      "input_tokens": 5394,
+      "output_tokens": 431,
+      "cost_usd": 0.0026956999999999997
+    },
+    {
+      "timestamp": "2026-12-31T19:33:06.872555+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:sports_fan:t2",
+      "cached": false,
+      "input_tokens": 5350,
+      "output_tokens": 351,
+      "cost_usd": 0.0024825
+    },
+    {
+      "timestamp": "2026-12-31T19:33:08.385415+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:sports_fan:t3",
+      "cached": false,
+      "input_tokens": 5308,
+      "output_tokens": 137,
+      "cost_usd": 0.0019348999999999998
+    },
+    {
+      "timestamp": "2026-12-31T19:33:10.357525+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:sports_fan:t4",
+      "cached": false,
+      "input_tokens": 5267,
+      "output_tokens": 305,
+      "cost_usd": 0.0023426
+    },
+    {
+      "timestamp": "2026-12-31T19:33:12.156586+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:sports_fan:t5",
+      "cached": false,
+      "input_tokens": 5228,
+      "output_tokens": 283,
+      "cost_usd": 0.0022758999999999995
+    },
+    {
+      "timestamp": "2026-12-31T19:33:13.843406+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:sports_fan:t6",
+      "cached": false,
+      "input_tokens": 5185,
+      "output_tokens": 161,
+      "cost_usd": 0.001958
+    },
+    {
+      "timestamp": "2026-12-31T19:33:15.356414+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:sports_fan:t7",
+      "cached": false,
+      "input_tokens": 5141,
+      "output_tokens": 160,
+      "cost_usd": 0.0019422999999999999
+    },
+    {
+      "timestamp": "2026-12-31T19:33:16.951991+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:sports_fan:t8",
+      "cached": false,
+      "input_tokens": 5099,
+      "output_tokens": 85,
+      "cost_usd": 0.0017422
+    },
+    {
+      "timestamp": "2026-12-31T19:33:18.760294+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:entertainment_fan:t1",
+      "cached": false,
+      "input_tokens": 8150,
+      "output_tokens": 213,
+      "cost_usd": 0.0029775
+    },
+    {
+      "timestamp": "2026-12-31T19:33:21.600583+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:entertainment_fan:t2",
+      "cached": false,
+      "input_tokens": 8106,
+      "output_tokens": 382,
+      "cost_usd": 0.0033867999999999997
+    },
+    {
+      "timestamp": "2026-12-31T19:33:23.597599+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:entertainment_fan:t3",
+      "cached": false,
+      "input_tokens": 8063,
+      "output_tokens": 360,
+      "cost_usd": 0.0033189
+    },
+    {
+      "timestamp": "2026-12-31T19:33:25.308059+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:entertainment_fan:t4",
+      "cached": false,
+      "input_tokens": 8021,
+      "output_tokens": 282,
+      "cost_usd": 0.0031112999999999996
+    },
+    {
+      "timestamp": "2026-12-31T19:33:28.679817+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:entertainment_fan:t5",
+      "cached": false,
+      "input_tokens": 7982,
+      "output_tokens": 238,
+      "cost_usd": 0.0029896
+    },
+    {
+      "timestamp": "2026-12-31T19:33:30.421289+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:entertainment_fan:t6",
+      "cached": false,
+      "input_tokens": 7938,
+      "output_tokens": 253,
+      "cost_usd": 0.0030139
+    },
+    {
+      "timestamp": "2026-12-31T19:33:33.430298+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:current_affairs_fan:t1",
+      "cached": false,
+      "input_tokens": 8829,
+      "output_tokens": 560,
+      "cost_usd": 0.0040487
+    },
+    {
+      "timestamp": "2026-12-31T19:33:35.837313+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:current_affairs_fan:t2",
+      "cached": false,
+      "input_tokens": 8785,
+      "output_tokens": 407,
+      "cost_usd": 0.003653
+    },
+    {
+      "timestamp": "2026-12-31T19:33:38.028904+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:current_affairs_fan:t3",
+      "cached": false,
+      "input_tokens": 8751,
+      "output_tokens": 360,
+      "cost_usd": 0.0035253
+    },
+    {
+      "timestamp": "2026-12-31T19:33:39.995281+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:current_affairs_fan:t4",
+      "cached": false,
+      "input_tokens": 8707,
+      "output_tokens": 479,
+      "cost_usd": 0.0038096
+    },
+    {
+      "timestamp": "2026-12-31T19:33:42.029110+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:current_affairs_fan:t5",
+      "cached": false,
+      "input_tokens": 8668,
+      "output_tokens": 290,
+      "cost_usd": 0.0033254
+    },
+    {
+      "timestamp": "2026-12-31T19:33:43.631490+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:current_affairs_fan:t6",
+      "cached": false,
+      "input_tokens": 8627,
+      "output_tokens": 158,
+      "cost_usd": 0.0029831
+    },
+    {
+      "timestamp": "2026-12-31T19:35:03.191739+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:current_affairs_fan:t7",
+      "cached": false,
+      "input_tokens": 8584,
+      "output_tokens": 162,
+      "cost_usd": 0.0029801999999999997
+    },
+    {
+      "timestamp": "2026-12-31T19:35:06.560239+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-2:current_affairs_fan:t8",
+      "cached": false,
+      "input_tokens": 8542,
+      "output_tokens": 161,
+      "cost_usd": 0.0029651
+    },
+    {
+      "timestamp": "2026-12-31T19:35:06.589154+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-31:sports",
+      "cached": true,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-31T19:35:06.621841+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-31:entertainment",
+      "cached": true,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-31T19:35:06.637839+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:extract:2026-12-31:current_affairs",
+      "cached": true,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-31T19:35:06.653838+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-31:sports",
+      "cached": true,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-31T19:35:06.666839+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-31:entertainment",
+      "cached": true,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-31T19:35:06.679839+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:clues:2026-12-31:current_affairs",
+      "cached": true,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-31T19:35:06.717843+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "creator:verify:2026-12-31",
+      "cached": true,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-31T19:35:19.896747+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:sports_fan:t1",
+      "cached": false,
+      "input_tokens": 7976,
+      "output_tokens": 511,
+      "cost_usd": 0.0036702999999999996
+    },
+    {
+      "timestamp": "2026-12-31T19:35:22.854261+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:sports_fan:t2",
+      "cached": false,
+      "input_tokens": 7935,
+      "output_tokens": 405,
+      "cost_usd": 0.003393
+    },
+    {
+      "timestamp": "2026-12-31T19:35:26.073529+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:sports_fan:t3",
+      "cached": false,
+      "input_tokens": 7895,
+      "output_tokens": 357,
+      "cost_usd": 0.003261
+    },
+    {
+      "timestamp": "2026-12-31T19:35:27.626356+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:sports_fan:t4",
+      "cached": false,
+      "input_tokens": 7859,
+      "output_tokens": 259,
+      "cost_usd": 0.0030052
+    },
+    {
+      "timestamp": "2026-12-31T19:35:31.519191+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:sports_fan:t5",
+      "cached": false,
+      "input_tokens": 7815,
+      "output_tokens": 333,
+      "cost_usd": 0.003177
+    },
+    {
+      "timestamp": "2026-12-31T19:35:36.067051+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:sports_fan:t6",
+      "cached": false,
+      "input_tokens": 7769,
+      "output_tokens": 260,
+      "cost_usd": 0.0029806999999999998
+    },
+    {
+      "timestamp": "2026-12-31T19:35:40.506699+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:entertainment_fan:t1",
+      "cached": false,
+      "input_tokens": 9256,
+      "output_tokens": 506,
+      "cost_usd": 0.0040418
+    },
+    {
+      "timestamp": "2026-12-31T19:35:45.763002+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:entertainment_fan:t2",
+      "cached": false,
+      "input_tokens": 9220,
+      "output_tokens": 479,
+      "cost_usd": 0.0039635
+    },
+    {
+      "timestamp": "2026-12-31T19:35:50.409390+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:entertainment_fan:t3",
+      "cached": false,
+      "input_tokens": 9180,
+      "output_tokens": 450,
+      "cost_usd": 0.003879
+    },
+    {
+      "timestamp": "2026-12-31T19:35:55.303496+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:entertainment_fan:t4",
+      "cached": false,
+      "input_tokens": 9136,
+      "output_tokens": 408,
+      "cost_usd": 0.0037608
+    },
+    {
+      "timestamp": "2026-12-31T19:36:00.315135+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:entertainment_fan:t5",
+      "cached": false,
+      "input_tokens": 9090,
+      "output_tokens": 413,
+      "cost_usd": 0.0037595
+    },
+    {
+      "timestamp": "2026-12-31T19:36:04.334571+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:entertainment_fan:t6",
+      "cached": false,
+      "input_tokens": 9050,
+      "output_tokens": 264,
+      "cost_usd": 0.003375
+    },
+    {
+      "timestamp": "2026-12-31T19:36:08.825408+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:current_affairs_fan:t1",
+      "cached": false,
+      "input_tokens": 6045,
+      "output_tokens": 452,
+      "cost_usd": 0.0029435
+    },
+    {
+      "timestamp": "2026-12-31T19:36:12.753847+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:current_affairs_fan:t2",
+      "cached": false,
+      "input_tokens": 6009,
+      "output_tokens": 364,
+      "cost_usd": 0.0027126999999999997
+    },
+    {
+      "timestamp": "2026-12-31T19:36:17.753960+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:current_affairs_fan:t3",
+      "cached": false,
+      "input_tokens": 5969,
+      "output_tokens": 428,
+      "cost_usd": 0.0028607
+    },
+    {
+      "timestamp": "2026-12-31T19:36:22.881785+00:00",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "task_tag": "player:final-3:current_affairs_fan:t4",
+      "cached": false,
+      "input_tokens": 5922,
+      "output_tokens": 427,
+      "cost_usd": 0.0028441
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#TAMIL###",
+    "#####A#W#",
+    "##BRADMAN",
+    "#####A#R#",
+    "RISHIKESH",
+    "#N###H#A#",
+    "#DUTT##W#",
+    "#I#######",
+    "KAREENA##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "TAMIL",
+      "clue": "Original tongue contributing the lion's share of the film's opening numbers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Irandu Vaanam shows 254% growth, earns Rs 54 cr; Mamitha Baiju eyes Rs 1,000-cr year",
+        "url": "https://indianexpress.com/article/entertainment/tamil/irandu-vaanam-254-percent-growth-earns-rs-54-crore-mamitha-baiju-rs-1000-crore-year-11026783/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "LADAKH",
+      "clue": "Area where eastern border disengagement was declared in late 2024",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China said it wanted improved India ties, then backed Pak in Op Sindoor: US",
+        "url": "https://indianexpress.com/article/world/pentagon-report-china-india-ties-yarlung-tsangpo-dam-pakistan-support-op-sindoor-11027113/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "WARSAW",
+      "clue": "Location where a controversial fist-pump left an Uzbek rival feeling bitter",
+      "topic": "sports",
+      "source": {
+        "title": "Javokhir Sindarov: \u2018Gukesh is truly classy\u2026 Magnus often looked down on lot of people\u2019",
+        "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-gukesh-truly-classy-magnus-looked-down-people-11027427/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "BRADMAN",
+      "clue": "Historical cricketing icon surpassed by few at the Melbourne ground",
+      "topic": "sports",
+      "source": {
+        "title": "Will Steve Smith play in India? Says retirement talk is \u2018news to me\u2019",
+        "url": "https://indianexpress.com/article/sports/cricket/steve-smith-retirement-talk-news-india-vs-australia-test-series-11026606/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "RISHIKESH",
+      "clue": "Holy town where Amitabh Bachchan once crossed paths with a famous cricketer",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Virat Kohli has a spiritual side to him\u2019: Amitabh Bachchan recalls their meeting in Rishikesh",
+        "url": "https://indianexpress.com/article/entertainment/television/virat-kohli-spiritual-side-amitabh-bachchan-meeting-in-rishikesh-kbc-11027223/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "INDIA",
+      "clue": "Cricket squad hoping to reach a third World Test Championship final",
+      "topic": "sports",
+      "source": {
+        "title": "Updated WTC Points Table as Australia vs New Zealand 3rd Test ends in draw: What it means for India",
+        "url": "https://indianexpress.com/article/sports/cricket/updated-wtc-points-table-australia-new-zealand-india-scenario-11026733/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "DUTT",
+      "clue": "Principal medical correspondent for the Indian Express",
+      "topic": "current_affairs",
+      "source": {
+        "title": "National Medical Commission proposes raising faculty age to 75 from 70",
+        "url": "https://indianexpress.com/article/india/national-medical-commission-proposes-raising-faculty-age-to-75-from-70-11027460/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "KAREENA",
+      "clue": "Star paired with Saif in the winning Visa Power Zone round nominees",
+      "topic": "entertainment",
+      "source": {
+        "title": "Koffee With Karan\u2019s Koffee Awards: Shah Rukh Khan wins despite being a no-show",
+        "url": "https://indianexpress.com/article/entertainment/web-series/koffee-with-karan-koffee-awards-winners-list-shah-rukh-khan-ravi-kishan-ibrahim-ali-khan-kareena-kapoor-11027359/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "RISHIKESH"
+        },
+        {
+          "word": "3D",
+          "guess": "WARSAW"
+        },
+        {
+          "word": "4A",
+          "guess": "BRADMAN"
+        },
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "1A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "2D",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "8A",
+          "guess": "KAREENA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "RISHIKESH"
+        },
+        {
+          "word": "1A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "8A",
+          "guess": "KAREENA"
+        },
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "2D",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "7A",
+          "guess": "DEVI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "RISHIKESH"
+        },
+        {
+          "word": "7A",
+          "guess": "DUTT"
+        },
+        {
+          "word": "2D",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "4A",
+          "guess": "BRADMAN"
+        },
+        {
+          "word": "1A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "8A",
+          "guess": "KAREENA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

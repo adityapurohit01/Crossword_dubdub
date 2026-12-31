@@ -1,0 +1,345 @@
+[
+  {
+    "persona": "sports_fan",
+    "words_solved": 7,
+    "gave_up": false,
+    "final_streak": 1,
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "SENSEX",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "SENSEX",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "3D",
+        "guess": "LANNING",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "LANNING",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "7A",
+        "guess": "SIKH",
+        "correct": true,
+        "pattern_before": "_I__",
+        "candidates": [
+          {
+            "guess": "SIKH",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 3
+      },
+      {
+        "word": "4A",
+        "guess": "MARSH",
+        "correct": true,
+        "pattern_before": "___S_",
+        "candidates": [
+          {
+            "guess": "MARSH",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "5D",
+        "guess": "AXAR",
+        "correct": true,
+        "pattern_before": "A___",
+        "candidates": [
+          {
+            "guess": "AXAR",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 5
+      },
+      {
+        "word": "6D",
+        "guess": "JUHU",
+        "correct": true,
+        "pattern_before": "__H_",
+        "candidates": [
+          {
+            "guess": "JUHU",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 6
+      },
+      {
+        "word": "2A",
+        "guess": "KERALA",
+        "correct": true,
+        "pattern_before": "_E__L_",
+        "candidates": [
+          {
+            "guess": "KERALA",
+            "confidence": 0.4
+          }
+        ],
+        "confidence": 0.4,
+        "turn": 7
+      },
+      {
+        "word": "8A",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "____G_",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "entertainment_fan",
+    "words_solved": 4,
+    "gave_up": true,
+    "final_streak": 4,
+    "attempts": [
+      {
+        "word": "7A",
+        "guess": "SIKH",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "SIKH",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "6D",
+        "guess": "JUHU",
+        "correct": true,
+        "pattern_before": "__H_",
+        "candidates": [
+          {
+            "guess": "JUHU",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 2
+      },
+      {
+        "word": "1D",
+        "guess": "SENSEX",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "SENSEX",
+            "confidence": 0.95
+          },
+          {
+            "guess": "MARKET",
+            "confidence": 0.5
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 3
+      },
+      {
+        "word": "2A",
+        "guess": "KERALA",
+        "correct": true,
+        "pattern_before": "_E____",
+        "candidates": [
+          {
+            "guess": "KERALA",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 4
+      },
+      {
+        "word": "8A",
+        "guess": "AIRIND",
+        "correct": false,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "AIRIND",
+            "confidence": 0.2
+          }
+        ],
+        "confidence": 0.2,
+        "turn": 5
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "L___I__",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 6
+      },
+      {
+        "word": "4A",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "___S_",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 7
+      },
+      {
+        "word": "5D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "____",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "current_affairs_fan",
+    "words_solved": 7,
+    "gave_up": false,
+    "final_streak": 1,
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "SENSEX",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "SENSEX",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "2A",
+        "guess": "KERALA",
+        "correct": true,
+        "pattern_before": "_E____",
+        "candidates": [
+          {
+            "guess": "KERALA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "6D",
+        "guess": "JUHU",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "JUHU",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 3
+      },
+      {
+        "word": "8A",
+        "guess": "INDIGO",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "INDIGO",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 4
+      },
+      {
+        "word": "7A",
+        "guess": "SIKH",
+        "correct": true,
+        "pattern_before": "___H",
+        "candidates": [
+          {
+            "guess": "SIKH",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 5
+      },
+      {
+        "word": "4A",
+        "guess": "MARSH",
+        "correct": true,
+        "pattern_before": "___S_",
+        "candidates": [
+          {
+            "guess": "MARSH",
+            "confidence": 0.3
+          }
+        ],
+        "confidence": 0.3,
+        "turn": 6
+      },
+      {
+        "word": "5D",
+        "guess": "AXAR",
+        "correct": true,
+        "pattern_before": "A___",
+        "candidates": [
+          {
+            "guess": "AXAR",
+            "confidence": 0.5
+          },
+          {
+            "guess": "ARSH",
+            "confidence": 0.3
+          }
+        ],
+        "confidence": 0.5,
+        "turn": 7
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "L___I_G",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  }
+]

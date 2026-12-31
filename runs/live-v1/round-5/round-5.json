@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-26",
+  "grid": [
+    "L##TRUMP#",
+    "A#####A#D",
+    "K#####R#E",
+    "E#TEXAS#E",
+    "R#I###H#P",
+    "SALMAN##I",
+    "##A#####K",
+    "##KATRINA",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "LAKERS",
+      "clue": "The home squad that watched LeBron play his first game there since July",
+      "topic": "sports",
+      "source": {
+        "title": "Who won the NBA\u2019s first father-son duel when LeBron James faced off against Bronny?",
+        "url": "https://indianexpress.com/article/sports/basketball/lebron-bronny-first-father-son-nba-game-76ers-beat-lakers-11021907/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "TRUMP",
+      "clue": "US leader weighing military action as a warship is spotted near Cuba",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US warship USS Hershel \u2018Woody\u2019 Williams, choppers spotted off Cuba as Trump weighs military action",
+        "url": "https://indianexpress.com/article/world/us-warship-spotted-off-cuba-trump-military-action-11022070/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MARSH",
+      "clue": "Aussie T20 captain whose massive contract dwarfed local pay",
+      "topic": "sports",
+      "source": {
+        "title": "Six times less than Marsh? Multan Sultans owner tells Pakistani players why they can\u2019t match foreign pay",
+        "url": "https://indianexpress.com/article/sports/cricket/multan-sultans-owner-gohar-shah-defends-psl-overseas-spending-ipl-clash-11022011/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "DEEPIKA",
+      "clue": "Padukone character involved in one of the eight voluntary movie cuts",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan\u2019s King gets 8 cuts: Durga Puja scene deleted, Suhana\u2019s fight sequence trimmed",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-8-cuts-durga-puja-scene-deleted-shah-rukh-khan-suhana-khan-fight-scene-trimmed-11021947/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "TEXAS",
+      "clue": "American origin point for suspects who visited India periodically since 2018",
+      "topic": "current_affairs",
+      "source": {
+        "title": "American couple held in Rajasthan; groomed, made explicit videos of children: Police",
+        "url": "https://indianexpress.com/article/india/jaipur-police-arrest-american-couple-james-brady-mckneely-shelby-mckneely-alleged-child-grooming-explicit-videos-11022072/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "TILAK",
+      "clue": "Vice-captain Varma who backed his skipper's return to form",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer\u2019s form not a concern as long India are winning, says Tilak Varma",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-form-tilak-varma-backing-india-sri-lanka-t20i-pune-11021962/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SALMAN",
+      "clue": "Khan ready to unleash rage in SVC63",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan is ready to unleash his rage in SVC63; title glimpse to be revealed on his birthday",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-svc63-title-glimpse-to-be-revealed-on-birthday-11021813/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "KATRINA",
+      "clue": "Kaif celebrating Christmas with sister Isabelle",
+      "topic": "entertainment",
+      "source": {
+        "title": "Janhvi\u2019s Christmas wish disappoints boyfriend Shikhar; Katrina celebrates with sister Isabelle",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/christmas-2026-janhvi-kapoor-shikhar-pahariya-katrina-kaif-samantha-ruth-prabhu-kartik-aaryan-11021716/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "2A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "6A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "3D",
+          "guess": "MARSH"
+        },
+        {
+          "word": "5D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "7A",
+          "guess": "KATRINA"
+        },
+        {
+          "word": "5A",
+          "guess": "TEXAS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": "MARSH"
+        },
+        {
+          "word": "6A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "7A",
+          "guess": "KATRINA"
+        },
+        {
+          "word": "4D",
+          "guess": "DEEPIKA"
+        },
+        {
+          "word": "5D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "1D",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "5A",
+          "guess": "TEXAS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": "MARSH"
+        },
+        {
+          "word": "5A",
+          "guess": "TEXAS"
+        },
+        {
+          "word": "5D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "6A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "7A",
+          "guess": "KATRINA"
+        },
+        {
+          "word": "1D",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+[
+  {
+    "persona": "sports_fan",
+    "words_solved": 8,
+    "gave_up": false,
+    "final_streak": 0,
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": "SUHANA",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "SUHANA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "7A",
+        "guess": "VIDARBHA",
+        "correct": true,
+        "pattern_before": "________",
+        "candidates": [
+          {
+            "guess": "VIDARBHA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "4D",
+        "guess": "SRIDEVI",
+        "correct": true,
+        "pattern_before": "_____V_",
+        "candidates": [
+          {
+            "guess": "SRIDEVI",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 3
+      },
+      {
+        "word": "6A",
+        "guess": "SALMAN",
+        "correct": true,
+        "pattern_before": "____A_",
+        "candidates": [
+          {
+            "guess": "SALMAN",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 4
+      },
+      {
+        "word": "1A",
+        "guess": "CHOPDA",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "CHOPDA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 5
+      },
+      {
+        "word": "2D",
+        "guess": "PUNE",
+        "correct": true,
+        "pattern_before": "P___",
+        "candidates": [
+          {
+            "guess": "PUNE",
+            "confidence": 0.5
+          },
+          {
+            "guess": "PALI",
+            "confidence": 0.1
+          }
+        ],
+        "confidence": 0.5,
+        "turn": 6
+      },
+      {
+        "word": "5D",
+        "guess": "JAPAN",
+        "correct": true,
+        "pattern_before": "_A_A_",
+        "candidates": [
+          {
+            "guess": "JAPAN",
+            "confidence": 0.4
+          }
+        ],
+        "confidence": 0.4,
+        "turn": 7
+      },
+      {
+        "word": "4A",
+        "guess": "SANTOSH",
+        "correct": true,
+        "pattern_before": "S_N___H",
+        "candidates": [
+          {
+            "guess": "SANTOSH",
+            "confidence": 0.2
+          }
+        ],
+        "confidence": 0.2,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "entertainment_fan",
+    "words_solved": 5,
+    "gave_up": false,
+    "final_streak": 3,
+    "attempts": [
+      {
+        "word": "4D",
+        "guess": "SRIDEVI",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "SRIDEVI",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "3D",
+        "guess": "SUHANA",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "SUHANA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "2D",
+        "guess": "PUNE",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "PUNE",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 3
+      },
+      {
+        "word": "6A",
+        "guess": "SALMAN",
+        "correct": true,
+        "pattern_before": "____A_",
+        "candidates": [
+          {
+            "guess": "SALMAN",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "7A",
+        "guess": "VIDARBHA",
+        "correct": true,
+        "pattern_before": "V_______",
+        "candidates": [
+          {
+            "guess": "VIDARBHA",
+            "confidence": 0.4
+          },
+          {
+            "guess": "VADODARA",
+            "confidence": 0.3
+          }
+        ],
+        "confidence": 0.4,
+        "turn": 5
+      },
+      {
+        "word": "1A",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "___P__",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 6
+      },
+      {
+        "word": "4A",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "S_N___H",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 7
+      },
+      {
+        "word": "5D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "_A_A_",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "current_affairs_fan",
+    "words_solved": 7,
+    "gave_up": false,
+    "final_streak": 1,
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "PUNE",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "PUNE",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "4A",
+        "guess": "SANTOSH",
+        "correct": true,
+        "pattern_before": "__N____",
+        "candidates": [
+          {
+            "guess": "SANTOSH",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "3D",
+        "guess": "SUHANA",
+        "correct": true,
+        "pattern_before": "__H___",
+        "candidates": [
+          {
+            "guess": "SUHANA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 3
+      },
+      {
+        "word": "4D",
+        "guess": "SRIDEVI",
+        "correct": true,
+        "pattern_before": "S______",
+        "candidates": [
+          {
+            "guess": "SRIDEVI",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "5D",
+        "guess": "JAPAN",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "JAPAN",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 5
+      },
+      {
+        "word": "6A",
+        "guess": "SALMAN",
+        "correct": true,
+        "pattern_before": "_A__A_",
+        "candidates": [
+          {
+            "guess": "SALMAN",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 6
+      },
+      {
+        "word": "7A",
+        "guess": "VIDARBHA",
+        "correct": true,
+        "pattern_before": "V__A____",
+        "candidates": [
+          {
+            "guess": "VIDARBHA",
+            "confidence": 0.3
+          }
+        ],
+        "confidence": 0.3,
+        "turn": 7
+      },
+      {
+        "word": "1A",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "___P__",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  }
+]

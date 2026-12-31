@@ -1,0 +1,9 @@
+{
+  "round_num": 1,
+  "news_date": "2026-12-22",
+  "git_commit": "7b1dbb5f7faf67cb765e9ef2b6bd74740fbe340c",
+  "player_freeze_hash": "63eecd28bffc9a08a2516ca8d1d2dbdd7fd8d201cbad9e038d7b9b0c1399ad00",
+  "selection_reason": "Round 1 cold-start: maximized feature diversity across topics, tiers, and reading-set visibility.",
+  "round_spend_usd": 0.0204924,
+  "total_spend_usd": 0.0204924
+}

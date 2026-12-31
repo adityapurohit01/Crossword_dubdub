@@ -1,0 +1,345 @@
+[
+  {
+    "persona": "sports_fan",
+    "words_solved": 6,
+    "gave_up": false,
+    "final_streak": 2,
+    "attempts": [
+      {
+        "word": "7A",
+        "guess": "HASINA",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "HASINA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "1A",
+        "guess": "HAMILTON",
+        "correct": true,
+        "pattern_before": "________",
+        "candidates": [
+          {
+            "guess": "HAMILTON",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "4D",
+        "guess": "CUMMINS",
+        "correct": true,
+        "pattern_before": "____I__",
+        "candidates": [
+          {
+            "guess": "CUMMINS",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 3
+      },
+      {
+        "word": "2D",
+        "guess": "NADELLA",
+        "correct": true,
+        "pattern_before": "N______",
+        "candidates": [
+          {
+            "guess": "NADELLA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "6A",
+        "guess": "MARVEL",
+        "correct": true,
+        "pattern_before": "M____L",
+        "candidates": [
+          {
+            "guess": "MARVEL",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 5
+      },
+      {
+        "word": "8A",
+        "guess": "ASHENA",
+        "correct": true,
+        "pattern_before": "_S____",
+        "candidates": [
+          {
+            "guess": "ASHENA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 6
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "_____H",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 7
+      },
+      {
+        "word": "5D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "__V_",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "entertainment_fan",
+    "words_solved": 4,
+    "gave_up": false,
+    "final_streak": 3,
+    "attempts": [
+      {
+        "word": "4D",
+        "guess": "CUMMINS",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "CUMMINS",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "7A",
+        "guess": "HASINA",
+        "correct": true,
+        "pattern_before": "___I__",
+        "candidates": [
+          {
+            "guess": "HASINA",
+            "confidence": 0.99
+          },
+          {
+            "guess": "SHEIKH",
+            "confidence": 0.4
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 2
+      },
+      {
+        "word": "5D",
+        "guess": "SIMI",
+        "correct": false,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "SIMI",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 3
+      },
+      {
+        "word": "6A",
+        "guess": "MARVEL",
+        "correct": true,
+        "pattern_before": "M_____",
+        "candidates": [
+          {
+            "guess": "MARVEL",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 4
+      },
+      {
+        "word": "3D",
+        "guess": "RAKESH",
+        "correct": true,
+        "pattern_before": "_____H",
+        "candidates": [
+          {
+            "guess": "RAKESH",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 5
+      },
+      {
+        "word": "1A",
+        "guess": "ADELAIDE",
+        "correct": false,
+        "pattern_before": "________",
+        "candidates": [
+          {
+            "guess": "ADELAIDE",
+            "confidence": 0.3
+          }
+        ],
+        "confidence": 0.3,
+        "turn": 6
+      },
+      {
+        "word": "8A",
+        "guess": "OSPREY",
+        "correct": false,
+        "pattern_before": "_S____",
+        "candidates": [
+          {
+            "guess": "OSPREY",
+            "confidence": 0.2
+          }
+        ],
+        "confidence": 0.2,
+        "turn": 7
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "____L__",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "current_affairs_fan",
+    "words_solved": 5,
+    "gave_up": false,
+    "final_streak": 3,
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "NADELLA",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "NADELLA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "7A",
+        "guess": "HASINA",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "HASINA",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 2
+      },
+      {
+        "word": "5D",
+        "guess": "ABVP",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "ABVP",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 3
+      },
+      {
+        "word": "4D",
+        "guess": "CUMMINS",
+        "correct": true,
+        "pattern_before": "____I__",
+        "candidates": [
+          {
+            "guess": "CUMMINS",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "6A",
+        "guess": "MARVEL",
+        "correct": true,
+        "pattern_before": "M__V_L",
+        "candidates": [
+          {
+            "guess": "MARVEL",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 5
+      },
+      {
+        "word": "8A",
+        "guess": "ESTELL",
+        "correct": false,
+        "pattern_before": "_S____",
+        "candidates": [
+          {
+            "guess": "ESTELL",
+            "confidence": 0.3
+          },
+          {
+            "guess": "ASATRI",
+            "confidence": 0.2
+          }
+        ],
+        "confidence": 0.3,
+        "turn": 6
+      },
+      {
+        "word": "1A",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "_______N",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 7
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "_____H",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  }
+]

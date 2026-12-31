@@ -1,0 +1,372 @@
+{
+  "dates": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+  ],
+  "arms": {
+    "v0": {
+      "in_band_share": {
+        "mean": 0.38888888888888884,
+        "ci95": [
+          0.2222222222222222,
+          0.5555555555555556
+        ]
+      },
+      "mean_dist": {
+        "mean": 0.9444444444444443,
+        "ci95": [
+          0.5555555555555555,
+          1.4444444444444444
+        ]
+      },
+      "brier": {
+        "mean": 0.25,
+        "ci95": [
+          0.25,
+          0.25
+        ]
+      },
+      "per_persona": {
+        "sports_fan": {
+          "in_band_share": 0.3333333333333333,
+          "mean_dist": 1.0,
+          "mean_solved": 6.833333333333333
+        },
+        "entertainment_fan": {
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 0.6666666666666666,
+          "mean_solved": 6.5
+        },
+        "current_affairs_fan": {
+          "in_band_share": 0.16666666666666666,
+          "mean_dist": 1.1666666666666667,
+          "mean_solved": 6.0
+        }
+      },
+      "days": [
+        {
+          "date": "2026-12-13",
+          "solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 5,
+            "current_affairs_fan": 4
+          },
+          "in_band_share": 0.3333333333333333,
+          "mean_dist": 0.6666666666666666,
+          "brier": 0.25
+        },
+        {
+          "date": "2026-12-14",
+          "solved": {
+            "sports_fan": 8,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 8
+          },
+          "in_band_share": 0.3333333333333333,
+          "mean_dist": 1.3333333333333333,
+          "brier": 0.25
+        },
+        {
+          "date": "2026-12-15",
+          "solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 7
+          },
+          "in_band_share": 0.3333333333333333,
+          "mean_dist": 0.6666666666666666,
+          "brier": 0.25
+        },
+        {
+          "date": "2026-12-16",
+          "solved": {
+            "sports_fan": 5,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 5
+          },
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 0.6666666666666666,
+          "brier": 0.25
+        },
+        {
+          "date": "2026-12-17",
+          "solved": {
+            "sports_fan": 6,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 4
+          },
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 0.3333333333333333,
+          "brier": 0.25
+        },
+        {
+          "date": "2026-12-18",
+          "solved": {
+            "sports_fan": 8,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 8
+          },
+          "in_band_share": 0.0,
+          "mean_dist": 2.0,
+          "brier": 0.25
+        }
+      ]
+    },
+    "static": {
+      "in_band_share": {
+        "mean": 0.5555555555555555,
+        "ci95": [
+          0.4444444444444444,
+          0.6666666666666666
+        ]
+      },
+      "mean_dist": {
+        "mean": 0.5555555555555556,
+        "ci95": [
+          0.38888888888888884,
+          0.7777777777777777
+        ]
+      },
+      "brier": {
+        "mean": 0.25,
+        "ci95": [
+          0.25,
+          0.25
+        ]
+      },
+      "per_persona": {
+        "sports_fan": {
+          "in_band_share": 0.3333333333333333,
+          "mean_dist": 0.8333333333333334,
+          "mean_solved": 6.666666666666667
+        },
+        "entertainment_fan": {
+          "in_band_share": 0.8333333333333334,
+          "mean_dist": 0.3333333333333333,
+          "mean_solved": 5.833333333333333
+        },
+        "current_affairs_fan": {
+          "in_band_share": 0.5,
+          "mean_dist": 0.5,
+          "mean_solved": 6.166666666666667
+        }
+      },
+      "days": [
+        {
+          "date": "2026-12-13",
+          "solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 5
+          },
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 0.3333333333333333,
+          "brier": 0.25
+        },
+        {
+          "date": "2026-12-14",
+          "solved": {
+            "sports_fan": 8,
+            "entertainment_fan": 5,
+            "current_affairs_fan": 7
+          },
+          "in_band_share": 0.3333333333333333,
+          "mean_dist": 1.0,
+          "brier": 0.25
+        },
+        {
+          "date": "2026-12-15",
+          "solved": {
+            "sports_fan": 6,
+            "entertainment_fan": 8,
+            "current_affairs_fan": 5
+          },
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 0.6666666666666666,
+          "brier": 0.25
+        },
+        {
+          "date": "2026-12-16",
+          "solved": {
+            "sports_fan": 5,
+            "entertainment_fan": 5,
+            "current_affairs_fan": 7
+          },
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 0.3333333333333333,
+          "brier": 0.25
+        },
+        {
+          "date": "2026-12-17",
+          "solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 7
+          },
+          "in_band_share": 0.3333333333333333,
+          "mean_dist": 0.6666666666666666,
+          "brier": 0.25
+        },
+        {
+          "date": "2026-12-18",
+          "solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 5,
+            "current_affairs_fan": 6
+          },
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 0.3333333333333333,
+          "brier": 0.25
+        }
+      ]
+    },
+    "v5": {
+      "in_band_share": {
+        "mean": 0.5555555555555555,
+        "ci95": [
+          0.4444444444444444,
+          0.6666666666666666
+        ]
+      },
+      "mean_dist": {
+        "mean": 0.6666666666666666,
+        "ci95": [
+          0.4444444444444444,
+          0.8888888888888888
+        ]
+      },
+      "brier": {
+        "mean": 0.14901832559440736,
+        "ci95": [
+          0.1168519606006357,
+          0.1754006604269539
+        ]
+      },
+      "per_persona": {
+        "sports_fan": {
+          "in_band_share": 0.5,
+          "mean_dist": 0.8333333333333334,
+          "mean_solved": 5.0
+        },
+        "entertainment_fan": {
+          "in_band_share": 0.5,
+          "mean_dist": 0.5,
+          "mean_solved": 5.0
+        },
+        "current_affairs_fan": {
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 0.6666666666666666,
+          "mean_solved": 5.0
+        }
+      },
+      "days": [
+        {
+          "date": "2026-12-13",
+          "solved": {
+            "sports_fan": 3,
+            "entertainment_fan": 4,
+            "current_affairs_fan": 5
+          },
+          "in_band_share": 0.3333333333333333,
+          "mean_dist": 1.0,
+          "brier": 0.1906471150531333
+        },
+        {
+          "date": "2026-12-14",
+          "solved": {
+            "sports_fan": 6,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 7
+          },
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 0.3333333333333333,
+          "brier": 0.16849387924791706
+        },
+        {
+          "date": "2026-12-15",
+          "solved": {
+            "sports_fan": 7,
+            "entertainment_fan": 4,
+            "current_affairs_fan": 5
+          },
+          "in_band_share": 0.3333333333333333,
+          "mean_dist": 0.6666666666666666,
+          "brier": 0.11777558313656099
+        },
+        {
+          "date": "2026-12-16",
+          "solved": {
+            "sports_fan": 3,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 6
+          },
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 0.6666666666666666,
+          "brier": 0.1738451170296991
+        },
+        {
+          "date": "2026-12-17",
+          "solved": {
+            "sports_fan": 5,
+            "entertainment_fan": 4,
+            "current_affairs_fan": 5
+          },
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 0.3333333333333333,
+          "brier": 0.08307140216921018
+        },
+        {
+          "date": "2026-12-18",
+          "solved": {
+            "sports_fan": 6,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 2
+          },
+          "in_band_share": 0.6666666666666666,
+          "mean_dist": 1.0,
+          "brier": 0.16027685692992355
+        }
+      ]
+    }
+  },
+  "comparisons": {
+    "v5_minus_v0": {
+      "in_band_share_diff": [
+        0.16666666666666666,
+        0.0,
+        0.38888888888888884
+      ],
+      "mean_dist_diff": [
+        -0.27777777777777773,
+        -0.6666666666666666,
+        0.11111111111111112
+      ],
+      "brier_diff": [
+        -0.10098167440559264,
+        -0.13314803939936432,
+        -0.07459933957304611
+      ]
+    },
+    "v5_minus_static": {
+      "in_band_share_diff": [
+        0.0,
+        -0.2222222222222222,
+        0.2222222222222222
+      ],
+      "mean_dist_diff": [
+        0.11111111111111112,
+        -0.3333333333333333,
+        0.5
+      ],
+      "brier_diff": [
+        -0.10098167440559264,
+        -0.13314803939936432,
+        -0.07459933957304611
+      ]
+    }
+  }
+}

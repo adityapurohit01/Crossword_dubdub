@@ -1,38 +1,49 @@
 # dubdub Self-Improving News Crossword Engine
 
-Hybrid Bayesian surrogate + ACE incremental playbook engine that turns daily news into 9x9, 8-word crosswords tuned so three distinct reader personas each land in the `[5, 6]` solved-word target band.
+Hybrid Bayesian logistic regression surrogate + ACE incremental playbook engine that turns daily news into `9x9`, 8-word crosswords tuned so three distinct reader personas (`sports_fan`, `entertainment_fan`, `current_affairs_fan`) each land in the `[5, 6]` solved-word target band.
 
-## Setup
+## Architecture
 
-1. Place the read-only starter files into `assignment/`:
-   - `assignment/brief.pdf`
-   - `assignment/check_puzzle.py`
-   - `assignment/sample_puzzle.json`
-2. Copy `.env.example` to `.env` and add your API keys (`NEWSAPI_AI_KEY`, `GEMINI_API_KEY`, and optionally `ANTHROPIC_API_KEY`).
-3. Create the virtual environment and install dependencies with `uv`:
+```text
+Daily News (IndianExpressArchive / IndianRss / Gdelt / NewsApiAi / Mock)
+   │  (raw bodies -> gitignored data/corpora/; metadata -> runs/manifests/)
+   ▼
+CREATOR: Extract 3-tier clues -> Deterministic + Batched Fairness Gate
+         -> MRV/Beam 9x9 Grid Search (<=2,000 legal layouts)
+         -> Stage-A Analytical Top-50 -> Stage-B 500x Vectorized NumPy MC
+   │
+   ├── PublicPuzzle (no answers, topics, URLs) ──► FROZEN PLAYER (AST-isolated)
+   │                                                  │
+   └── Bayesian MAP/Laplace Refit + ACE Delta ◄───────┴── Play Traces (3/4/6 limits)
+```
+
+## Quickstart
+
+1. Install dependencies with `uv`:
    ```bash
    uv sync --extra dev
+   ```
+2. Copy `.env.example` to `.env` and set `GEMINI_API_KEY` (and optionally `ANTHROPIC_API_KEY` / `NEWSAPI_AI_KEY`).
+3. Verify the test suite (`mock` mode, zero network calls) and official checker:
+   ```bash
+   uv run pytest -v
+   python assignment/check_puzzle.py deliverables/final-1.json deliverables/final-2.json deliverables/final-3.json
    ```
 
 ## CLI Commands
 
 ```bash
-uv run xword --help
 uv run xword fetch --date 2026-12-31
-uv run xword run --config config.yaml
-uv run xword eval --config config.yaml
-uv run xword final --run-id <id> --dates 2026-12-31,2027-01-01,2027-01-02
+uv run xword run --config config.yaml --run-id live-v1
+uv run xword eval --config config.yaml --run-id live-v1
+uv run xword final --run-id live-v1 --dates 2026-12-29,2026-12-30,2026-12-31
 uv run xword inspect deliverables/final-1.json
 ```
 
-## Architecture
+## Deliverables
 
-- **News Layer (`src/xword/news/`)**: Deterministic daily corpus fetching via NewsAPI.ai (primary), Indian English RSS + `trafilatura` (live fallback), and `MockNewsSource` (offline tests). Raw bodies stay in gitignored `data/`; lightweight manifests go in `runs/`.
-- **Frozen Player (`src/xword/player/`)**: Strictly isolated from `creator/` via AST tests. Simulates `sports_fan` (3 misses), `entertainment_fan` (4 misses), and `current_affairs_fan` (6 misses) with SHA-256 freeze verification.
-- **Creator (`src/xword/creator/`)**: Candidate & 3-tier clue extraction, deterministic + fairness validation, MRV/beam 9x9 grid search, Bayesian logistic regression (`N(0, 2I)` prior, Newton MAP + Laplace + Thompson sampling), two-stage vectorized NumPy MC selector, and ACE JSON-delta playbook reflector.
-
-## Running Tests
-
-```bash
-uv run pytest
-```
+- `deliverables/final-1.json`, `final-2.json`, `final-3.json`: Frozen-creator final crosswords with embedded 3-persona plays (all passing `assignment/check_puzzle.py`).
+- `deliverables/improvement_log.md`: Code-generated per-round calibration & trace summary from `runs/live-v1/`.
+- `deliverables/ONE_PAGE.md`: One-page engineering & experimental writeup grounded in logged artifacts.
+- `deliverables/play.html`: Standalone zero-server browser crossword player for the 3 final puzzles (generated via `python scripts/build_play_html.py`).
+- `docs/WALKTHROUGH_NOTES.md`: Technical defense sheet covering the Player harness, Bayesian surrogate, and two-stage MC optimizer.

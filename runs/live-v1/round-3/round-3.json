@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-24",
+  "grid": [
+    "CHOPDA#S#",
+    "###U###U#",
+    "#SANTOSH#",
+    "#R#E###A#",
+    "#I##J##N#",
+    "#D#SALMAN",
+    "#E##P####",
+    "#VIDARBHA",
+    "#I##N####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CHOPDA",
+      "clue": "Badminton coach praising a national title winner's relentless grit.",
+      "topic": "sports",
+      "source": {
+        "title": "Dhruv Negi, a retriever with a smash, wins badminton Nationals title",
+        "url": "https://indianexpress.com/article/sports/badminton/dhruv-negi-retriever-smash-wins-badminton-nationals-title-11020151/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "PUNE",
+      "clue": "Maharashtrian city whose police are probing a massive bank fraud case",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bank of India suspends digital banking services amid persistent cyberattack attempts",
+        "url": "https://indianexpress.com/article/business/bank-of-india-online-banking-services-suspended-11020093/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "SUHANA",
+      "clue": "Actor who made her theatrical debut alongside her father in King.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Karan Johar praises King; calls Suhana Khan a worthy successor to Shah Rukh Khan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-praises-king-calls-suhana-khan-a-worthy-successor-to-shah-rukh-khan-11019842/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "SANTOSH",
+      "clue": "MNRE secretary Kumar Sarangi who explained rooftop solar grid challenges",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MNRE pushes battery storage at distribution transformers to tackle rooftop solar challenges",
+        "url": "https://indianexpress.com/article/business/rooftop-solar-battery-storage-grid-stability-11020124/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "SRIDEVI",
+      "clue": "Star who dazzled in Mr India with the hit song Hawa Hawai.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anil Kapoor\u2019s Mr India makes you question how mainstream Bollywood has lost its soul",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anil-kapoors-mr-india-makes-you-question-how-mainstream-bollywood-has-lost-its-soul-11019778/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "JAPAN",
+      "clue": "Island country accounting for a major share of FDI alongside Singapore",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Small net FDI inflow of $42 million in Oct after worst month in over 15 years",
+        "url": "https://indianexpress.com/article/business/small-net-fdi-inflow-42-million-october-rbi-11019994/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "SALMAN",
+      "clue": "Mega-star whose praise at a grand finale sparked online fan debates.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Qazi Touqeer on Salman Khan\u2019s 30-minute call and Bigg Boss 20 loss: \u2018Bigger than the trophy\u2019",
+        "url": "https://indianexpress.com/article/entertainment/television/qazi-touqeer-on-salman-khans-30-minute-call-and-bigg-boss-20-loss-11020071/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "VIDARBHA",
+      "clue": "Team that fell short by 1 run against Andhra in List A action.",
+      "topic": "sports",
+      "source": {
+        "title": "Yashasvi Jaiswal hits third straight Vijay Hazare ton a day after ODI omission",
+        "url": "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-third-straight-vijay-hazare-ton-odi-omission-wrap-11019992/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "VIDARBHA"
+        },
+        {
+          "word": "4D",
+          "guess": "SRIDEVI"
+        },
+        {
+          "word": "6A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1A",
+          "guess": "CHOPDA"
+        },
+        {
+          "word": "2D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "5D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "4A",
+          "guess": "SANTOSH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "SRIDEVI"
+        },
+        {
+          "word": "3D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "2D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "6A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "7A",
+          "guess": "VIDARBHA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "4A",
+          "guess": "SANTOSH"
+        },
+        {
+          "word": "3D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "4D",
+          "guess": "SRIDEVI"
+        },
+        {
+          "word": "5D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "6A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "7A",
+          "guess": "VIDARBHA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

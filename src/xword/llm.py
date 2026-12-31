@@ -223,7 +223,11 @@ class LLMClient:
         last_err: Exception | None = None
         for attempt in range(self.config.llm.max_retries + 1):
             try:
-                raw_text, in_tok, out_tok = self._call_live_provider(
+                from concurrent.futures import ThreadPoolExecutor
+
+                ex = ThreadPoolExecutor(max_workers=1)
+                fut = ex.submit(
+                    self._call_live_provider,
                     provider=provider,
                     model=model,
                     system_instruction=system_instruction,
@@ -232,6 +236,10 @@ class LLMClient:
                     max_output_tokens=max_output_tokens,
                     schema=schema,
                 )
+                try:
+                    raw_text, in_tok, out_tok = fut.result(timeout=75.0)
+                finally:
+                    ex.shutdown(wait=False, cancel_futures=True)
                 validated = response_model.model_validate_json(raw_text)
                 cost = estimate_cost_usd(model, in_tok, out_tok)
                 if use_cache:

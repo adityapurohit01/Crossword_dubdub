@@ -1,0 +1,356 @@
+[
+  {
+    "persona": "sports_fan",
+    "words_solved": 7,
+    "gave_up": false,
+    "final_streak": 1,
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "LAKERS",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "LAKERS",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "2A",
+        "guess": "TRUMP",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "TRUMP",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "6A",
+        "guess": "SALMAN",
+        "correct": true,
+        "pattern_before": "S_____",
+        "candidates": [
+          {
+            "guess": "SALMAN",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 3
+      },
+      {
+        "word": "3D",
+        "guess": "MARSH",
+        "correct": true,
+        "pattern_before": "M____",
+        "candidates": [
+          {
+            "guess": "MARSH",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "5D",
+        "guess": "TILAK",
+        "correct": true,
+        "pattern_before": "__L__",
+        "candidates": [
+          {
+            "guess": "TILAK",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 5
+      },
+      {
+        "word": "7A",
+        "guess": "KATRINA",
+        "correct": true,
+        "pattern_before": "K______",
+        "candidates": [
+          {
+            "guess": "KATRINA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 6
+      },
+      {
+        "word": "5A",
+        "guess": "TEXAS",
+        "correct": true,
+        "pattern_before": "T___S",
+        "candidates": [
+          {
+            "guess": "TEXAS",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 7
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "______A",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "entertainment_fan",
+    "words_solved": 8,
+    "gave_up": false,
+    "final_streak": 0,
+    "attempts": [
+      {
+        "word": "2A",
+        "guess": "TRUMP",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "TRUMP",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "3D",
+        "guess": "MARSH",
+        "correct": true,
+        "pattern_before": "M____",
+        "candidates": [
+          {
+            "guess": "MARSH",
+            "confidence": 0.95
+          },
+          {
+            "guess": "MITCH",
+            "confidence": 0.7
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "6A",
+        "guess": "SALMAN",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "SALMAN",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 3
+      },
+      {
+        "word": "7A",
+        "guess": "KATRINA",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "KATRINA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "4D",
+        "guess": "DEEPIKA",
+        "correct": true,
+        "pattern_before": "______A",
+        "candidates": [
+          {
+            "guess": "DEEPIKA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 5
+      },
+      {
+        "word": "5D",
+        "guess": "TILAK",
+        "correct": true,
+        "pattern_before": "__L_K",
+        "candidates": [
+          {
+            "guess": "TILAK",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 6
+      },
+      {
+        "word": "1D",
+        "guess": "LAKERS",
+        "correct": true,
+        "pattern_before": "_____S",
+        "candidates": [
+          {
+            "guess": "LAKERS",
+            "confidence": 0.85
+          }
+        ],
+        "confidence": 0.85,
+        "turn": 7
+      },
+      {
+        "word": "5A",
+        "guess": "TEXAS",
+        "correct": true,
+        "pattern_before": "T___S",
+        "candidates": [
+          {
+            "guess": "TEXAS",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "current_affairs_fan",
+    "words_solved": 7,
+    "gave_up": false,
+    "final_streak": 1,
+    "attempts": [
+      {
+        "word": "2A",
+        "guess": "TRUMP",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "TRUMP",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "3D",
+        "guess": "MARSH",
+        "correct": true,
+        "pattern_before": "M____",
+        "candidates": [
+          {
+            "guess": "MARSH",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "5A",
+        "guess": "TEXAS",
+        "correct": true,
+        "pattern_before": "____S",
+        "candidates": [
+          {
+            "guess": "TEXAS",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 3
+      },
+      {
+        "word": "5D",
+        "guess": "TILAK",
+        "correct": true,
+        "pattern_before": "T____",
+        "candidates": [
+          {
+            "guess": "TILAK",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 4
+      },
+      {
+        "word": "6A",
+        "guess": "SALMAN",
+        "correct": true,
+        "pattern_before": "__L___",
+        "candidates": [
+          {
+            "guess": "SALMAN",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 5
+      },
+      {
+        "word": "7A",
+        "guess": "KATRINA",
+        "correct": true,
+        "pattern_before": "K______",
+        "candidates": [
+          {
+            "guess": "KATRINA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 6
+      },
+      {
+        "word": "1D",
+        "guess": "LAKERS",
+        "correct": true,
+        "pattern_before": "_____S",
+        "candidates": [
+          {
+            "guess": "LAKERS",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 7
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "______A",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  }
+]

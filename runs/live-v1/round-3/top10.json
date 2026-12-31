@@ -1,0 +1,462 @@
+[
+  {
+    "rank": 1,
+    "answers": [
+      "CHOPDA",
+      "PUNE",
+      "SUHANA",
+      "SANTOSH",
+      "SRIDEVI",
+      "JAPAN",
+      "SALMAN",
+      "VIDARBHA"
+    ],
+    "tiers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1
+    ],
+    "objective": 1.8475,
+    "quality_score": 0.875,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 6.0,
+        "p_in_band": 0.654,
+        "expected_dist_from_band": 0.392
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.65,
+        "p_in_band": 0.682,
+        "expected_dist_from_band": 0.364
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.016,
+        "p_in_band": 0.654,
+        "expected_dist_from_band": 0.394
+      }
+    ],
+    "reason": "Winner"
+  },
+  {
+    "rank": 2,
+    "answers": [
+      "KIREN",
+      "BARABATI",
+      "VIDARBHA",
+      "ARSHDEEP",
+      "SRIDEVI",
+      "RAEES",
+      "ODISHA",
+      "PUNE"
+    ],
+    "tiers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1
+    ],
+    "objective": 1.804,
+    "quality_score": 0.9125,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.348,
+        "p_in_band": 0.636,
+        "expected_dist_from_band": 0.456
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.53,
+        "p_in_band": 0.704,
+        "expected_dist_from_band": 0.354
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.978,
+        "p_in_band": 0.62,
+        "expected_dist_from_band": 0.426
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0435"
+  },
+  {
+    "rank": 3,
+    "answers": [
+      "KIREN",
+      "BANDRA",
+      "VIDARBHA",
+      "ARSHDEEP",
+      "SRIDEVI",
+      "RAEES",
+      "ODISHA",
+      "JAPAN"
+    ],
+    "tiers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "objective": 1.7984,
+    "quality_score": 0.9,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.502,
+        "p_in_band": 0.606,
+        "expected_dist_from_band": 0.466
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.7,
+        "p_in_band": 0.726,
+        "expected_dist_from_band": 0.324
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.998,
+        "p_in_band": 0.62,
+        "expected_dist_from_band": 0.428
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0491"
+  },
+  {
+    "rank": 4,
+    "answers": [
+      "KIREN",
+      "BARABATI",
+      "VIDARBHA",
+      "ARSHDEEP",
+      "ORACLE",
+      "RAEES",
+      "ODISHA",
+      "THAPPAD"
+    ],
+    "tiers": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "objective": 1.7981,
+    "quality_score": 0.9125,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.576,
+        "p_in_band": 0.652,
+        "expected_dist_from_band": 0.42
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.262,
+        "p_in_band": 0.668,
+        "expected_dist_from_band": 0.42
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.056,
+        "p_in_band": 0.64,
+        "expected_dist_from_band": 0.426
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0494"
+  },
+  {
+    "rank": 5,
+    "answers": [
+      "KIREN",
+      "JAPAN",
+      "VIDARBHA",
+      "ARSHDEEP",
+      "BANDRA",
+      "ORACLE",
+      "RAEES",
+      "THAPPAD"
+    ],
+    "tiers": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "objective": 1.7765,
+    "quality_score": 0.825,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.368,
+        "p_in_band": 0.612,
+        "expected_dist_from_band": 0.454
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.648,
+        "p_in_band": 0.674,
+        "expected_dist_from_band": 0.376
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.002,
+        "p_in_band": 0.652,
+        "expected_dist_from_band": 0.39
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0710"
+  },
+  {
+    "rank": 6,
+    "answers": [
+      "KIREN",
+      "BANDRA",
+      "VIDARBHA",
+      "ARSHDEEP",
+      "ORACLE",
+      "RAEES",
+      "ODISHA",
+      "CHOPDA"
+    ],
+    "tiers": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "objective": 1.7639,
+    "quality_score": 0.8875,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.606,
+        "p_in_band": 0.614,
+        "expected_dist_from_band": 0.462
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.168,
+        "p_in_band": 0.658,
+        "expected_dist_from_band": 0.43
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.996,
+        "p_in_band": 0.662,
+        "expected_dist_from_band": 0.402
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0836"
+  },
+  {
+    "rank": 7,
+    "answers": [
+      "SIDDHARTH",
+      "PAKISTAN",
+      "PUNE",
+      "THAPPAD",
+      "JAPAN",
+      "CHOPDA",
+      "HARYANA",
+      "ODISHA"
+    ],
+    "tiers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "objective": 1.7525,
+    "quality_score": 0.925,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.4,
+        "p_in_band": 0.594,
+        "expected_dist_from_band": 0.464
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.618,
+        "p_in_band": 0.644,
+        "expected_dist_from_band": 0.394
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.924,
+        "p_in_band": 0.668,
+        "expected_dist_from_band": 0.372
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0950"
+  },
+  {
+    "rank": 8,
+    "answers": [
+      "JHARKHAND",
+      "GAMBHIR",
+      "HARYANA",
+      "YUVAA",
+      "UGANDA",
+      "KARAN",
+      "KIREN",
+      "CHOPDA"
+    ],
+    "tiers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "objective": 1.7503,
+    "quality_score": 0.875,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.942,
+        "p_in_band": 0.672,
+        "expected_dist_from_band": 0.372
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.6,
+        "p_in_band": 0.72,
+        "expected_dist_from_band": 0.31
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.444,
+        "p_in_band": 0.522,
+        "expected_dist_from_band": 0.574
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0972"
+  },
+  {
+    "rank": 9,
+    "answers": [
+      "KIREN",
+      "BARABATI",
+      "VIDARBHA",
+      "ARSHDEEP",
+      "SRIDEVI",
+      "RAEES",
+      "ODISHA",
+      "JAPAN"
+    ],
+    "tiers": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "objective": 1.7433,
+    "quality_score": 0.9125,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.974,
+        "p_in_band": 0.626,
+        "expected_dist_from_band": 0.456
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.27,
+        "p_in_band": 0.67,
+        "expected_dist_from_band": 0.41
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.022,
+        "p_in_band": 0.616,
+        "expected_dist_from_band": 0.434
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.1042"
+  },
+  {
+    "rank": 10,
+    "answers": [
+      "EXPRESSO",
+      "PUNE",
+      "SUHANA",
+      "SANTOSH",
+      "SRIDEVI",
+      "JAPAN",
+      "SALMAN",
+      "VIDARBHA"
+    ],
+    "tiers": [
+      3,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "objective": 1.7376,
+    "quality_score": 0.9,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.546,
+        "p_in_band": 0.636,
+        "expected_dist_from_band": 0.442
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 6.044,
+        "p_in_band": 0.672,
+        "expected_dist_from_band": 0.368
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.116,
+        "p_in_band": 0.594,
+        "expected_dist_from_band": 0.462
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.1099"
+  }
+]

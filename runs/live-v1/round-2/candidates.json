@@ -1,0 +1,569 @@
+[
+  {
+    "answer": "ABHISHEK",
+    "article_id": "1e81a2c73b89",
+    "topic": "sports",
+    "evidence_span": "Swashbuckling India opener Abhishek Sharma opened up about his conversation with Vaibhav Sooryavanshi",
+    "clues": {
+      "1": "Opener talks mentoring teen prodigy Sooryavanshi",
+      "2": "Top-order batter acts as an elder brother in cricket chat",
+      "3": "Left-arm spinner who top-scored with 48 against Sri Lanka"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "BRISBANE",
+    "article_id": "6d4a8f7458c6",
+    "topic": "sports",
+    "evidence_span": "Even before making its Olympic debut at LA28, squash faces the prospect of being left out of the Brisbane 2032 Olympics.",
+    "clues": {
+      "1": "City targeted by squash advocates for 2032 Games",
+      "2": "Australian host needing to pick four extra sports",
+      "3": "Location where a final IOC decision is set for April 2027"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "BUDAPEST",
+    "article_id": "4e4ace8de856",
+    "topic": "sports",
+    "evidence_span": "After hosting a pilot event in Budapest earlier this year, the Total Chess tour will begin the full-fledged season in Chennai",
+    "clues": {
+      "1": "City that hosted the pilot Total Chess tour event",
+      "2": "Hungarian capital preceding Chennai's new tournament",
+      "3": "Site where the initial test run of the tour occurred"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "HEATHROW",
+    "article_id": "94d2215ef2e8",
+    "topic": "sports",
+    "evidence_span": "On 9 December while on the way to the Heathrow airport in London we noticed that my passport was missing",
+    "clues": {
+      "1": "London transport hub linked to Nihal's passport theft",
+      "2": "Airport route where a chess star's wallet went missing",
+      "3": "Destination en route to which a grandmaster lost cash and cards"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ISTANBUL",
+    "article_id": "94d2215ef2e8",
+    "topic": "sports",
+    "evidence_span": "Nihal is one of India\u2019s top contenders at the upcoming World Rapid and Blitz Championship in Istanbul.",
+    "clues": {
+      "1": "Turkish city hosting the upcoming World Rapid and Blitz",
+      "2": "Destination for Nihal's next major over-the-board test",
+      "3": "Upcoming championship site where India fields top contenders"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MANDHANA",
+    "article_id": "5f57ba3db044",
+    "topic": "sports",
+    "evidence_span": "When Smriti Mandhana was appointed India\u2019s full-time captain in October, she was asked whether the added responsibility would affect her batting.",
+    "clues": {
+      "1": "India's captain whose batting thrives under new duties",
+      "2": "Left-handed opener matching legend records in ODIs",
+      "3": "Star who scored 137 against South Africa on Tuesday"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ZIMBABWE",
+    "article_id": "5f57ba3db044",
+    "topic": "sports",
+    "evidence_span": "She made 32 and 0 against Zimbabwe, then 40, 66 and 137 against South Africa.",
+    "clues": {
+      "1": "Nation facing India in Mandhana's early captaincy run",
+      "2": "African side conceding scores of 32 and zero to the skipper",
+      "3": "Team played just before the recent South Africa ODI series"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CHENNAI",
+    "article_id": "4e4ace8de856",
+    "topic": "sports",
+    "evidence_span": "The first edition of the Total Chess World Championship Tour will start in Chennai, the epicentre of chess in India, in March next year.",
+    "clues": {
+      "1": "Indian hub locked in for a three-year chess tour deal",
+      "2": "Tamil Nadu capital slated to host elite grandmasters",
+      "3": "City home to legends Anand, Gukesh, and Vaishali"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "LANNING",
+    "article_id": "5f57ba3db044",
+    "topic": "sports",
+    "evidence_span": "taking her level with Meg Lanning for the most hundreds in women\u2019s ODIs.",
+    "clues": {
+      "1": "Australian great tied with Mandhana for ODI centuries",
+      "2": "Former record holder for most hundreds in women's ODIs",
+      "3": "Meg who shares a landmark milestone with India's skipper"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "TAPASYA",
+    "article_id": "6cc80d1bfb1c",
+    "topic": "sports",
+    "evidence_span": "She calls it \u201ctapasya\u201d (or meditation).",
+    "clues": {
+      "1": "Meditation term used by Chithambaram for her role",
+      "2": "Sanskrit word for spiritual toil defining cricket admin",
+      "3": "Concept invoked by the pioneering CEO to describe her duty"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GAUTAM",
+    "article_id": "778427d947ea",
+    "topic": "sports",
+    "evidence_span": "Gautam Gambhir has not attended a press conference since his verbal blitzkrieg on 1 December.",
+    "clues": {
+      "1": "Coach whose press conference absence follows a blitzkrieg",
+      "2": "Outspoken leader staying away from media microphones",
+      "3": "BCCI figure tied to a stern diktat on public appearances"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GOOGLE",
+    "article_id": "20c9bfbb887d",
+    "topic": "sports",
+    "evidence_span": "grand finale of Google Play Arena 2026",
+    "clues": {
+      "1": "Tech giant backing a 2026 arena gaming finale",
+      "2": "Sponsor of the esports championship featuring Dhoni's team",
+      "3": "Brand whose Play Arena final took place at Mukesh Mills"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KERALA",
+    "article_id": "6cc80d1bfb1c",
+    "topic": "sports",
+    "evidence_span": "Minu Chithambaram, CEO of the Kerala Cricket Association, sees herself in the girl.",
+    "clues": {
+      "1": "State whose cricket association made administrative history",
+      "2": "Southern region led by a groundbreaking female CEO",
+      "3": "Association where Minu Chithambaram serves at the helm"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MUMBAI",
+    "article_id": "20c9bfbb887d",
+    "topic": "sports",
+    "evidence_span": "Mukesh Mills in Mumbai.",
+    "clues": {
+      "1": "Coastal city hosting the Google Play Arena finale",
+      "2": "Metropolis where Mukesh Mills staged an esports showdown",
+      "3": "Urban venue where Dhoni launched his Mahi Clutchers team"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "RAJKOT",
+    "article_id": "1e81a2c73b89",
+    "topic": "sports",
+    "evidence_span": "international home debut against Sri Lanka in Rajkot on Tuesday.",
+    "clues": {
+      "1": "Host city for the first T20I against Sri Lanka",
+      "2": "Gujarat venue where young Sooryavanshi debuted",
+      "3": "Location of JioStar where Abhishek praised his teammate"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SAURAV",
+    "article_id": "6d4a8f7458c6",
+    "topic": "sports",
+    "evidence_span": "Saurav Ghosal, India\u2019s most accomplished squash player, hopes Australia\u2019s rich history in the sport can tilt the scales in its favour.",
+    "clues": {
+      "1": "Ghosal campaigning for squash at the 2032 Olympics",
+      "2": "India's top squash pioneer backing Australian bids",
+      "3": "Accomplished racket star who spoke to The Indian Express"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ANAND",
+    "article_id": "4e4ace8de856",
+    "topic": "sports",
+    "evidence_span": "home to five-time World Champion Viswanathan Anand",
+    "clues": {
+      "1": "Five-time world champion calling Chennai home",
+      "2": "Indian chess legend defeated by Carlsen in 2013",
+      "3": "Iconic grandmaster preceded by Gukesh and Vaishali in the city"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "DHONI",
+    "article_id": "20c9bfbb887d",
+    "topic": "sports",
+    "evidence_span": "Former India captain Mahendra Singh Dhoni has backed India\u2019s esports ecosystem to make a mark on the global stage",
+    "clues": {
+      "1": "Former India cricket captain backing esports potential",
+      "2": "Legendary wicketkeeper managing the Mahi Clutchers squad",
+      "3": "Icon who compared open gaming trials to state cricket"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CHINMAYI",
+    "article_id": "41a1c499b4bf",
+    "topic": "entertainment",
+    "evidence_span": "actor Chinmayi Sripaada",
+    "clues": {
+      "2": "Vocal artist calls out a veteran Bollywood actor's roundtable snub.",
+      "3": "She famously quote-tweeted the incident with 'C\u2019est \u00e7a'."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MOHANLAL",
+    "article_id": "5fe32ebb8311",
+    "topic": "entertainment",
+    "evidence_span": "Mohanlal says he",
+    "clues": {
+      "2": "Veteran Malayalam cinema icon fights unauthorized identity use in court."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GENELIA",
+    "article_id": "abc1b157e450",
+    "topic": "entertainment",
+    "evidence_span": "promo featuring Genelia Deshmukh",
+    "clues": {
+      "2": "Actress interrogates hosts in a funny dinner party video reveal.",
+      "3": "She enlists the help of cook Dilip to tie up the reality show hosts."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GOVINDA",
+    "article_id": "4ed57668180a",
+    "topic": "entertainment",
+    "evidence_span": "popular Bollywood star Govinda",
+    "clues": {
+      "2": "Bollywood star brings iconic filmography nostalgia to a reality show.",
+      "3": "He joked in a promo that fans will now see 'Ally No. 1'."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MALAIKA",
+    "article_id": "30d4ee3fdf5c",
+    "topic": "entertainment",
+    "evidence_span": "rapid-fire round, Malaika Arora",
+    "clues": {
+      "2": "Special episode guest spots a fellow panelist losing interest on TV.",
+      "3": "She watched Samay Raina yawn while Farah Khan answered questions."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NETFLIX",
+    "article_id": "abc1b157e450",
+    "topic": "entertainment",
+    "evidence_span": "Netflix India also",
+    "clues": {
+      "2": "Streaming platform drops a playful host-interrogation promo.",
+      "3": "Riteish joked that this platform's legal team would eat them alive."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SUHANA",
+    "article_id": "4b6e8aa13f0c",
+    "topic": "entertainment",
+    "evidence_span": "daughter and co-star Suhana Khan",
+    "clues": {
+      "2": "Star kid makes her theatrical debut alongside her famous dad."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "DELHI",
+    "article_id": "5fe32ebb8311",
+    "topic": "entertainment",
+    "evidence_span": "Delhi High Court",
+    "clues": {
+      "2": "Capital city's high court issued a John Doe order for a veteran actor."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "DUBAI",
+    "article_id": "4b6e8aa13f0c",
+    "topic": "entertainment",
+    "evidence_span": "Dubai recently witnessed",
+    "clues": {
+      "2": "Middle Eastern hub hosts massive promotional skydivers and fan meetups.",
+      "3": "The star spent December 19 and 20 meeting admirers in this glittering emirate."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KARAN",
+    "article_id": "5664a5ec6779",
+    "topic": "entertainment",
+    "evidence_span": "Almost a year after Karan Johar",
+    "clues": {
+      "2": "Top filmmaker discusses why he took legal action over body language jokes.",
+      "3": "He defended his effeminate side during an appearance on his own chat show."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KUNAL",
+    "article_id": "4ed57668180a",
+    "topic": "entertainment",
+    "evidence_span": "Kunal Kemmu-hosted",
+    "clues": {
+      "2": "Actor-turned-host leads the Amazon Prime Video survival format.",
+      "3": "His reality show previously crowned filmmaker Kabir Khan's wife as winner."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SAMAY",
+    "article_id": "30d4ee3fdf5c",
+    "topic": "entertainment",
+    "evidence_span": "Comedian Samay Raina",
+    "clues": {
+      "2": "Internet personality admits he has never actually watched the chat show."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ANIL",
+    "article_id": "41a1c499b4bf",
+    "topic": "entertainment",
+    "evidence_span": "Anil Kapoor, who",
+    "clues": {
+      "2": "Bollywood veteran turns down a host's language request for regional actors.",
+      "3": "He justified his stubborn stance by claiming he could not 'fake it'."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "HEMA",
+    "article_id": "4b1d2e6ced45",
+    "topic": "entertainment",
+    "evidence_span": "Hema Malini rescued",
+    "clues": {
+      "2": "Veteran actress famously rescued two tied-up actors after box office shifts.",
+      "3": "Her success in Seeta Aur Geeta forced a script rewrite for Gehri Chaal."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "JEETENDRA",
+    "article_id": "4b1d2e6ced45",
+    "topic": "entertainment",
+    "evidence_span": "Amitabh Bachchan, Jeetendra",
+    "clues": {
+      "2": "Veteran star remembers getting tied up on a Madras hill set.",
+      "3": "He shared this nostalgic career mishap on Sudhir Chaudhary's YouTube show."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SIDDHARTH",
+    "article_id": "6f57f04e4802",
+    "topic": "entertainment",
+    "evidence_span": "directed by Siddharth Anand",
+    "clues": {
+      "3": "He produces the December release alongside Gauri Khan under Marflix Pictures."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "PAKISTAN",
+    "article_id": "9b6b23479366",
+    "topic": "current_affairs",
+    "evidence_span": "strongly condemned Pakistan\u2019s airstrikes",
+    "clues": {
+      "1": "Nation condemned for cross-border airstrikes on Afghanistan",
+      "2": "South Asian country blamed for heinous acts of aggression",
+      "3": "Attaullah Tarar's ministry launched Operation Ghazab-lil Haq here"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KHATTAR",
+    "article_id": "6d2ad3126985",
+    "topic": "current_affairs",
+    "evidence_span": "Housing and Urban Affairs Minister Manohar Lal Khattar called the Bill",
+    "clues": {
+      "1": "Housing and Urban Affairs Minister who pushed Delhi protection Bill",
+      "2": "Union official criticizing previous AAP administration's housing record",
+      "3": "Leader citing Delhi's TOD policy involving multi-story metro buildings"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "TARIQUE",
+    "article_id": "7e634b6549ef",
+    "topic": "current_affairs",
+    "evidence_span": "accused the Tarique Rahman government",
+    "clues": {
+      "1": "Ousted leader's son accuses this Prime Minister of blocking homecoming",
+      "2": "Dhaka head of government blamed for obstructing a former premier's return",
+      "3": "Sajeeb Wazed claims this administration makes returning difficult"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CLAUDE",
+    "article_id": "11b4baff2a8c",
+    "topic": "current_affairs",
+    "evidence_span": "Claude Code creator Boris Cherny",
+    "clues": {
+      "1": "Code creator Boris Cherny's software tool",
+      "2": "AI assistant making software planning faster than building",
+      "3": "Anthropic product accompanied by a sibling tool named Cowork"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "IPHONE",
+    "article_id": "97098dc8ebbd",
+    "topic": "current_affairs",
+    "evidence_span": "Apple warns iPhone users of security flaw",
+    "clues": {
+      "1": "Apple device targeted in sophisticated security flaw attacks",
+      "2": "Popular smartphone affected by iOS CVE-2026-145459 vulnerability",
+      "3": "Gadget whose mobile backup SQLite database processing required folder patching"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "APPLE",
+    "article_id": "97098dc8ebbd",
+    "topic": "current_affairs",
+    "evidence_span": "Apple has confirmed",
+    "clues": {
+      "1": "Tech giant warning users of a sophisticated security flaw",
+      "2": "Manufacturer rushing patches for an iOS mobile backup vulnerability",
+      "3": "Company whose CVE-2026-145459 flaw was reported by Maddie Stone"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "AWAMI",
+    "article_id": "6346d6edc86a",
+    "topic": "current_affairs",
+    "evidence_span": "organised by the Awami League recently",
+    "clues": {
+      "1": "Political party whose leader Hasina plans a triumphant return",
+      "2": "Bangladesh faction whose exiled president announced a December homecoming",
+      "3": "Organisation whose rally backdrop saw mass arrests and lethal crackdowns"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "DHAKA",
+    "article_id": "6346d6edc86a",
+    "topic": "current_affairs",
+    "evidence_span": "return to Dhaka on Saturday",
+    "clues": {
+      "1": "Capital city where deposed Prime Minister Hasina is heading back",
+      "2": "Destination for over a hundred returning leaders flying in from Kolkata",
+      "3": "Metropolis where Sajeeb Wazed claims the current dispensation blocks arrivals"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NCERT",
+    "article_id": "0b50dd27edaf",
+    "topic": "current_affairs",
+    "evidence_span": "NCERT textbooks have begun recognising unsung heroes",
+    "clues": {
+      "1": "Educational body updating school textbooks to feature unsung heroes",
+      "2": "Curriculum publisher whose new Class I to IX books follow NEP guidelines",
+      "3": "Organisation whose materials were defended by Pralhad Joshi against critics"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NOKIA",
+    "article_id": "1545ca29b353",
+    "topic": "current_affairs",
+    "evidence_span": "Nokia India country head Tarun Chhabra",
+    "clues": {
+      "1": "Former India head Tarun Chhabra takes over BSNL",
+      "2": "Telecom network brand whose veteran executive jumped to state-run BSNL",
+      "3": "Company where Chhabra previously headed the Reliance Jio business account"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "WAZED",
+    "article_id": "7e634b6549ef",
+    "topic": "current_affairs",
+    "evidence_span": "Bangladesh\u2019s ousted prime minister Sheikh Hasina\u2019s son, Sajeeb Wazed",
+    "clues": {
+      "1": "Ousted Prime Minister's son demanding answers for homecoming blocks",
+      "2": "Facebook-posting offspring questioning political rhetoric in Bangladesh",
+      "3": "Sajeeb who claimed his mother wanted to fly in on Victory Day"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "BSNL",
+    "article_id": "1545ca29b353",
+    "topic": "current_affairs",
+    "evidence_span": "Bharat Sanchar Nigam (BSNL)",
+    "clues": {
+      "1": "State-owned telecom operator getting its first private-sector chief",
+      "2": "Struggling public carrier appointing Tarun Chhabra as its new leader",
+      "3": "Enterprise seeking to expand its 4G footprint and ready for 5G services"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "TATA",
+    "article_id": "6e80240e2c8e",
+    "topic": "current_affairs",
+    "evidence_span": "Tata Sons Chairman N Chandrasekaran",
+    "clues": {
+      "1": "Conglomerate chairman warning employees of prolonged economic volatility",
+      "2": "Business group leader involved in a tussle with Noel-led trusts",
+      "3": "Executive who told his corporate team that AI advancement is the new normal"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ANTHROPIC",
+    "article_id": "11b4baff2a8c",
+    "topic": "current_affairs",
+    "evidence_span": "nearly 100 per cent of code within Anthropic is AI-generated",
+    "clues": {
+      "1": "AI firm whose nearly 100 percent of code is now machine-generated",
+      "2": "Startup behind the software singularity creator Boris Cherny",
+      "3": "Company whose codebase no longer requires human hands to type out lines"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "LOK",
+    "article_id": "6d2ad3126985",
+    "topic": "current_affairs",
+    "evidence_span": "with the Lok Sabha approving",
+    "clues": {
+      "1": "Lower house of Parliament clearing the unauthorized buildings Bill",
+      "2": "Legislative chamber passing the Delhi special provisions extension by voice vote",
+      "3": "Assembly where Rahul Kaswan participated in the unauthorized structures debate"
+    },
+    "verifier_score": 5.0
+  }
+]

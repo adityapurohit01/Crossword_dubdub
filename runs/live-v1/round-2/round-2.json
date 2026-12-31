@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "ANTHROPIC",
+    "#O#######",
+    "#KHATTAR#",
+    "#I###A#A#",
+    "#A#K#T#J#",
+    "##MALAIKA",
+    "###R###O#",
+    "BUDAPEST#",
+    "###N#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ANTHROPIC",
+      "clue": "Startup behind the software singularity creator Boris Cherny",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018One engineer now does work of 10-100\u2019: Claude Code creator on the software singularity",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-boris-cherny-claude-code-creator-software-singularity-11017847/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "NOKIA",
+      "clue": "Former India head Tarun Chhabra takes over BSNL",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BSNL gets first private-sector chief in Nokia India\u2019s former head",
+        "url": "https://indianexpress.com/article/business/govt-appoints-former-nokia-india-head-tarun-chhabra-as-bsnl-cmd-for-three-year-term-in-first-private-sector-hire-11018655/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "KHATTAR",
+      "clue": "Housing and Urban Affairs Minister who pushed Delhi protection Bill",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Some unauthorised Delhi buildings now get protection till 2030 as Lok Sabha clears Bill",
+        "url": "https://indianexpress.com/article/india/delhi-unauthorised-structure-encroachment-protection-lok-sabha-bill-nct-delhi-laws-special-provisions-second-amendment-bill-11018688/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "TATA",
+      "clue": "Business group leader involved in a tussle with Noel-led trusts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Sons Chairman Chandrasekaran asks employees to brace for prolonged volatility",
+        "url": "https://indianexpress.com/article/business/tata-sons-n-chandrasekaran-new-year-ai-revenue-volatility-manufacturing-jobs-11018512/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "RAJKOT",
+      "clue": "Gujarat venue where young Sooryavanshi debuted",
+      "topic": "sports",
+      "source": {
+        "title": "I\u2019ll be there as an elder brother: Abhishek on chat with Sooryavanshi in Rajkot",
+        "url": "https://indianexpress.com/article/sports/cricket/abhishek-sharma-chat-vaibhav-sooryavanshi-india-home-debut-11018309/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "KARAN",
+      "clue": "Top filmmaker discusses why he took legal action over body language jokes.",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018I will make him live in that court\u2019: Karan Johar explains defamation suit against CarryMinati",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "MALAIKA",
+      "clue": "She watched Samay Raina yawn while Farah Khan answered questions.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Samay Raina yawns during Koffee with Karan\u2019s rapid fire, says he\u2019s never seen the show",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/samay-raina-yawns-koffee-with-karan-rapid-fire-never-seen-the-show-11018580/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "BUDAPEST",
+      "clue": "City that hosted the pilot Total Chess tour event",
+      "topic": "sports",
+      "source": {
+        "title": "Chennai to host one Total Chess World Championship Tour event for next 3 years",
+        "url": "https://indianexpress.com/article/sports/chess/chennai-total-chess-world-championship-tour-3-year-deal-11017767/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "8A",
+          "guess": "BUDAPEST"
+        },
+        {
+          "word": "4D",
+          "guess": "TATA"
+        },
+        {
+          "word": "6D",
+          "guess": "KARAN"
+        },
+        {
+          "word": "2D",
+          "guess": "NOKIA"
+        },
+        {
+          "word": "1A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "3A",
+          "guess": "KHATTAR"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "7A",
+          "guess": "MALAIKA"
+        },
+        {
+          "word": "1A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "6D",
+          "guess": "KARAN"
+        },
+        {
+          "word": "3A",
+          "guess": "MANOHAR"
+        },
+        {
+          "word": "4D",
+          "guess": "TATA"
+        },
+        {
+          "word": "2D",
+          "guess": "NOKIA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "4D",
+          "guess": "TATA"
+        },
+        {
+          "word": "5D",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "3A",
+          "guess": "KHATTAR"
+        },
+        {
+          "word": "2D",
+          "guess": "NOKIA"
+        },
+        {
+          "word": "6D",
+          "guess": "KARAN"
+        },
+        {
+          "word": "7A",
+          "guess": "MALAIKA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

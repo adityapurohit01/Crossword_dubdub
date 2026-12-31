@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##KERALA#",
+    "##O#A#A##",
+    "##L#E#G##",
+    "D#K#E#O#S",
+    "E#A#S#S#A",
+    "E#T#####N",
+    "PRAYAGRAJ",
+    "T#######A",
+    "I###ITALY"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "KERALA",
+      "clue": "ITPCOS provided technical assistance for the Assembly's \u2018Veendum\u2019 program.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "2.5 crore books, AI-recreated Chief Ministers to feature in Keralam Assembly literary fest",
+        "url": "https://www.thehindu.com/news/national/kerala/25-crore-books-ai-recreated-chief-ministers-to-feature-in-keralam-assembly-literary-fest/article71875706.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "KOLKATA",
+      "clue": "Venue where Sikandar Raza leads his men out this Sunday",
+      "topic": "sports",
+      "source": {
+        "title": "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
+        "url": "https://www.thehindu.com/sport/cricket/final-hurrah-at-home-for-roko/article71874109.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RAEES",
+      "clue": "Bollywood movie tied to a past professional fiasco for a Pakistani star",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mahira Khan \u2018rejected\u2019 India offers after Raees ban, calls Pakistani actors \u2018soft targets\u2019",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/mahira-khan-rejected-india-offers-after-raees-ban-calls-pakistani-actors-soft-targets-11027795/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "LAGOS",
+      "clue": "Nigerian city where a deadly concert riot erupted",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nigerian singer Seyi Vibez issues statement after 3 people die at his concert in Lagos",
+        "url": "https://indianexpress.com/article/entertainment/music/nigerian-singer-seyi-vibez-statement-after-3-people-die-at-lagos-concert-11027816/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "DEEPTI",
+      "clue": "All-rounder who struck twice in the 15th over for India",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa crush India by 7 wickets to take women\u2019s T20I series 2-1",
+        "url": "https://www.thehindu.com/sport/cricket/south-africa-crush-india-by-7-wickets-to-take-womens-t20i-series-2-1/article71874115.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "SANJAY",
+      "clue": "Actor alongside Neetu Kapoor facing backlash for a Dubai event",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anup Jalota defends Neetu Kapoor for attending Dubai event with Pak celebs: \u2018Let them enjoy music\u2019",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/neetu-kapoor-dubai-event-pakistani-actor-humayun-saeed-anup-jalota-defends-11027754/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "PRAYAGRAJ",
+      "clue": "UPESSC Chairman Prashant Kumar defended recent educator tests held in December.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "TGT-PGT row: Rahul accuses Uttar Pradesh government of ruining students' future; Akhilesh says youth disillusioned",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/tgt-pgt-row-rahul-accuses-uttar-pradesh-government-of-ruining-students-future-akhilesh-says-youth-disillusioned/article71875375.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "ITALY",
+      "clue": "Cobblestone-street European setting for a romance K-drama's leads",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kim Seon-ho interview: On \u2018Can This Love Be Translated?\u2019 and all things romance",
+        "url": "https://www.thehindu.com/entertainment/movies/kim-seon-ho-interview-can-this-love-be-translated-go-youn-jung-yoo-young-eun-netflix-kdrama/article70564852.ece",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "2D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "3D",
+          "guess": "LAGOS"
+        },
+        {
+          "word": "4D",
+          "guess": "DEEPTI"
+        },
+        {
+          "word": "1A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "7A",
+          "guess": "SEOUL"
+        },
+        {
+          "word": "6A",
+          "guess": "PRASHANTO"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "LAGOS"
+        },
+        {
+          "word": "2D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "7A",
+          "guess": "ITALY"
+        },
+        {
+          "word": "1A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "5D",
+          "guess": "SANJAY"
+        },
+        {
+          "word": "4D",
+          "guess": "HARDIK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "LAGOS"
+        },
+        {
+          "word": "2D",
+          "guess": "RAEES"
+        },
+        {
+          "word": "6A",
+          "guess": "PRAYAGRAJ"
+        },
+        {
+          "word": "7A",
+          "guess": "PARIS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

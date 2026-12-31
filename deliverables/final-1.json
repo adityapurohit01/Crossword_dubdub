@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "########R",
+    "#VIDARBHA",
+    "#I####A#J",
+    "ARIF##U#E",
+    "#A###AXIS",
+    "#T#S##I#H",
+    "###R##T##",
+    "##ATHLETE",
+    "###T#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "RAJESH",
+      "clue": "Mumbai industry insider who posted about a star paying medical costs",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan steps in to cover medical expenses of lyricist Shailendra\u2019s ailing son Dinesh",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-steps-in-to-cover-medical-expenses-of-lyricist-shailendras-ailing-son-dinesh-11025530/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "VIDARBHA",
+      "clue": "Ranji squad whose top-order batsman recently knocked Tamil Nadu out.",
+      "topic": "sports",
+      "source": {
+        "title": "Staying stable, tweak in stance: How Yash Rathod cracked white-ball code",
+        "url": "https://indianexpress.com/article/sports/cricket/yash-rathod-cracks-white-ball-code-stable-tweak-stance-vidarbha-11026027/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "VIRAT",
+      "clue": "Former Indian team captain who evolved from hot-headed to grounded",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rahul Dravid said Anushka Sharma \u2018was the best thing to happen\u2019 to Virat Kohli: \u2018He became calmer\u2019",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/rahul-dravid-said-virat-kohli-dating-anushka-sharma-best-thing-to-happen-to-him-11025369/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "BAUXITE",
+      "clue": "Major ore excluded from the bulk of minor mineral seizure stats.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Illegally mined mineral seizures jump 5x to Rs 4,045 cr in FY26; court cases fall 88%",
+        "url": "https://indianexpress.com/article/business/illegally-mined-mineral-seizures-jump-5x-to-rs-4045-cr-in-fy26-court-cases-fall-88-11026008/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ARIF",
+      "clue": "Activist who took legal action over a controversial film scene",
+      "topic": "entertainment",
+      "source": {
+        "title": "Complaint filed against Shah Rukh Khan, producers over portrayal of burqa-clad woman in King",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/complaint-filed-against-shah-rukh-khan-over-portrayal-of-burqa-clad-woman-in-king-11025948/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "AXIS",
+      "clue": "Lender that reported a cyber breach while noting zero operational impact.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyberattacks on financial companies doubled in 2026, losses jumped 5x to Rs 419 crore",
+        "url": "https://indianexpress.com/article/business/cyber-security-incidents-rbi-entities-doubled-2026-384-loss-rs-419-crore-11025925/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "SRTT",
+      "clue": "Sir Ratan Tata Trust, given a deadline to resolve trustee disputes.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts row: Charity Commissioner relaxes curbs on SRTT, allows meeting to appoint 3 new trustees",
+        "url": "https://indianexpress.com/article/business/tata-trusts-governance-dispute-noel-tata-11026005/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "ATHLETE",
+      "clue": "Olympics hopeful whose career path detoured into reality TV and WWE.",
+      "topic": "sports",
+      "source": {
+        "title": "Who is Harmilan Bains, double Asian Games medallist, selected for WWE tryouts",
+        "url": "https://indianexpress.com/article/sports/harmilan-bains-double-asian-games-medallist-profile-wwe-tryouts-11025663/",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "VIDARBHA"
+        },
+        {
+          "word": "2D",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "6D",
+          "guess": "SRTT"
+        },
+        {
+          "word": "3D",
+          "guess": "BAUXITE"
+        },
+        {
+          "word": "5A",
+          "guess": "AXIS"
+        },
+        {
+          "word": "4A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "1D",
+          "guess": "RAJESH"
+        },
+        {
+          "word": "6D",
+          "guess": "SRTT"
+        },
+        {
+          "word": "2A",
+          "guess": "VIDARBHA"
+        },
+        {
+          "word": "4A",
+          "guess": "ARIF"
+        },
+        {
+          "word": "3D",
+          "guess": "BAUXITE"
+        },
+        {
+          "word": "7A",
+          "guess": "ATHLETE"
+        },
+        {
+          "word": "5A",
+          "guess": "AXIS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "AXIS"
+        },
+        {
+          "word": "6D",
+          "guess": "SRTT"
+        },
+        {
+          "word": "2D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "2A",
+          "guess": "VIDARBHA"
+        },
+        {
+          "word": "2D",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "3D",
+          "guess": "BAUXITE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

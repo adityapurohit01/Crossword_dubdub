@@ -1,0 +1,539 @@
+[
+  {
+    "answer": "ABHISHEK",
+    "article_id": "0cb9f3cf490a",
+    "topic": "sports",
+    "evidence_span": "Abhishek Sharma hit four sixes",
+    "clues": {
+      "1": "Batsman channels Salim Malik's old trick to launch sixes over the rope.",
+      "2": "Left-handed hitter backs away to leg to pulverize spin bowling.",
+      "3": "Player who once took 32 runs in a single over off Maheesh Theekshana."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MANDHANA",
+    "article_id": "0e3f11b38c88",
+    "topic": "sports",
+    "evidence_span": "Smriti Mandhana notched up",
+    "clues": {
+      "1": "Batting star joins the record books with joint-most hundreds in WODIs.",
+      "2": "Indian cricket captain reclaims the top spot in ICC ODI batting rankings.",
+      "3": "Skipper who smashed 137 runs from 117 deliveries against South Africa."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NAKAMURA",
+    "article_id": "87e9283ec457",
+    "topic": "sports",
+    "evidence_span": "Hikaru Nakamura was all praises",
+    "clues": {
+      "1": "Grandmaster falls to Nihal Sarin and declares 'I have seen future'.",
+      "2": "Chess star defeated in the Speed Championship quarterfinals.",
+      "3": "Player who posted on X praising Indian opponents after an 11.5-9.5 loss."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "VARANASI",
+    "article_id": "51cf5e27e713",
+    "topic": "sports",
+    "evidence_span": "nationals at Varanasi after",
+    "clues": {
+      "1": "National sports event hosts a major age-fraud crackdown.",
+      "2": "City hosting national championships where 45 license statuses changed.",
+      "3": "Location where WFI CEO Vinod Tomar discussed verification issues."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ZIMBABWE",
+    "article_id": "764e1bbb779d",
+    "topic": "sports",
+    "evidence_span": "series win in Zimbabwe in July",
+    "clues": {
+      "1": "Country where Sooryavanshi won MVP in a 3-0 T20I series sweep.",
+      "2": "Nation that lost a series where a teenage prodigy dominated the stat sheets.",
+      "3": "Place where an Indian youngster secured a stellar 196.10 strike rate."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "AADHAAR",
+    "article_id": "51cf5e27e713",
+    "topic": "sports",
+    "evidence_span": "including Aadhar, over the past",
+    "clues": {
+      "1": "Identification document used in federation's age-fraud crackdown.",
+      "2": "Digital verification system relying on OTP to catch cheaters.",
+      "3": "Card whose birth dates were altered by dishonest athletes."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "BUTTLER",
+    "article_id": "6df29b63ec27",
+    "topic": "sports",
+    "evidence_span": "Jos Buttler has compared",
+    "clues": {
+      "1": "Wicket-keeper compares league tussles to the LIV Golf situation.",
+      "2": "English batsman speaks out on high-money league rivalries.",
+      "3": "Player who pondered what anyone would do when offered massive cash."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CARLSEN",
+    "article_id": "87e9283ec457",
+    "topic": "sports",
+    "evidence_span": "champion Magnus Carlsen, who",
+    "clues": {
+      "1": "Five-time world champion waiting as the next test for Nihal Sarin.",
+      "2": "Legendary grandmaster who shared top honors at the London Open Rapid.",
+      "3": "Norwegian star with five Speed Chess Championship titles to his name."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CUTTACK",
+    "article_id": "93504781f85a",
+    "topic": "sports",
+    "evidence_span": "next game in Cuttack on Thursday",
+    "clues": {
+      "1": "Host city for the upcoming T20I match following the Rajkot opener.",
+      "2": "Destination for the Indian squad's next fixture on Thursday.",
+      "3": "Location mentioned as the venue after a five-wicket victory celebration."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "DEVAJIT",
+    "article_id": "9039414517fc",
+    "topic": "sports",
+    "evidence_span": "BCCI secretary Devajit Saikia",
+    "clues": {
+      "1": "BCCI secretary addressing potential lifetime bans for defecting players.",
+      "2": "Cricket official speaking on strict measures against league hoppers.",
+      "3": "Executive named Saikia who weighed in on contract controversies."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KAMINDU",
+    "article_id": "93504781f85a",
+    "topic": "sports",
+    "evidence_span": "Kamindu Mendis came into",
+    "clues": {
+      "1": "Bowler who came into the attack during the final moments of the chase.",
+      "2": "Sri Lankan spinner who faced Naman Dhir at the death.",
+      "3": "Mendis who bowled the last over of a comfortable run chase."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "LANNING",
+    "article_id": "0e3f11b38c88",
+    "topic": "sports",
+    "evidence_span": "Meg Lanning who also has 15 tons",
+    "clues": {
+      "1": "Australian legend who shares the record for most WODI hundreds.",
+      "2": "Batting great whose 15 tons were recently equaled at the top.",
+      "3": "Player whose milestone was matched by an Indian captain in South Africa."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SHREYAS",
+    "article_id": "764e1bbb779d",
+    "topic": "sports",
+    "evidence_span": "Meanwhile, India skipper Shreyas Iyer",
+    "clues": {
+      "1": "India skipper leading the squad against Sri Lanka at Rajkot.",
+      "2": "Captain who won the toss and opted to bowl first in the T20I opener.",
+      "3": "Leader whose surname is Iyer, heading the national team."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "JANSEN",
+    "article_id": "0ab0324476ce",
+    "topic": "sports",
+    "evidence_span": "Marco Jansen did the same",
+    "clues": {
+      "1": "South African all-rounder who retired from the IPL.",
+      "2": "Fast bowler who followed Mitch Marsh in dropping out of the Indian league.",
+      "3": "Punjab pacer linked with offers from rival franchise tournaments."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MENDIS",
+    "article_id": "6df29b63ec27",
+    "topic": "sports",
+    "evidence_span": "cricketer Kusal Mendis, and New",
+    "clues": {
+      "1": "Cricketer named among international signings for league battles.",
+      "2": "Overseas star mentioned alongside team rosters in league tussles.",
+      "3": "Player whose surname matches the Sri Lankan captain facing India."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "RAJKOT",
+    "article_id": "0cb9f3cf490a",
+    "topic": "sports",
+    "evidence_span": "run target at Rajkot",
+    "clues": {
+      "1": "City hosting the T20I clash where four consecutive sixes were smashed.",
+      "2": "Stadium venue witnessing a violent display of power-hitting.",
+      "3": "Location of the Niranjan Shah Ground where Abhishek destroyed an over."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MARSH",
+    "article_id": "0ab0324476ce",
+    "topic": "sports",
+    "evidence_span": "Mitchell Marsh announced his retirement",
+    "clues": {
+      "1": "Australian captain who announced his retirement from the IPL.",
+      "2": "All-rounder who signed a massive deal with the Hyderabad team.",
+      "3": "Player who secured an 8.4 million dollar contract with Multan's rivals."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NIHAL",
+    "article_id": "87e9283ec457",
+    "topic": "sports",
+    "evidence_span": "Up next for Nihal is the",
+    "clues": {
+      "1": "Indian chess prodigy who defeated Hikaru Nakamura in the quarterfinals.",
+      "2": "Young grandmaster who recently lost his passport with a Turkish visa.",
+      "3": "Sarin, the player who scored nine out of ten points in London."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "RAMIZ",
+    "article_id": "9039414517fc",
+    "topic": "sports",
+    "evidence_span": "PCB chairman Ramiz Raja has",
+    "clues": {
+      "1": "Former Pakistan captain who called the BCCI ban an emotional tirade.",
+      "2": "PCB chairman commenting on unprecedented challenges to the IPL.",
+      "3": "Analyst named Raja who spoke about player salary temptations."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "AXAR",
+    "article_id": "93504781f85a",
+    "topic": "sports",
+    "evidence_span": "Earlier, Axar Patel\u2019s 4/26",
+    "clues": {
+      "1": "Spinner whose 4/26 spell restricted the visiting batting lineup.",
+      "2": "Indian bowler who dismantled the opposition with four crucial wickets.",
+      "3": "Patel, the star performer who limited opponents to 168 runs."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "BRACEWELL",
+    "article_id": "9039414517fc",
+    "topic": "sports",
+    "evidence_span": "as well Michael Bracewell too",
+    "clues": {
+      "1": "New Zealand cricketer caught up in the shifting international landscape.",
+      "2": "All-rounder noted in discussions surrounding high-profile league moves.",
+      "3": "Player named Michael whose name appeared in reports on league shifts."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MICKELSON",
+    "article_id": "6df29b63ec27",
+    "topic": "sports",
+    "evidence_span": "champion Phil Mickelson, to put",
+    "clues": {
+      "1": "Major champion famously linked with the breakaway golf league.",
+      "2": "Golfer whose controversial career move inspired cricket comparisons.",
+      "3": "Phil who helped pioneer Saudi-backed golf league defections."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "RENEGADES",
+    "article_id": "0ab0324476ce",
+    "topic": "sports",
+    "evidence_span": "Playing for the Melbourne Renegades",
+    "clues": {
+      "1": "Melbourne franchise represented during a record-breaking BBL century.",
+      "2": "Big Bash League team whose batter smashed a 32-ball hundred.",
+      "3": "Club whose faith was publicly praised by a record-breaking opener."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "WOLVAARDT",
+    "article_id": "0e3f11b38c88",
+    "topic": "sports",
+    "evidence_span": "Laura Wolvaardt from the top",
+    "clues": {
+      "1": "South African captain displaced from the top of the batting rankings.",
+      "2": "Home skipper who lost her number-one ranking after series matches.",
+      "3": "Laura who was unseated at the summit by an Indian centurion."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "WRESTLERS",
+    "article_id": "51cf5e27e713",
+    "topic": "sports",
+    "evidence_span": "crackdown on wrestlers attempting",
+    "clues": {
+      "1": "Athletes caught in a massive federation age-fraud crackdown.",
+      "2": "Competitors whose license statuses were shifted from junior to senior.",
+      "3": "Individuals coached by figures like Kuldeep Sehrawat who face scrutiny."
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "PAKISTAN",
+    "article_id": "6707789032c5",
+    "topic": "entertainment",
+    "evidence_span": "portrayal of Pakistan and said that she",
+    "clues": {
+      "1": "Country targeted by Sanam Saeed in her call for a ban on neighboring films"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KOLKATA",
+    "article_id": "6f775f855c51",
+    "topic": "entertainment",
+    "evidence_span": "recent visits to multiplexes in Kolkata",
+    "clues": {
+      "1": "City where Mithun Chakraborty faced multiplex backlash ahead of a major release"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NETFLIX",
+    "article_id": "295aaf88a905",
+    "topic": "entertainment",
+    "evidence_span": "In a promo for the upcoming episode of the Netflix talk show",
+    "clues": {
+      "1": "Streaming platform hosting the Megaverse talk show episode with Kamal Haasan",
+      "2": "Digital service showcasing a conversation about 63 steel rods and an epic film"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SANANTH",
+    "article_id": "91956e4bdfec",
+    "topic": "entertainment",
+    "evidence_span": "Tamil actors Sananth and Rishikanth",
+    "clues": {
+      "1": "Tamil performer involved in the language roundtable controversy with Anil Kapoor"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MUMBAI",
+    "article_id": "30f0a4737c48",
+    "topic": "entertainment",
+    "evidence_span": "The duo travelled from Mumbai to Alibaug",
+    "clues": {
+      "1": "Starting point for the boat ride taken by Virat and his spouse toward Alibaug"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "JIMMY",
+    "article_id": "aecc1bb177cd",
+    "topic": "entertainment",
+    "evidence_span": "Actor Jimmy Shergill",
+    "clues": {
+      "1": "Shergill who faced family estrangement after cutting his hair as a teenager"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SCOUT",
+    "article_id": "c9faa1dc4118",
+    "topic": "entertainment",
+    "evidence_span": "gamer Scout OP, singer Qazi",
+    "clues": {
+      "1": "Gamer OP who pulled in a massive daily fee on Bigg Boss 20",
+      "2": "Reality finalist whose earnings outpaced the actual champion of a hit season",
+      "3": "Tanmay Singh, who reportedly bagged 1.4 lakh per day during his reality tenure"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ANIL",
+    "article_id": "91956e4bdfec",
+    "topic": "entertainment",
+    "evidence_span": "Anil Kapoor has come under fire",
+    "clues": {
+      "1": "Kapoor who drew social media flak for refusing to speak English at a roundtable",
+      "2": "Veteran star who claimed he could not fake a language for more than two seconds"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "JUHU",
+    "article_id": "b40b3f19dac5",
+    "topic": "entertainment",
+    "evidence_span": "house in Mumbai\u2019s Juhu to actor",
+    "clues": {
+      "1": "Mumbai neighborhood where Vishal Bhardwaj leased his apartment to Nushrratt",
+      "3": "Affluent coastal locality featuring properties like Jalsa and Prime Beach"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "QAZI",
+    "article_id": "c9faa1dc4118",
+    "topic": "entertainment",
+    "evidence_span": "He defeated singer Qazi Touqeer",
+    "clues": {
+      "1": "Touqeer who finished as runner-up on Bigg Boss 20"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SIKH",
+    "article_id": "aecc1bb177cd",
+    "topic": "entertainment",
+    "evidence_span": "born into a Sikh family",
+    "clues": {
+      "1": "Religious background of Jimmy Shergill's family before he trimmed his hair",
+      "2": "Faith whose traditional codes involve keeping uncut hair and wearing a turban",
+      "3": "Tradition whose five rules were broken by an 18-year-old actor in Gorakhpur"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "INFOSYS",
+    "article_id": "1b94cdddceec",
+    "topic": "current_affairs",
+    "evidence_span": "and 91 per cent for Infosys after the",
+    "clues": {
+      "1": "IT giant facing steep hike in US visa expenses",
+      "2": "Tech corporation impacted by soaring H-1B sponsorship costs",
+      "3": "Firm that saw ninety-one percent changes in filings after policy shifts"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "AMAZON",
+    "article_id": "a28c0233051b",
+    "topic": "current_affairs",
+    "evidence_span": "browse products on Amazon and receive personalised",
+    "clues": {
+      "1": "E-commerce giant lets Instinct AI agent browse listings",
+      "2": "Retail titan opens its product inventory to a third-party startup",
+      "3": "Platform that directs users to its Alexa for Shopping app to finish checkouts"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CANADA",
+    "article_id": "9d3a281f0e9b",
+    "topic": "current_affairs",
+    "evidence_span": "trade agreements with the US, European Union and Canada",
+    "clues": {
+      "1": "Nation tied in recent trade pacts alongside the US and EU",
+      "2": "North American country included in New Delhi's recent economic deals",
+      "3": "Country whose Comprehensive Economic Partnership talks wrapped up on December 12"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "INDIGO",
+    "article_id": "1d76f60a3bc1",
+    "topic": "current_affairs",
+    "evidence_span": "their seats on IndiGo flight 6E1105.",
+    "clues": {
+      "1": "Airline carrying Awami League leaders on flight 6E1105",
+      "2": "Carrier booked by ousted politicians heading back to Dhaka",
+      "3": "Aero line operating flight 6E1105 from Kolkata to Dhaka"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KERALA",
+    "article_id": "1a9cf042bdb2",
+    "topic": "current_affairs",
+    "evidence_span": "This is followed by Uttar Pradesh and Kerala",
+    "clues": {
+      "1": "State logging five voltage fluctuation complaints for rooftop solar",
+      "2": "Southern region tracking right behind UP in solar scheme grievances",
+      "3": "State following Uttar Pradesh with five PMSG MBY portal complaints"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "PUNJAB",
+    "article_id": "1f536391ab84",
+    "topic": "current_affairs",
+    "evidence_span": "He had also asked Punjab to issue",
+    "clues": {
+      "1": "State asked to issue holiday guidance by the NHRC",
+      "2": "Region once told to secure consent for Christmas events from parents",
+      "3": "State once targeted by Priyank Kanoongo's recalled December order"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SENSEX",
+    "article_id": "34c3851fed66",
+    "topic": "current_affairs",
+    "evidence_span": "Benchmark stock market indices Sensex and Nifty",
+    "clues": {
+      "1": "BSE index dropping 446 points amid rising crude oil prices",
+      "2": "Thirty-share Indian market gauge sliding over crude concerns",
+      "3": "Benchmark measure closing at 82831.56 after a rough session"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NIFTY",
+    "article_id": "34c3851fed66",
+    "topic": "current_affairs",
+    "evidence_span": "Benchmark stock market indices Sensex and Nifty",
+    "clues": {
+      "1": "NSE index slipping below 25500 as crude oil stays above $90",
+      "2": "Broader fifty-share Indian gauge dipping amid weak risk appetite",
+      "3": "Index whose components lost 97.35 points on Tuesday"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SOLAR",
+    "article_id": "36670058b5ab",
+    "topic": "current_affairs",
+    "evidence_span": "clean electricity generated by solar and wind power",
+    "clues": {
+      "1": "Green energy source whose curtailed units jumped 160% in FY26",
+      "2": "Renewable power generation facing heavy transmission bottlenecks",
+      "3": "Power source accounting for 462.65 million units of grid curtailment"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MICROSOFT",
+    "article_id": "56af1eaf2c49",
+    "topic": "current_affairs",
+    "evidence_span": "Microsoft on Tuesday confirmed a widespread outage",
+    "clues": {
+      "1": "Tech giant confirming a widespread outage for Xbox Live users",
+      "2": "Console maker facing massive login complaints across devices",
+      "3": "Company whose support team posted about sign-in issues on X"
+    },
+    "verifier_score": 5.0
+  }
+]

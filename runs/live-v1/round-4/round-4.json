@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#HAMILTON",
+    "R#######A",
+    "A##C##A#D",
+    "K##U##B#E",
+    "E##MARVEL",
+    "S##M##P#L",
+    "HASINA##A",
+    "###N#####",
+    "##ASHENA#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "HAMILTON",
+      "clue": "Where a struggling captain's quick fifty failed to stop a short-ball dismissal.",
+      "topic": "sports",
+      "source": {
+        "title": "Captain Shreyas needs runs more than wins",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-needs-runs-more-than-wins-india-captain-11020984/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "NADELLA",
+      "clue": "Microsoft leader whose company tracked hackers leveraging automated systems.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft tracked hackers using AI: Here\u2019s how they planned, executed cyber attacks",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/ai-cyber-attacks-what-microsoft-found-hackers-operations-11020218/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "RAKESH",
+      "clue": "He famously quipped in Hindustan Times, 'Who even offered you the film?'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naseeruddin Shah hits back at Karan Johar: \u2018Should I react to a wag\u2019s garbled semantics?\u2019",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-hits-back-at-karan-johar-over-dhurandhar-row-11020994/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "CUMMINS",
+      "clue": "Pat ___ hits back at Ricky Ponting over Australia's pay structure.",
+      "topic": "sports",
+      "source": {
+        "title": "Pat Cummins hits back at Ricky Ponting\u2019s criticism of Australia\u2019s pay structure",
+        "url": "https://indianexpress.com/article/sports/cricket/pat-cummins-ricky-ponting-cricket-australia-pay-travis-head-injuries-11020783/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ABVP",
+      "clue": "Group whose history includes participating in the 1990 Kashmir Chalo initiative.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rajnath Singh warns students against ideologies glorifying violence, cites SIMI as example",
+        "url": "https://indianexpress.com/article/india/rajnath-singh-abvp-conference-hyderabad-simi-extremism-membership-record-11021083/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "MARVEL",
+      "clue": "Superhero film earns Rs 500 cr but loses 10K shows to King.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday box office collection day 8: Marvel film earns Rs 500 cr, loses 10K shows to King",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-8-marvel-film-earns-500-cr-loses-screens-to-king-11020693/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "HASINA",
+      "clue": "Ousted Prime Minister whose party announced her return via Bengal land crossing.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina will return to Bangladesh via Bengal land crossing on Dec 28, says her party",
+        "url": "https://indianexpress.com/article/india/sheikh-hasina-awami-league-petrapole-benapole-border-return-bangladesh-unrest-11021099/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "ASHENA",
+      "clue": "Ill-fated vessel associated with a tragic March mishap off tropical waters.",
+      "topic": "sports",
+      "source": {
+        "title": "What if rescue efforts had reached sailing champ Cdr Mahesh Ramchandran, sooner",
+        "url": "https://indianexpress.com/article/sports/2026-reimagined-sailing-champ-mahesh-ramchandran-maldives-accident-rescue-11020634/",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "1A",
+          "guess": "HAMILTON"
+        },
+        {
+          "word": "4D",
+          "guess": "CUMMINS"
+        },
+        {
+          "word": "2D",
+          "guess": "NADELLA"
+        },
+        {
+          "word": "6A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "8A",
+          "guess": "ASHENA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CUMMINS"
+        },
+        {
+          "word": "7A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "5D",
+          "guess": "SIMI"
+        },
+        {
+          "word": "6A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "3D",
+          "guess": "RAKESH"
+        },
+        {
+          "word": "1A",
+          "guess": "ADELAIDE"
+        },
+        {
+          "word": "8A",
+          "guess": "OSPREY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NADELLA"
+        },
+        {
+          "word": "7A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "5D",
+          "guess": "ABVP"
+        },
+        {
+          "word": "4D",
+          "guess": "CUMMINS"
+        },
+        {
+          "word": "6A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "8A",
+          "guess": "ESTELL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

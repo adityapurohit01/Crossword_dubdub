@@ -8,7 +8,7 @@ import pytest
 
 from xword.config import load_config
 from xword.models import Article
-from xword.news.corpus import load_corpus, load_manifest, save_corpus_and_manifest
+from xword.news.corpus import load_corpus, load_manifest
 from xword.news.fetch import fetch_and_cache_day
 from xword.news.filter import InsufficientArticlesError, assemble_corpus
 from xword.news.sources import MockNewsSource, _to_ist_date

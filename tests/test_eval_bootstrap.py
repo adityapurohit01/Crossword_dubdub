@@ -11,7 +11,6 @@ import yaml
 from xword.config import load_config
 from xword.evaluate import paired_bootstrap_ci, run_evaluation
 from xword.loop import run_training_loop
-from xword.models import CreatorState
 
 
 def test_paired_bootstrap_ci_bounds() -> None:

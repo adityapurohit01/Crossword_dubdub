@@ -13,7 +13,6 @@ from xword.creator.features import (
     FEATURE_NAMES,
     REVEALED_FRACTION_IDX,
     build_persona_reading_texts,
-    compute_word_features,
 )
 from xword.creator.grid import GridLayout
 from xword.creator.surrogate import BayesianLogisticSurrogate, sigmoid
@@ -98,7 +97,6 @@ def _precompute_candidate_base_features(
     from xword.creator.features import strip_accents, tokenize_alpha
 
     reading_texts = build_persona_reading_texts(corpus)
-    article_map = {a.id: a for a in corpus.articles}
     all_headlines = "\n".join(a.title for a in corpus.articles)
 
     # Pre-normalize reading texts and headlines ONCE (not per candidate)

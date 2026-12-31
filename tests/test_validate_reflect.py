@@ -22,14 +22,10 @@ from xword.creator.validate import (
 from xword.llm import LLMClient
 from xword.models import (
     Article,
-    AttemptTrace,
     Candidate,
     DayCorpus,
-    PersonaPlayResult,
-    PlaybookBullet,
     PlaybookDeltaOp,
     PlaybookEvidence,
-    PublicEntry,
 )
 from xword.news.sources import MockNewsSource
 

@@ -7,7 +7,6 @@ import shutil
 import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
 
 import numpy as np
 import typer
@@ -38,7 +37,6 @@ from xword.models import (
     PersonaPlayResult,
     PlaybookBullet,
     PlaybookEvidence,
-    PublicEntry,
     SurrogateObservation,
 )
 from xword.news.fetch import fetch_and_cache_day

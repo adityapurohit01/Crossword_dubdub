@@ -40,10 +40,10 @@ def tokenize_alpha(text: str) -> set[str]:
     return {tok for tok in re.findall(r"[a-z]{2,}", clean)}
 
 
-def text_contains_answer(text: str, answer: str, *, prenormalized_clean_lower: str | None = None) -> bool:
+def text_contains_answer(text: str, answer: str) -> bool:
     """Check whether uppercase A-Z answer occurs as a word/phrase in text."""
     ans_lower = answer.lower()
-    clean = prenormalized_clean_lower if prenormalized_clean_lower is not None else strip_accents(text).lower()
+    clean = strip_accents(text).lower()
     # 1. Word-boundary match after turning punctuation/hyphens into spaces
     spaced = re.sub(r"[^a-z0-9]+", " ", clean)
     if re.search(rf"(?<![a-z]){re.escape(ans_lower)}(?![a-z])", spaced):

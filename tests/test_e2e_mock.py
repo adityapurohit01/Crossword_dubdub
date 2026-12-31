@@ -8,7 +8,7 @@ from pathlib import Path
 from xword.checker import verify_puzzle_invariants
 from xword.config import load_config
 from xword.loop import run_final_generation, run_training_loop
-from xword.models import CreatorState, PersonaPlayResult
+from xword.models import CreatorState
 
 
 def test_e2e_5_round_and_3_final_offline_mock(tmp_path: Path) -> None:

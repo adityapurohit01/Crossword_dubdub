@@ -8,7 +8,7 @@ import numpy as np
 from pydantic import BaseModel
 
 from xword.config import load_config
-from xword.creator.grid import GridLayout, PlacedWord
+from xword.creator.grid import GridLayout
 from xword.creator.optimize import PERSONA_KEYS, compute_crossing_mask, simulate_mc_vectorized
 from xword.creator.surrogate import sigmoid
 from xword.llm import LLMClient

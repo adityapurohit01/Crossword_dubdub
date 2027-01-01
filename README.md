@@ -110,8 +110,11 @@ For every `(persona, word, revealed_fraction)` triple at decision time, code com
 ### B. Pure NumPy Bayesian Surrogate (`src/xword/creator/surrogate.py`)
 
 - **Prior**: Neutral isotropic Gaussian $w \sim \mathcal{N}(0, 2I)$ — no signs or difficulty weights are hardcoded.
-- **MAP Estimate via Damped Newton-Raphson (IRLS)** (converged to $\|\nabla\|_2 < 10^{-6}$):
-  $$g = X^\top(p - y) + \frac{1}{2}w, \qquad H = X^\top \operatorname{diag}\!\bigl(p(1-p)\bigr) X + \frac{1}{2}I, \qquad \Sigma = H^{-1}$$
+- **MAP Estimate via Damped Newton-Raphson (IRLS)** (converged to $\lVert \nabla \rVert_2 < 10^{-6}$):
+
+```math
+g = X^{\top}(p - y) + \frac{1}{2}w, \qquad H = X^{\top}\,\mathrm{diag}(p(1-p))\,X + \frac{1}{2}I, \qquad \Sigma = H^{-1}
+```
 - **Proper Censoring**: Only actual attempted words (including empty guesses recorded before stopping) become training rows; unattempted words left after a persona gives up are excluded rather than mislabeled.
 - **Thompson Sampling**: Training rounds draw $w_{\text{TS}} = w_{\text{MAP}} + L z$ where $LL^\top = \Sigma$, balancing exploration and calibration; held-out `eval` and `final` runs freeze $w_{\text{MAP}}$ deterministically.
 
@@ -120,7 +123,10 @@ For every `(persona, word, revealed_fraction)` triple at decision time, code com
 1. **Grid Search (`src/xword/creator/grid.py`)**: Seeded MRV backtracking builds up to `2,000` distinct legal `9×9` grids in `< 5s` (8 distinct articles, `1–4` words per topic, zero 2-letter accidental runs, single 4-connected component).
 2. **Stage A**: One vectorized matrix multiply scores all layouts under balanced default tiers and keeps the top `50` diverse layouts.
 3. **Stage B**: Greedy coordinate ascent searches clue tiers $\{1, 2, 3\}$ using **`500` vectorized NumPy Monte Carlo rollouts per persona**, simulating exact solve order, crossing-letter unlocks, retry-on-new-letter, and miss limits (`3 / 4 / 6`):
-   $$\text{Objective} = \sum_{p} \Bigl[\, P(5 \le \text{solved}_p \le 6) - 0.2 \cdot \mathbb{E}[\text{dist}_{[5,6]}(\text{solved}_p)] \,\Bigr] + 0.1 \cdot \text{quality\_score}$$
+
+```math
+\mathrm{Objective} = \sum_{p} \Bigl[\, P(5 \le \mathrm{solved}_p \le 6) - 0.2 \cdot E\bigl[\mathrm{dist}_{[5,6]}(\mathrm{solved}_p)\bigr] \,\Bigr] + 0.1 \cdot \mathrm{quality\_score}
+```
 
 ```mermaid
 flowchart LR

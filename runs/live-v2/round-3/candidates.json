@@ -1,0 +1,502 @@
+[
+  {
+    "answer": "BARABATI",
+    "article_id": "638f775b264e",
+    "topic": "sports",
+    "evidence_span": "Barabati Stadium",
+    "clues": {
+      "2": "Historic Cuttack venue witnessing India's T20 triumph",
+      "3": "Ground in Cuttack where India defended 191 against Sri Lanka"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GAVASKAR",
+    "article_id": "1189e664291d",
+    "topic": "sports",
+    "evidence_span": "Sunil Gavaskar",
+    "clues": {
+      "2": "Legendary opener Sunny labelled a dictator by an ex-colleague",
+      "3": "Former star who declined to comment to avoid distracting the team"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "VIDARBHA",
+    "article_id": "1deb43839385",
+    "topic": "sports",
+    "evidence_span": "Vidarbha",
+    "clues": {
+      "3": "Team that saw Yash Thakur claim three wickets in a narrow List A loss"
+    },
+    "verifier_score": 4.0
+  },
+  {
+    "answer": "CUTTACK",
+    "article_id": "30d78f9296c9",
+    "topic": "sports",
+    "evidence_span": "Cuttack",
+    "clues": {
+      "2": "Odisha city hosting Kishan's masterclass innings",
+      "3": "Venue where Kishan fumbled an attempted scoop shot on his back"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GAMBHIR",
+    "article_id": "1189e664291d",
+    "topic": "sports",
+    "evidence_span": "Gautam Gambhir",
+    "clues": {
+      "3": "Figure caught in controversy after remarks made at Hagley Oval"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "HARYANA",
+    "article_id": "232c4e487901",
+    "topic": "sports",
+    "evidence_span": "Haryana",
+    "clues": {
+      "2": "State renowned for producing international wrestling medallists",
+      "3": "Region where whole families mobilize to back young grapplers"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "JAISWAL",
+    "article_id": "1deb43839385",
+    "topic": "sports",
+    "evidence_span": "Yashasvi Jaiswal",
+    "clues": {
+      "3": "Batter who spearheaded Mumbai's 37-over chase against Hyderabad"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MALINGA",
+    "article_id": "30d78f9296c9",
+    "topic": "sports",
+    "evidence_span": "Eshan Malinga",
+    "clues": {
+      "2": "Bowler who induced a missed expansive drive from Ishan Kishan",
+      "3": "Pacer whose consistent clocking troubled a struggling Indian innings"
+    },
+    "verifier_score": 4.0
+  },
+  {
+    "answer": "MATHURA",
+    "article_id": "232c4e487901",
+    "topic": "sports",
+    "evidence_span": "Mathura",
+    "clues": {
+      "2": "Uttar Pradesh hometown of wrestling national champion Neelam",
+      "3": "City where Neelam Sirohi never actually wrestled before moving out"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SHREYAS",
+    "article_id": "1bd034109f0c",
+    "topic": "sports",
+    "evidence_span": "Shreyas Iyer",
+    "clues": {
+      "3": "Skipper taking over after a seven-match winless start early on"
+    },
+    "verifier_score": 4.0
+  },
+  {
+    "answer": "CHOPDA",
+    "article_id": "4ae94cc9ec8d",
+    "topic": "sports",
+    "evidence_span": "Sagar Chopda",
+    "clues": {
+      "3": "Trainer who noted Negi never missed a single practice session"
+    },
+    "verifier_score": 4.0
+  },
+  {
+    "answer": "EXPRESSO",
+    "article_id": "19de5a6d00d7",
+    "topic": "entertainment",
+    "evidence_span": "Expresso",
+    "clues": {
+      "2": "Special interview forum featuring Anubhav Sinha",
+      "3": "Event held on December 20 at Taj Mahal, Mansingh Road"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SHRADDHA",
+    "article_id": "5e60d129e6b2",
+    "topic": "entertainment",
+    "evidence_span": "Shraddha",
+    "clues": {
+      "1": "Actor praised by Kangana Ranaut for Eetha performance",
+      "2": "Star who portrayed Vithabai Narayangaonkar on screen",
+      "3": "Subject of an oil-pastel portrait shared on Instagram"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SHRAYANA",
+    "article_id": "38b63ec2f66d",
+    "topic": "entertainment",
+    "evidence_span": "Shrayana",
+    "clues": {
+      "1": "Economist and author of Desperately Seeking Shah Rukh",
+      "2": "Researcher studying women and fandom economics",
+      "3": "Scholar who noted that low-paid workers found her survey boring"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KANGANA",
+    "article_id": "5e60d129e6b2",
+    "topic": "entertainment",
+    "evidence_span": "Kangana",
+    "clues": {
+      "1": "Actor-politician who posted praise for a fellow star",
+      "2": "Instagram poster of an oil-pastel tribute",
+      "3": "Commenter on how beautiful women get with age"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MOGAMBO",
+    "article_id": "3ac74306c5b7",
+    "topic": "entertainment",
+    "evidence_span": "Mogambo",
+    "clues": {
+      "1": "Amrish Puri\u2019s iconic over-the-top villain role",
+      "2": "Cinematic antagonist remembered for being 'khush hua'",
+      "3": "Leader of an army of minions bent on destroying India in a 1987 hit"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SRIDEVI",
+    "article_id": "3ac74306c5b7",
+    "topic": "entertainment",
+    "evidence_span": "Sridevi",
+    "clues": {
+      "1": "Hawa Hawai star in Mr India",
+      "2": "Resourceful journalist Seema in a 1987 classic",
+      "3": "Screen partner to a kind violinist raising orphans"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "THAPPAD",
+    "article_id": "19de5a6d00d7",
+    "topic": "entertainment",
+    "evidence_span": "Thappad",
+    "clues": {
+      "1": "Anubhav Sinha directorial drama",
+      "2": "Acclaimed social film helmed by a prominent Indian director",
+      "3": "Movie mentioned alongside Article 15 and Mulk in an interview"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "YUNGDSA",
+    "article_id": "77c151e3cd46",
+    "topic": "entertainment",
+    "evidence_span": "Yung DSA",
+    "clues": {
+      "1": "Bigg Boss 20 winner compared to a predecessor",
+      "2": "Rapper praised by Salman Khan during a grand finale",
+      "3": "22-year-old compared to MC Stan in linguistic style"
+    },
+    "verifier_score": 4.0
+  },
+  {
+    "answer": "BANDRA",
+    "article_id": "77c151e3cd46",
+    "topic": "entertainment",
+    "evidence_span": "Bandra",
+    "clues": {
+      "1": "Carter Road location mentioned in a deleted social media post",
+      "2": "Mumbai neighborhood of a fan meet-up hint",
+      "3": "Public gathering spot specified in a controversial rapper's story"
+    },
+    "verifier_score": 4.0
+  },
+  {
+    "answer": "KOFFEE",
+    "article_id": "2969dd925df4",
+    "topic": "entertainment",
+    "evidence_span": "Koffee",
+    "clues": {
+      "1": "Karan Johar\u2019s celebrity chat show",
+      "2": "Late-night television program featuring rapid-fire segments",
+      "3": "Talk show where Samay Raina turned tables on the host"
+    },
+    "verifier_score": 4.0
+  },
+  {
+    "answer": "SALMAN",
+    "article_id": "4e088954a443",
+    "topic": "entertainment",
+    "evidence_span": "Salman",
+    "clues": {
+      "1": "Reality show host who made a 30-minute call to a contestant",
+      "2": "Bollywood star greeting Bigg Boss finalists",
+      "3": "Celebrity who told Yung DSA he completely outdone a past winner"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SUHANA",
+    "article_id": "327b1e25178b",
+    "topic": "entertainment",
+    "evidence_span": "Suhana",
+    "clues": {
+      "1": "Theatrical debutante praised by Karan Johar in King",
+      "2": "Star kid welcomed to the movies by family friends",
+      "3": "Actor whose blood, sweat and tears were visible in every frame"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "RAEES",
+    "article_id": "0c1e4912d1b8",
+    "topic": "entertainment",
+    "evidence_span": "Raees",
+    "clues": {
+      "1": "2017 Shah Rukh Khan action drama",
+      "2": "Film helmed by director Rahul Dholakia",
+      "3": "Movie whose director defended a controversial veteran actor recently"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "YUVAA",
+    "article_id": "0c1e4912d1b8",
+    "topic": "entertainment",
+    "evidence_span": "Yuvaa",
+    "clues": {
+      "1": "Digital platform where Naseeruddin Shah gave a controversial interview",
+      "2": "Youth media channel that hosted a headline-making chat",
+      "3": "Interview outlet where a legendary actor made remarks about Dhurandhar"
+    },
+    "verifier_score": 4.0
+  },
+  {
+    "answer": "QAZI",
+    "article_id": "2969dd925df4",
+    "topic": "entertainment",
+    "evidence_span": "Qazi",
+    "clues": {
+      "1": "Bigg Boss 20 runner-up sharing Kashmiri roots with Samay",
+      "2": "Singer who sang Main Hoon Na to Farah Khan",
+      "3": "Performer gifted three cups of noon chai on a wooden tray"
+    },
+    "verifier_score": 4.0
+  },
+  {
+    "answer": "SIDDHARTH",
+    "article_id": "327b1e25178b",
+    "topic": "entertainment",
+    "evidence_span": "Siddharth",
+    "clues": {
+      "1": "Director of the action film King",
+      "2": "Filmmaker behind a cinematic project starring a father-daughter duo",
+      "3": "Helmer whose directorial effort left Karan Johar emotional"
+    },
+    "verifier_score": 4.0
+  },
+  {
+    "answer": "PAKISTAN",
+    "article_id": "408f67ac05ea",
+    "topic": "current_affairs",
+    "evidence_span": "accused him of standing in support of Pakistan",
+    "clues": {
+      "1": "Nation accused by Amit Shah of receiving Rahul Gandhi's support",
+      "2": "South Asian country invoked during a political speech in Gwalior"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CHATGPT",
+    "article_id": "e3b89ddd35df",
+    "topic": "current_affairs",
+    "evidence_span": "While the ChatGPT-maker reiterated that it found no evidence",
+    "clues": {
+      "1": "OpenAI bot maker caught in an employee-prompted rogue testing incident",
+      "2": "Popular generative AI platform linked to an inadvertent web-access mishap",
+      "3": "Tool whose maker utilizes an experimental research model named EIM-1"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GWALIOR",
+    "article_id": "408f67ac05ea",
+    "topic": "current_affairs",
+    "evidence_span": "Telecom Manufacturing Zone in Gwalior, Shah linked Gandhi",
+    "clues": {
+      "1": "Madhya Pradesh city hosting the Telecom Manufacturing Zone bhoomi pujan",
+      "2": "Historic venue for Amit Shah's sharp remarks against opposition figures"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SANTOSH",
+    "article_id": "c8a41139dd80",
+    "topic": "current_affairs",
+    "evidence_span": "solution,\u201d Santosh Kumar Sarangi, secretary at MNRE",
+    "clues": {
+      "1": "MNRE secretary Sarangi, addressing rooftop solar challenges",
+      "2": "Ministry bureaucrat discussing transformer-level energy storage solutions",
+      "3": "Official named Sarangi who weighed in on national portal electricity complaints"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "AMAZON",
+    "article_id": "68a7ff6d9d40",
+    "topic": "current_affairs",
+    "evidence_span": "major US technology companies, including Amazon, Anthropic",
+    "clues": {
+      "1": "US technology giant mentioned alongside Anthropic in security updates",
+      "2": "E-commerce and cloud behemoth grouped with major AI firms in government warnings",
+      "3": "Corporate entity joining Oracle and Microsoft in a cryptographic joint statement"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NAGPUR",
+    "article_id": "e77a60010639",
+    "topic": "current_affairs",
+    "evidence_span": "Regional Ring Road, Amaravati Outer Ring Road, NH-16 (Golden Quadrilateral), NH-30, and the Nagpur\u2013Vijayawada",
+    "clues": {
+      "2": "Traffic hub connected via regional ring road mentions in infrastructure plans",
+      "3": "Geographical waypoint associated with NH-30 and the golden quadrilateral network"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ODISHA",
+    "article_id": "731d942d0d7b",
+    "topic": "current_affairs",
+    "evidence_span": "approved two projects in Odisha at cost of Rs 11,220 crore",
+    "clues": {
+      "1": "State hosting the landmark highways-style rail projects approved by the Cabinet",
+      "2": "Eastern region receiving the country's first hybrid annuity freight lines"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ORACLE",
+    "article_id": "68a7ff6d9d40",
+    "topic": "current_affairs",
+    "evidence_span": "Microsoft, OpenAI, and Oracle, released a joint statement",
+    "clues": {
+      "1": "Tech giant joining Microsoft and OpenAI in a joint statement on math problems",
+      "2": "Database software pioneer referenced in recent cryptography agency warnings",
+      "3": "Enterprise software maker that signed off on a frontier AI security brief"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "UGANDA",
+    "article_id": "37b7fb628b1b",
+    "topic": "current_affairs",
+    "evidence_span": "Bank of India temporarily halted mobile banking operations at its Uganda subsidiary",
+    "clues": {
+      "1": "Country housing the Bank of India subsidiary hit by mobile banking halts",
+      "2": "East African nation whose local branch faced unauthorized app access attempts"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "DELHI",
+    "article_id": "90eb25f75f95",
+    "topic": "current_affairs",
+    "evidence_span": "NDA Parliamentary Party meeting in New Delhi where he was felicitated",
+    "clues": {
+      "1": "Capital city hosting the NDA Parliamentary Party meeting",
+      "2": "Metropolis where the Prime Minister received felicitations for trade deals"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "JAPAN",
+    "article_id": "464138ed7d4b",
+    "topic": "current_affairs",
+    "evidence_span": "Singapore, Mauritius, Japan, and the US accounted for 71%",
+    "clues": {
+      "1": "Asian nation accounting for a large share of India's equity inflows",
+      "2": "East Asian economic powerhouse contributing to foreign direct investment tallies"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KARAN",
+    "article_id": "e3b89ddd35df",
+    "topic": "current_affairs",
+    "evidence_span": "Karan Mahadik is a Tech Correspondent",
+    "clues": {
+      "1": "Tech correspondent Mahadik reporting on OpenAI's rogue AI agents",
+      "2": "Byline journalist covering the artificial intelligence testing misconfiguration",
+      "3": "Reporter specializing in tech news for The Indian Express out of Delhi-NCR"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KIREN",
+    "article_id": "90eb25f75f95",
+    "topic": "current_affairs",
+    "evidence_span": "Parliamentary Affairs Minister Kiren Rijiju said",
+    "clues": {
+      "1": "Parliamentary affairs minister Rijiju attending the NDA meet",
+      "2": "Union cabinet member present during the Prime Minister's alliance address"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "PUNE",
+    "article_id": "37b7fb628b1b",
+    "topic": "current_affairs",
+    "evidence_span": "Pune Police probe Rs 92.54 crore Bank of Maharashtra fraud",
+    "clues": {
+      "1": "City whose police are probing a massive Bank of Maharashtra cyber fraud",
+      "2": "Maharashtrian urban center handling an investigation into siphoned digital funds",
+      "3": "Headquarters city of the bank that fell victim to a 92-crore cyber heist"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "JHARKHAND",
+    "article_id": "731d942d0d7b",
+    "topic": "current_affairs",
+    "evidence_span": "comprising four in Odisha and one each in Telangana and Jharkhand",
+    "clues": {
+      "1": "State included alongside Telangana and Odisha in freight railway corridor plans",
+      "2": "Mineral-rich eastern state sharing in a multi-state railway expansion initiative",
+      "3": "Neighboring territory of Odisha housing one of the six planned PPP freight lines"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MAURITIUS",
+    "article_id": "464138ed7d4b",
+    "topic": "current_affairs",
+    "evidence_span": "Singapore, Mauritius, Japan, and the US accounted for 71%",
+    "clues": {
+      "1": "Island nation noted alongside Singapore as a top source of FDI equity",
+      "2": "Indian Ocean financial hub contributing heavily to gross investment inflows"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "TELANGANA",
+    "article_id": "e77a60010639",
+    "topic": "current_affairs",
+    "evidence_span": "states of Telangana and Andhra Pradesh",
+    "clues": {
+      "1": "State cooperating on the six-laning of the Hyderabad-Vijayawada highway"
+    },
+    "verifier_score": 5.0
+  }
+]

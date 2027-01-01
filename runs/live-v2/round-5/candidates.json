@@ -1,0 +1,587 @@
+[
+  {
+    "answer": "HAMILTON",
+    "article_id": "24018847702d",
+    "topic": "sports",
+    "evidence_span": "He conceded 45 runs in four overs against New Zealand in Hamilton",
+    "clues": {
+      "1": "New Zealand city where Chakaravarthy conceded 45 runs in four overs",
+      "2": "Waikato river city hosting international cricket matches",
+      "3": "Venue where Varun Chakaravarthy leaked 45 runs against the Kiwis"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MOHAMMED",
+    "article_id": "ac04de7c2864",
+    "topic": "sports",
+    "evidence_span": "Agarkar said that senior fast bowler Mohammed Siraj has been in and out",
+    "clues": {
+      "1": "Fast bowler Siraj who has been in and out of India's T20I side",
+      "2": "New-ball pacer Siraj seeking rhythm after a small rest",
+      "3": "First name of the veteran Indian pacer who debuted in 2017"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "AGARKAR",
+    "article_id": "ac04de7c2864",
+    "topic": "sports",
+    "evidence_span": "Ajit Agarkar has stated that the hosts should be looking to test their bench strength.",
+    "clues": {
+      "1": "Former chief selector Ajit who urged India to test bench strength",
+      "2": "Pundit Ajit who headed the selection committee for three years",
+      "3": "JioStar analyst who commented on India's selection transitions"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ARSENAL",
+    "article_id": "38a03e48d1b9",
+    "topic": "sports",
+    "evidence_span": "Arsenal went into the Champions League final in Budapest",
+    "clues": {
+      "1": "Premier League side that reached the 2026 Champions League final",
+      "2": "North London club that fell just short in Budapest",
+      "3": "Team whose defender Cristhian Mosquera conceded a crucial penalty"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KULDEEP",
+    "article_id": "24018847702d",
+    "topic": "sports",
+    "evidence_span": "Kuldeep Yadav\u2019s case is different.",
+    "clues": {
+      "1": "Wrist spinner Yadav lacking game time in 2026 T20Is",
+      "2": "Alternative spin option Yadav who takes wickets when given a chance",
+      "3": "Slow bowler who played six T20Is in 2026 at a 9.36 economy rate"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "PONTING",
+    "article_id": "433739c27a71",
+    "topic": "sports",
+    "evidence_span": "Ricky Ponting throws up unusual option as opener for Australia",
+    "clues": {
+      "1": "Aussie legend Ricky suggesting an unusual opening option for BGT",
+      "2": "Former captain Ricky who analyzed Cameron Green's spin struggles",
+      "3": "7Cricket pundit who noted his own early tour struggles in India"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SHREYAS",
+    "article_id": "8a25ff019a7a",
+    "topic": "sports",
+    "evidence_span": "Shreyas Iyer\u2019s form not a concern as long India are winning",
+    "clues": {
+      "1": "Captain Iyer whose lack of runs remains a talking point",
+      "2": "Right-handed T20 skipper searching for a big score",
+      "3": "Thirty-two-year-old leader with just one fifty in eleven innings"
+    },
+    "verifier_score": 4.0
+  },
+  {
+    "answer": "SULTANS",
+    "article_id": "6fcf19f45619",
+    "topic": "sports",
+    "evidence_span": "Multan Sultans owner and chief executive Gohar Shah",
+    "clues": {
+      "1": "Multan franchise whose owner explained foreign player salaries",
+      "2": "Pakistan Super League team that retained Steve Smith",
+      "3": "PSL franchise led by chief executive Gohar Shah"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "BRONNY",
+    "article_id": "4867c888d28f",
+    "topic": "sports",
+    "evidence_span": "Who won the NBA\u2019s first father-son duel when LeBron James faced off against Bronny?",
+    "clues": {
+      "1": "LeBron's son who played in a historic NBA father-son duel",
+      "2": "Twenty-two-year-old guard who successfully guarded his famous dad",
+      "3": "Young Laker who managed a defensive stop against a legend"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CHOPRA",
+    "article_id": "2a21fd87022d",
+    "topic": "sports",
+    "evidence_span": "\u201cThey went for Nitish Rana and got him very cheaply.",
+    "clues": {
+      "1": "Aakash discussing CSK's return to an older philosophy",
+      "2": "Cricket analyst assessing Nitish Rana's cheap IPL acquisition",
+      "3": "Pundit who noted Chennai's heavily right-handed batting order"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GLAZER",
+    "article_id": "48a78e5a8d4d",
+    "topic": "sports",
+    "evidence_span": "The Glazer family owns a majority stake in the club",
+    "clues": {
+      "1": "Manchester United's majority-stake owning family target of fan protests",
+      "2": "Owners whose stewardship sparked a global green and gold day",
+      "3": "Dynasty holding the majority stake at Old Trafford"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "HARMER",
+    "article_id": "433739c27a71",
+    "topic": "sports",
+    "evidence_span": "against Simon Harmer on a wicket that was turning",
+    "clues": {
+      "1": "Spinner Simon who tested Cameron Green in Cape Town",
+      "2": "South African slow bowler who troubled a visiting Aussie batter",
+      "3": "Off-spinner who bowled on a turning wicket in October"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "LAKERS",
+    "article_id": "4867c888d28f",
+    "topic": "sports",
+    "evidence_span": "routed the Los Angeles Lakers 126-104",
+    "clues": {
+      "1": "Los Angeles franchise routed 126-104 by the 76ers",
+      "2": "Team that hosted LeBron for eight seasons before his departure",
+      "3": "Squad that played a tribute video on the jumbotron before tip-off"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "DHONI",
+    "article_id": "2a21fd87022d",
+    "topic": "sports",
+    "evidence_span": "with Zaheer Khan being the head coach and MS Dhoni being the mentor",
+    "clues": {
+      "1": "Former India captain serving as a CSK mentor",
+      "2": "Legendary wicketkeeper advising the Chennai coaching staff",
+      "3": "Iconic figure listed alongside head coach Zaheer Khan"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MARSH",
+    "article_id": "6fcf19f45619",
+    "topic": "sports",
+    "evidence_span": "Six times less than Marsh?",
+    "clues": {
+      "1": "Aussie T20 captain Mitchell earning millions in the PSL",
+      "2": "All-rounder whose hefty contract sparked salary gap debates",
+      "3": "Player poached by the Hyderabad Kingsmen from the IPL"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "TILAK",
+    "article_id": "8a25ff019a7a",
+    "topic": "sports",
+    "evidence_span": "Vice-captain Tilak Varma backed the right-hander",
+    "clues": {
+      "1": "Vice-captain Varma backing his skipper's return to form",
+      "2": "Indian deputy addressing the media ahead of the Pune T20I",
+      "3": "Batsman who praised an IPL hundred against Lucknow"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GUARDIOLA",
+    "article_id": "38a03e48d1b9",
+    "topic": "sports",
+    "evidence_span": "Pep Guardiola with Manchester City in 2022/23",
+    "clues": {
+      "1": "Manchester City manager Pep who won a famous treble in 2022/23",
+      "2": "Tactician on the elite list of domestic and European double winners",
+      "3": "Manager who achieved the Premier League and Champions League feat"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "AVENGERS",
+    "article_id": "4d0219fc664b",
+    "topic": "entertainment",
+    "evidence_span": "Robert Downey Jr hints at Tom Holland, Andrew Garfield\u2019s appearance in Avengers Secret Wars",
+    "clues": {
+      "1": "MCU superhero franchise anticipating Secret Wars",
+      "2": "Multiversal comic book sequel drawing massive box-office records",
+      "3": "Team featured on a Doctor Doom Christmas list alongside Reed and Sue"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GARFIELD",
+    "article_id": "4d0219fc664b",
+    "topic": "entertainment",
+    "evidence_span": "hints at Tom Holland, Andrew Garfield\u2019s appearance",
+    "clues": {
+      "1": "Spider-Man actor Andrew eyed for Secret Wars",
+      "2": "Web-slinging movie star linked to upcoming MCU cameos",
+      "3": "Performer mentioned alongside Maguire and Holland in an Instagram update"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "TRISHULS",
+    "article_id": "8ab3ee1f905e",
+    "topic": "entertainment",
+    "evidence_span": "women dressed as the goddess and carrying trishuls.",
+    "clues": {
+      "1": "Three-pronged weapons from the controversial Durga Puja scene",
+      "2": "Divine tridents carried by women in an action sequence",
+      "3": "Symbols cited in a legal notice sent by advocate Amita Sachdeva"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "DEEPIKA",
+    "article_id": "1c5948271a9a",
+    "topic": "entertainment",
+    "evidence_span": "character visits Deepika Padukone in hospital",
+    "clues": {
+      "1": "Actress visited in hospital by Shah Rukh's character",
+      "2": "Bollywood star whose medical scene lost 46 seconds in edits",
+      "3": "Performer involved in a deleted hospital sequence in a long action film"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GENELIA",
+    "article_id": "76b72892eb8e",
+    "topic": "entertainment",
+    "evidence_span": "Actor Genelia Deshmukh, who recently drew criticism",
+    "clues": {
+      "1": "Actress addressing a recent feminism controversy",
+      "2": "Star who promised to call out uncalled-for male-bashing",
+      "3": "Riteish's spouse who issued a clarification via Instagram Stories"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KAREENA",
+    "article_id": "27b3bae51e24",
+    "topic": "entertainment",
+    "evidence_span": "starring Kareena Kapoor, Sonam Kapoor and Swara Bhasker",
+    "clues": {
+      "2": "Bollywood actress who headlined Rhea Kapoor's comedy",
+      "3": "Performer who shared screen space with Sonam and Swara in an early project"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KATRINA",
+    "article_id": "59720b5bd68a",
+    "topic": "entertainment",
+    "evidence_span": "Katrina Kaif celebrates Christmas with sister Isabelle",
+    "clues": {
+      "1": "Actress celebrating Christmas with sister Isabelle",
+      "2": "Star spotted posing beside a festive tree with Mini Mathur",
+      "3": "Celebrity whose holiday gathering was documented by her sibling on Instagram"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MALAIKA",
+    "article_id": "09e3a1601ace",
+    "topic": "entertainment",
+    "evidence_span": "experience of pregnancy was from that of her elder sister, Malaika Arora.",
+    "clues": {
+      "1": "Amrita's elder sister who gained only nine kilos during pregnancy",
+      "2": "Fitness-focused celebrity sibling mentioned on Soha Ali Khan's podcast"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "AMRITA",
+    "article_id": "09e3a1601ace",
+    "topic": "entertainment",
+    "evidence_span": "Actor Amrita Arora has opened up about her fitness journey",
+    "clues": {
+      "1": "Actress discussing her one-year weight loss journey",
+      "2": "Star who opened up about post-pregnancy transformation on a podcast",
+      "3": "Fitness enthusiast who recalled Shakeel Ladak's candid remarks"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ARPITA",
+    "article_id": "76b72892eb8e",
+    "topic": "entertainment",
+    "evidence_span": "Salman Khan\u2019s sister Arpita Khan Sharma also came out",
+    "clues": {
+      "1": "Salman Khan's sister who came out in support of Genelia",
+      "2": "Khan sibling who questioned social media trolling",
+      "3": "Family member who defended an actress targeted over personal views"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "JANHVI",
+    "article_id": "59720b5bd68a",
+    "topic": "entertainment",
+    "evidence_span": "Janhvi Kapoor\u2019s Christmas wish leaves Shikhar Pahariya disappointed",
+    "clues": {
+      "1": "Actress whose holiday wish disappointed Shikhar Pahariya",
+      "2": "Star whose Christmas celebration video featured Orry and Jacqueline",
+      "3": "Famous girlfriend whose wish was captured in a viral couple's video"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SALMAN",
+    "article_id": "3fec7e7900a5",
+    "topic": "entertainment",
+    "evidence_span": "Salman Khan is turning 61 on December 27",
+    "clues": {
+      "1": "Bollywood superstar turning 61 on December 27",
+      "2": "Actor featured in a monochrome poster wrapped in heavy chains",
+      "3": "Theatrical lead collaborating with Vamshi Paidipally for SVC63"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SUHANA",
+    "article_id": "1c5948271a9a",
+    "topic": "entertainment",
+    "evidence_span": "A 1-minute-27-second fight sequence involving Suhana Khan has been cut.",
+    "clues": {
+      "1": "Young star whose fight sequence was trimmed from King",
+      "2": "Actress seen driving a car in a high-octane deleted scene",
+      "3": "Performer whose 87-second action segment was cut by the CBFC"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "VAMSHI",
+    "article_id": "3fec7e7900a5",
+    "topic": "entertainment",
+    "evidence_span": "Salman Khan and Vamshi Paidipally promise a larger-than-life spectacle",
+    "clues": {
+      "1": "Director partnering with Salman Khan for SVC63",
+      "2": "Filmmaker known for larger-than-life commercial spectacles"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KAALA",
+    "article_id": "38b12fd04e01",
+    "topic": "entertainment",
+    "evidence_span": "Singer Kaala Bhairava marries actor Kavya Kalyanram",
+    "clues": {
+      "1": "National Award-winning singer Bhairava",
+      "2": "Composer who married actor Kavya Kalyanram",
+      "3": "Musical artist whose wedding celebrations were attended by Rajamouli"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KAVYA",
+    "article_id": "38b12fd04e01",
+    "topic": "entertainment",
+    "evidence_span": "National Award-winning singer and composer Kaala Bhairava and actor Kavya Kalyanram",
+    "clues": {
+      "1": "Actor Kalyanram who tied the knot with a singer",
+      "2": "Balagam fame star who married Kaala Bhairava",
+      "3": "Bride who called her partner a Yellow Paper Daisy on social media"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CONGRESS",
+    "article_id": "2af57387bac5",
+    "topic": "current_affairs",
+    "evidence_span": "parties, including the Congress, demanded",
+    "clues": {
+      "1": "Opposition party demanding debate on tribal welfare",
+      "2": "Grand Old Party pressing for parliamentary discussions",
+      "3": "Political group that joined the Dec 15 assembly protest outcry"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "RAILWAYS",
+    "article_id": "85e5e56f3654",
+    "topic": "current_affairs",
+    "evidence_span": "matters related to Indian Railways.",
+    "clues": {
+      "1": "Network facing a 37-year-old law overhaul",
+      "2": "Public transport sector updating penal codes",
+      "3": "System targeted by recent rules against linen theft"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "TELEGRAM",
+    "article_id": "b39789450d96",
+    "topic": "current_affairs",
+    "evidence_span": "obscene chats with various persons on Telegram",
+    "clues": {
+      "1": "App found with obscene chats in Jaipur arrest case",
+      "2": "Messaging platform used for illicit digital conversations",
+      "3": "Medium where accused couple shared explicit chats with others"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "VAISHNAW",
+    "article_id": "332497965b25",
+    "topic": "current_affairs",
+    "evidence_span": "For instance, Vaishnaw said",
+    "clues": {
+      "1": "Minister pushing for social media algorithm transparency",
+      "2": "Cabinet official advocating for online citizens' safety",
+      "3": "Leader citing a consultation paper taking three-plus years"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CABINET",
+    "article_id": "85e5e56f3654",
+    "topic": "current_affairs",
+    "evidence_span": "cleared by the Union Cabinet on Thursday.",
+    "clues": {
+      "1": "Union body that cleared the recent amendment Bill",
+      "2": "Ministers group approving transport policy changes",
+      "3": "Panel that greenlit the transit reforms on a Thursday"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CITIZEN",
+    "article_id": "332497965b25",
+    "topic": "current_affairs",
+    "evidence_span": "if one citizen has an issue",
+    "clues": {
+      "1": "Everyday internet user whose voice platforms must heed",
+      "2": "Individual protected by proposed online safety rules",
+      "3": "Person who might raise issues regarding inappropriate photos"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "REUTERS",
+    "article_id": "23ad717a39ca",
+    "topic": "current_affairs",
+    "evidence_span": "news agency Reuters reported",
+    "clues": {
+      "1": "News agency that verified the warship social media video",
+      "2": "Journalistic outlet that spoke with retiree Scott Sanfilippo",
+      "3": "Wire service that matched stern and deck archival images"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "DINESH",
+    "article_id": "33e99ead0008",
+    "topic": "current_affairs",
+    "evidence_span": "NCERT Director Dinesh Prasad Saklani",
+    "clues": {
+      "1": "NCERT director Prasad Saklani behind police letters",
+      "2": "Head of the council cracking down on book piracy",
+      "3": "Official who signed off on state police chief appeals"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "HAVANA",
+    "article_id": "23ad717a39ca",
+    "topic": "current_affairs",
+    "evidence_span": "between Washington and Havana continue to escalate",
+    "clues": {
+      "1": "Capital roughly a ten-hour drive from Playa Covarrubias",
+      "2": "Cuban city linked in tensions with Washington",
+      "3": "Metropolis distant from where the MS Volendam sailed"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "IPHONE",
+    "article_id": "5adbf8089b11",
+    "topic": "current_affairs",
+    "evidence_span": "AI agent on my iPhone could make",
+    "clues": {
+      "1": "Apple device needed to run Meta's new AI assistant",
+      "2": "Smartphone requiring iOS 18 to host Muse",
+      "3": "Handset whose App Store hosts the Meta agent download"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "JAIPUR",
+    "article_id": "b39789450d96",
+    "topic": "current_affairs",
+    "evidence_span": "The Jaipur police on Saturday arrested",
+    "clues": {
+      "1": "Rajasthan city where American couple was arrested",
+      "2": "North district headquarters handling the minor grooming case",
+      "3": "Town where DCP Karan Sharma confirmed foreign national arrests"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "PIRACY",
+    "article_id": "33e99ead0008",
+    "topic": "current_affairs",
+    "evidence_span": "crackdown on textbook piracy",
+    "clues": {
+      "1": "Illegal textbook printing targeted in nationwide raids",
+      "2": "Book counterfeiting offense sparking dozens of FIRs",
+      "3": "Scourge fought by sealing illegal printing presses"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SWIGGY",
+    "article_id": "5adbf8089b11",
+    "topic": "current_affairs",
+    "evidence_span": "Gmail, Google Calendar, Swiggy, and BookMyShow.",
+    "clues": {
+      "1": "Food delivery app linkable to Meta's Muse AI",
+      "2": "Connector service for meals managed by digital agents",
+      "3": "Platform paired with Google Calendar in AI setup steps"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NCERT",
+    "article_id": "33e99ead0008",
+    "topic": "current_affairs",
+    "evidence_span": "The National Council of Educational Research and Training (NCERT) has filed",
+    "clues": {
+      "1": "Educational council cracking down on fake textbooks",
+      "2": "Publisher that slashed Class 9-12 book prices by 20%",
+      "3": "Body partnering with the Central Warehousing Corporation"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "TEXAS",
+    "article_id": "b39789450d96",
+    "topic": "current_affairs",
+    "evidence_span": "The couple hail from Cleburne, Texas.",
+    "clues": {
+      "1": "Home state of the Cleburne couple held in India",
+      "2": "Lone Star State origin of arrested American pair",
+      "3": "U.S. home region tied to the visiting foreign nationals"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "TRUMP",
+    "article_id": "23ad717a39ca",
+    "topic": "current_affairs",
+    "evidence_span": "whether military operations against Cuba are necessary",
+    "clues": {
+      "1": "US leader weighing military action off Cuba",
+      "2": "Commander-in-chief tied to ongoing Caribbean tensions",
+      "3": "President whose administration faces southern command queries"
+    },
+    "verifier_score": 5.0
+  }
+]

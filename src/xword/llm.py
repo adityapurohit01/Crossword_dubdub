@@ -223,23 +223,34 @@ class LLMClient:
         last_err: Exception | None = None
         for attempt in range(self.config.llm.max_retries + 1):
             try:
-                from concurrent.futures import ThreadPoolExecutor
+                import threading
 
-                ex = ThreadPoolExecutor(max_workers=1)
-                fut = ex.submit(
-                    self._call_live_provider,
-                    provider=provider,
-                    model=model,
-                    system_instruction=system_instruction,
-                    prompt=prompt,
-                    temperature=temperature,
-                    max_output_tokens=max_output_tokens,
-                    schema=schema,
-                )
-                try:
-                    raw_text, in_tok, out_tok = fut.result(timeout=75.0)
-                finally:
-                    ex.shutdown(wait=False, cancel_futures=True)
+                box: dict[str, Any] = {}
+
+                def _worker() -> None:
+                    try:
+                        box["result"] = self._call_live_provider(
+                            provider=provider,
+                            model=model,
+                            system_instruction=system_instruction,
+                            prompt=prompt,
+                            temperature=temperature,
+                            max_output_tokens=max_output_tokens,
+                            schema=schema,
+                        )
+                    except BaseException as exc:  # noqa: BLE001
+                        box["error"] = exc
+
+                t = threading.Thread(target=_worker, daemon=True)
+                t.start()
+                t.join(timeout=75.0)
+                if t.is_alive():
+                    raise TimeoutError(
+                        f"Live LLM call timed out after 75s ({provider}/{model}, {task_tag})"
+                    )
+                if "error" in box:
+                    raise box["error"]
+                raw_text, in_tok, out_tok = box["result"]
                 validated = response_model.model_validate_json(raw_text)
                 cost = estimate_cost_usd(model, in_tok, out_tok)
                 if use_cache:

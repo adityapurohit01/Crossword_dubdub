@@ -1,0 +1,462 @@
+[
+  {
+    "rank": 1,
+    "answers": [
+      "KAMINDU",
+      "KOLKATA",
+      "DEVAJIT",
+      "AADHAAR",
+      "CANADA",
+      "KERALA",
+      "JUHU",
+      "QAZI"
+    ],
+    "tiers": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "objective": 0.897,
+    "quality_score": 0.925,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      }
+    ],
+    "reason": "Round-1 feature diversity score (no prior observations)"
+  },
+  {
+    "rank": 2,
+    "answers": [
+      "NAKAMURA",
+      "DEVAJIT",
+      "CANADA",
+      "AXAR",
+      "VARANASI",
+      "INDIGO",
+      "JUHU",
+      "QAZI"
+    ],
+    "tiers": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "objective": 0.897,
+    "quality_score": 0.925,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      }
+    ],
+    "reason": "Round-1 feature diversity score (no prior observations)"
+  },
+  {
+    "rank": 3,
+    "answers": [
+      "NAKAMURA",
+      "CANADA",
+      "DEVAJIT",
+      "AXAR",
+      "VARANASI",
+      "INDIGO",
+      "JUHU",
+      "QAZI"
+    ],
+    "tiers": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "objective": 0.897,
+    "quality_score": 0.925,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      }
+    ],
+    "reason": "Round-1 feature diversity score (no prior observations)"
+  },
+  {
+    "rank": 4,
+    "answers": [
+      "ZIMBABWE",
+      "KAMINDU",
+      "KOLKATA",
+      "PUNJAB",
+      "JUHU",
+      "JANSEN",
+      "KERALA",
+      "ANIL"
+    ],
+    "tiers": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "objective": 0.8895,
+    "quality_score": 0.9,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      }
+    ],
+    "reason": "Round-1 feature diversity score (no prior observations)"
+  },
+  {
+    "rank": 5,
+    "answers": [
+      "NAKAMURA",
+      "PAKISTAN",
+      "DEVAJIT",
+      "CANADA",
+      "AXAR",
+      "VARANASI",
+      "JUHU",
+      "QAZI"
+    ],
+    "tiers": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "objective": 0.8712,
+    "quality_score": 0.95,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      }
+    ],
+    "reason": "Round-1 feature diversity score (no prior observations)"
+  },
+  {
+    "rank": 6,
+    "answers": [
+      "NAKAMURA",
+      "INDIGO",
+      "DEVAJIT",
+      "JANSEN",
+      "VARANASI",
+      "AMAZON",
+      "JUHU",
+      "ANIL"
+    ],
+    "tiers": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "objective": 0.8637,
+    "quality_score": 0.925,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      }
+    ],
+    "reason": "Round-1 feature diversity score (no prior observations)"
+  },
+  {
+    "rank": 7,
+    "answers": [
+      "NAKAMURA",
+      "INDIGO",
+      "DEVAJIT",
+      "JANSEN",
+      "VARANASI",
+      "JUHU",
+      "ANIL",
+      "QAZI"
+    ],
+    "tiers": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "objective": 0.8637,
+    "quality_score": 0.925,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      }
+    ],
+    "reason": "Round-1 feature diversity score (no prior observations)"
+  },
+  {
+    "rank": 8,
+    "answers": [
+      "MANDHANA",
+      "BRACEWELL",
+      "AADHAAR",
+      "HEGDE",
+      "SIKH",
+      "INDIGO",
+      "AXAR",
+      "ANIL"
+    ],
+    "tiers": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "objective": 0.8562,
+    "quality_score": 0.9,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      }
+    ],
+    "reason": "Round-1 feature diversity score (no prior observations)"
+  },
+  {
+    "rank": 9,
+    "answers": [
+      "MANDHANA",
+      "BRACEWELL",
+      "AADHAAR",
+      "HEGDE",
+      "INDIGO",
+      "MARSH",
+      "SOLAR",
+      "ANIL"
+    ],
+    "tiers": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "objective": 0.8562,
+    "quality_score": 0.9,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      }
+    ],
+    "reason": "Round-1 feature diversity score (no prior observations)"
+  },
+  {
+    "rank": 10,
+    "answers": [
+      "ZIMBABWE",
+      "SCOUT",
+      "KAMINDU",
+      "KOLKATA",
+      "JUHU",
+      "JANSEN",
+      "KERALA",
+      "SIKH"
+    ],
+    "tiers": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "objective": 0.8562,
+    "quality_score": 0.9,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 4.0,
+        "p_in_band": 0.0,
+        "expected_dist_from_band": 1.0
+      }
+    ],
+    "reason": "Round-1 feature diversity score (no prior observations)"
+  }
+]

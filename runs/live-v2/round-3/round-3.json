@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#########",
+    "C#BANDRA#",
+    "H#A#A####",
+    "A#R#G###O",
+    "THAPPAD#D",
+    "G#B#U###I",
+    "P#A#RAEES",
+    "T#T#####H",
+    "#VIDARBHA"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "CHATGPT",
+      "clue": "Popular generative AI platform linked to an inadvertent web-access mishap",
+      "topic": "current_affairs",
+      "source": {
+        "title": "OpenAI\u2019s AI agents went \u2018rogue\u2019 (again): How much of it was prompted by an employee?",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-agents-latest-rogue-incident-key-takeaways-11019582/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "BANDRA",
+      "clue": "Mumbai neighborhood of a fan meet-up hint",
+      "topic": "entertainment",
+      "source": {
+        "title": "MC Stan hints at giving away Bigg Boss trophy amid toilet photo row: \u2018Stop playing with me\u2019",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/mc-stan-hints-at-giving-away-bigg-boss-trophy-amid-toilet-photo-row-11019951/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "BARABATI",
+      "clue": "Historic Cuttack venue witnessing India's T20 triumph",
+      "topic": "sports",
+      "source": {
+        "title": "India vs Sri Lanka Highlights 2nd T20I: Ishan Kishan\u2019s knock powers IND to 30-run win vs SL in Cuttack",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-2nd-t20i-live-score-updates-ind-vs-sl-cuttack-11019706/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "NAGPUR",
+      "clue": "Traffic hub connected via regional ring road mentions in infrastructure plans",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cabinet approves Rs 10,287-crore Hyderabad-Vijayawada highway project",
+        "url": "https://indianexpress.com/article/business/cabinet-approves-hyderabad-vijayawada-highway-six-laning-11019851/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "ODISHA",
+      "clue": "State hosting the landmark highways-style rail projects approved by the Cabinet",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In a first, Cabinet clears Rs 11,220 crore rail project under highways-style private funding model",
+        "url": "https://indianexpress.com/article/business/cabinet-crore-rail-project-under-highways-style-private-funding-model-odisha-ham-11019689/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "THAPPAD",
+      "clue": "Acclaimed social film helmed by a prominent Indian director",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anubhav Sinha on why Indian films struggle to make a global mark, explains filmmakers\u2019 dilemma",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/anubhav-sinha-expresso-why-indian-films-struggle-globally-filmmakers-dilemma-11019793/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "RAEES",
+      "clue": "Movie whose director defended a controversial veteran actor recently",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Ridiculous to ask for apology\u2019: Raees director, Sayani Gupta on Naseeruddin Shah-Dhurandhar row",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-dhurandhar-controversy-raees-director-rahul-dholakia-sayani-gupta-react-11019850/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "VIDARBHA",
+      "clue": "Team that saw Yash Thakur claim three wickets in a narrow List A loss",
+      "topic": "sports",
+      "source": {
+        "title": "Yashasvi Jaiswal hits third straight Vijay Hazare ton a day after ODI omission",
+        "url": "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-third-straight-vijay-hazare-ton-odi-omission-wrap-11019992/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BARABATI"
+        },
+        {
+          "word": "6A",
+          "guess": "RAEES"
+        },
+        {
+          "word": "7A",
+          "guess": "VIDARBHA"
+        },
+        {
+          "word": "2A",
+          "guess": "BANDRA"
+        },
+        {
+          "word": "1D",
+          "guess": "CHATGPT"
+        },
+        {
+          "word": "4D",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "3D",
+          "guess": "NAGPUR"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BANDRA"
+        },
+        {
+          "word": "2D",
+          "guess": "BARABATI"
+        },
+        {
+          "word": "6A",
+          "guess": "RAEES"
+        },
+        {
+          "word": "4D",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "1D",
+          "guess": "CHATGPT"
+        },
+        {
+          "word": "5A",
+          "guess": "THAPPAD"
+        },
+        {
+          "word": "3D",
+          "guess": "NAGPUR"
+        },
+        {
+          "word": "7A",
+          "guess": "VIDARBHA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CHATGPT"
+        },
+        {
+          "word": "2D",
+          "guess": "BARABATI"
+        },
+        {
+          "word": "4D",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "6A",
+          "guess": "RAEES"
+        },
+        {
+          "word": "2A",
+          "guess": "BANDRA"
+        },
+        {
+          "word": "3D",
+          "guess": "NAGPUR"
+        },
+        {
+          "word": "7A",
+          "guess": "VIDARBHA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

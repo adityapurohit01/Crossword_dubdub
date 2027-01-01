@@ -1,0 +1,20 @@
+[
+  {
+    "persona": "sports_fan",
+    "expected_solved": 5.614,
+    "p_in_band": 0.622,
+    "expected_dist_from_band": 0.502
+  },
+  {
+    "persona": "entertainment_fan",
+    "expected_solved": 5.896,
+    "p_in_band": 0.638,
+    "expected_dist_from_band": 0.44
+  },
+  {
+    "persona": "current_affairs_fan",
+    "expected_solved": 6.066,
+    "p_in_band": 0.586,
+    "expected_dist_from_band": 0.494
+  }
+]

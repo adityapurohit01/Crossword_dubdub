@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#########",
+    "KAMINDU##",
+    "O####E#A#",
+    "L##C#V#A#",
+    "KERALA#D#",
+    "A##N#JUHU",
+    "T#QAZI#A#",
+    "A##D#T#A#",
+    "###A###R#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "KAMINDU",
+      "clue": "Mendis who came into the attack during the final chase",
+      "topic": "sports",
+      "source": {
+        "title": "India vs Sri Lanka highlights, 1st T20I: IND beat SL by 5 wickets and take 1-0 lead in Rajkot",
+        "url": "https://indianexpress.com/article/sports/cricket/ind-vs-sl-1st-t20i-live-cricket-score-india-vs-sri-lanka-match-scorecard-rajkot-11016504/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "KOLKATA",
+      "clue": "West Bengal's capital hosting recent multiplex inspections",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mithun Chakraborty reveals what he told Shah Rukh Khan amid King screening row: \u2018Leave it to me\u2019",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/mithun-chakraborty-reveals-what-he-told-shah-rukh-khan-amid-king-screening-row-leave-it-to-me-11016155/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "DEVAJIT",
+      "clue": "Executive whose name precedes 'Saikia' in discussions of lifetime bans",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018IPL has never been challenged like this\u2026\u2019: Ramiz Raja on IPL-PSL tussle",
+        "url": "https://indianexpress.com/article/sports/cricket/ipl-has-never-been-challenged-like-this-ramiz-raja-on-ipl-psl-tussle-11016254/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "AADHAAR",
+      "clue": "ID card system used in WFI's age fraud verification",
+      "topic": "sports",
+      "source": {
+        "title": "Crackdown on age fraud hits 45 wrestlers; total number for the year at 700-plus",
+        "url": "https://indianexpress.com/article/sports/crackdown-age-fraud-45-wrestlers-total-number-year-700-plus-wfi-11016934/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "CANADA",
+      "clue": "North American partner linked to PM Modi visits and a CEPA deal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018India First and Vasudhaiva Kutumbakam can be harmonised\u2019: Govt on trade pacts",
+        "url": "https://indianexpress.com/article/india/india-first-vasudhaiva-kutumbakam-government-trade-pacts-european-union-united-states-india-free-trade-agreement-11017093/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "KERALA",
+      "clue": "State registering exactly five complaints on the national rooftop solar portal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Govt logs 33 complaints of voltage fluctuations under PM Surya Ghar rooftop solar scheme",
+        "url": "https://indianexpress.com/article/business/33-complaints-on-pm-surya-ghar-portal-mostly-over-voltage-fluctuations-mnre-tells-parliament-11016819/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "JUHU",
+      "clue": "Mumbai neighborhood where Nushrratt rented Vishal Bhardwaj's house",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nushrratt Bharuccha rents Vishal Bhardwaj\u2019s Mumbai house for Rs 4.33 lakh per month",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/nushrratt-bharuccha-rents-vishal-bhardwajs-mumbai-house-for-rs-4-33-lakh-per-month-11016697/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "QAZI",
+      "clue": "First runner-up of a reality show who out-earned the champion",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20: Qazi Touqeer, Scout Op earned more than winner Yung DSA; here\u2019s each finalist\u2019s fee",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-qazi-touqeer-scout-op-bigger-fee-than-yung-dsa-each-finalist-fee-11016219/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AADHAAR"
+        },
+        {
+          "word": "1A",
+          "guess": "KAMINDU"
+        },
+        {
+          "word": "1D",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "2D",
+          "guess": "DEVAJIT"
+        },
+        {
+          "word": "6A",
+          "guess": "JUHU"
+        },
+        {
+          "word": "5A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "4D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "7A",
+          "guess": "QAZI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "JUHU"
+        },
+        {
+          "word": "1D",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "7A",
+          "guess": "QAZI"
+        },
+        {
+          "word": "4D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "3D",
+          "guess": "AADHAAR"
+        },
+        {
+          "word": "1A",
+          "guess": "KAMLESH"
+        },
+        {
+          "word": "5A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "5A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "4D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "6A",
+          "guess": "JUHU"
+        },
+        {
+          "word": "3D",
+          "guess": "AADHAAR"
+        },
+        {
+          "word": "2D",
+          "guess": "DEVAJIT"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

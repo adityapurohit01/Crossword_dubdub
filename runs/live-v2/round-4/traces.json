@@ -1,0 +1,372 @@
+[
+  {
+    "persona": "sports_fan",
+    "words_solved": 5,
+    "gave_up": false,
+    "final_streak": 2,
+    "attempts": [
+      {
+        "word": "7A",
+        "guess": "PONTING",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "PONTING",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "1A",
+        "guess": "INDIAINC",
+        "correct": false,
+        "pattern_before": "________",
+        "candidates": [
+          {
+            "guess": "INDIAINC",
+            "confidence": 0.95
+          },
+          {
+            "guess": "ALLIANCE",
+            "confidence": 0.4
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "8A",
+        "guess": "ASHENA",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "ASHENA",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 3
+      },
+      {
+        "word": "5D",
+        "guess": "HASINA",
+        "correct": true,
+        "pattern_before": "___I_A",
+        "candidates": [
+          {
+            "guess": "HASINA",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 4
+      },
+      {
+        "word": "4D",
+        "guess": "ABVP",
+        "correct": true,
+        "pattern_before": "___P",
+        "candidates": [
+          {
+            "guess": "ABVP",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 5
+      },
+      {
+        "word": "6A",
+        "guess": "BUMRAH",
+        "correct": true,
+        "pattern_before": "B___A_",
+        "candidates": [
+          {
+            "guess": "BUMRAH",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 6
+      },
+      {
+        "word": "3D",
+        "guess": "USFDA",
+        "correct": false,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "USFDA",
+            "confidence": 0.1
+          }
+        ],
+        "confidence": 0.1,
+        "turn": 7
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "___M_N",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "entertainment_fan",
+    "words_solved": 6,
+    "gave_up": false,
+    "final_streak": 2,
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "SALMAN",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "SALMAN",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "7A",
+        "guess": "PONTING",
+        "correct": true,
+        "pattern_before": "__N____",
+        "candidates": [
+          {
+            "guess": "PONTING",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 2
+      },
+      {
+        "word": "5D",
+        "guess": "HASINA",
+        "correct": true,
+        "pattern_before": "___I__",
+        "candidates": [
+          {
+            "guess": "HASINA",
+            "confidence": 0.8
+          },
+          {
+            "guess": "SHEIKH",
+            "confidence": 0.6
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 3
+      },
+      {
+        "word": "4D",
+        "guess": "ABVP",
+        "correct": true,
+        "pattern_before": "___P",
+        "candidates": [
+          {
+            "guess": "ABVP",
+            "confidence": 0.6
+          }
+        ],
+        "confidence": 0.6,
+        "turn": 4
+      },
+      {
+        "word": "6A",
+        "guess": "BUMRAH",
+        "correct": true,
+        "pattern_before": "B_M_A_",
+        "candidates": [
+          {
+            "guess": "BUMRAH",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 5
+      },
+      {
+        "word": "3D",
+        "guess": "MEITY",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "MEITY",
+            "confidence": 0.75
+          }
+        ],
+        "confidence": 0.75,
+        "turn": 6
+      },
+      {
+        "word": "8A",
+        "guess": "MARIKA",
+        "correct": false,
+        "pattern_before": "_____A",
+        "candidates": [
+          {
+            "guess": "MARIKA",
+            "confidence": 0.3
+          }
+        ],
+        "confidence": 0.3,
+        "turn": 7
+      },
+      {
+        "word": "1A",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "__S____M",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "current_affairs_fan",
+    "words_solved": 6,
+    "gave_up": false,
+    "final_streak": 2,
+    "attempts": [
+      {
+        "word": "1A",
+        "guess": "ASSOCHAM",
+        "correct": true,
+        "pattern_before": "________",
+        "candidates": [
+          {
+            "guess": "ASSOCHAM",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "3D",
+        "guess": "MEITY",
+        "correct": true,
+        "pattern_before": "M____",
+        "candidates": [
+          {
+            "guess": "MEITY",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "4D",
+        "guess": "ABVP",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "ABVP",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 3
+      },
+      {
+        "word": "5D",
+        "guess": "HASINA",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "HASINA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "7A",
+        "guess": "PONTING",
+        "correct": true,
+        "pattern_before": "P___I__",
+        "candidates": [
+          {
+            "guess": "PONTING",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 5
+      },
+      {
+        "word": "6A",
+        "guess": "BUMRAH",
+        "correct": true,
+        "pattern_before": "B___A_",
+        "candidates": [
+          {
+            "guess": "BUMRAH",
+            "confidence": 0.8
+          },
+          {
+            "guess": "BISHAN",
+            "confidence": 0.3
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 6
+      },
+      {
+        "word": "2D",
+        "guess": "SIDMAN",
+        "correct": false,
+        "pattern_before": "S__M_N",
+        "candidates": [
+          {
+            "guess": "SIDMAN",
+            "confidence": 0.4
+          }
+        ],
+        "confidence": 0.4,
+        "turn": 7
+      },
+      {
+        "word": "8A",
+        "guess": "REGATA",
+        "correct": false,
+        "pattern_before": "_____A",
+        "candidates": [
+          {
+            "guess": "REGATA",
+            "confidence": 0.3
+          },
+          {
+            "guess": "FLOTLA",
+            "confidence": 0.2
+          },
+          {
+            "guess": "YACHTA",
+            "confidence": 0.2
+          }
+        ],
+        "confidence": 0.3,
+        "turn": 8
+      }
+    ]
+  }
+]

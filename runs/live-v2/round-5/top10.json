@@ -1,0 +1,462 @@
+[
+  {
+    "rank": 1,
+    "answers": [
+      "TRISHULS",
+      "DHONI",
+      "NCERT",
+      "IPHONE",
+      "GENELIA",
+      "HAMILTON",
+      "LAKERS",
+      "AGARKAR"
+    ],
+    "tiers": [
+      3,
+      1,
+      1,
+      2,
+      3,
+      1,
+      1,
+      2
+    ],
+    "objective": 1.6981,
+    "quality_score": 0.925,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.498,
+        "p_in_band": 0.658,
+        "expected_dist_from_band": 0.408
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.594,
+        "p_in_band": 0.57,
+        "expected_dist_from_band": 0.576
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.304,
+        "p_in_band": 0.66,
+        "expected_dist_from_band": 0.428
+      }
+    ],
+    "reason": "Winner"
+  },
+  {
+    "rank": 2,
+    "answers": [
+      "CABINET",
+      "ARSENAL",
+      "SULTANS",
+      "HARMER",
+      "JAIPUR",
+      "JANHVI",
+      "NCERT",
+      "ARPITA"
+    ],
+    "tiers": [
+      1,
+      1,
+      3,
+      1,
+      2,
+      3,
+      3,
+      1
+    ],
+    "objective": 1.6709,
+    "quality_score": 0.925,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.502,
+        "p_in_band": 0.67,
+        "expected_dist_from_band": 0.462
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.422,
+        "p_in_band": 0.578,
+        "expected_dist_from_band": 0.568
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.348,
+        "p_in_band": 0.626,
+        "expected_dist_from_band": 0.448
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0272"
+  },
+  {
+    "rank": 3,
+    "answers": [
+      "KULDEEP",
+      "DHONI",
+      "JANHVI",
+      "HAVANA",
+      "AVENGERS",
+      "DINESH",
+      "IPHONE",
+      "RAILWAYS"
+    ],
+    "tiers": [
+      3,
+      1,
+      3,
+      1,
+      3,
+      1,
+      1,
+      2
+    ],
+    "objective": 1.6676,
+    "quality_score": 0.9,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.202,
+        "p_in_band": 0.608,
+        "expected_dist_from_band": 0.542
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.628,
+        "p_in_band": 0.592,
+        "expected_dist_from_band": 0.502
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.444,
+        "p_in_band": 0.662,
+        "expected_dist_from_band": 0.378
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0305"
+  },
+  {
+    "rank": 4,
+    "answers": [
+      "CABINET",
+      "CHOPRA",
+      "SULTANS",
+      "GLAZER",
+      "JAIPUR",
+      "JANHVI",
+      "NCERT",
+      "ARPITA"
+    ],
+    "tiers": [
+      1,
+      1,
+      3,
+      1,
+      1,
+      3,
+      3,
+      2
+    ],
+    "objective": 1.6617,
+    "quality_score": 0.925,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.466,
+        "p_in_band": 0.674,
+        "expected_dist_from_band": 0.454
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.42,
+        "p_in_band": 0.572,
+        "expected_dist_from_band": 0.57
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.272,
+        "p_in_band": 0.62,
+        "expected_dist_from_band": 0.46
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0364"
+  },
+  {
+    "rank": 5,
+    "answers": [
+      "TILAK",
+      "GENELIA",
+      "JANHVI",
+      "HAMILTON",
+      "TEXAS",
+      "NCERT",
+      "TRUMP",
+      "IPHONE"
+    ],
+    "tiers": [
+      3,
+      3,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "objective": 1.6441,
+    "quality_score": 0.825,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.304,
+        "p_in_band": 0.586,
+        "expected_dist_from_band": 0.54
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.706,
+        "p_in_band": 0.576,
+        "expected_dist_from_band": 0.558
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.602,
+        "p_in_band": 0.69,
+        "expected_dist_from_band": 0.354
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0540"
+  },
+  {
+    "rank": 6,
+    "answers": [
+      "CONGRESS",
+      "NCERT",
+      "IPHONE",
+      "KAVYA",
+      "TRUMP",
+      "TILAK",
+      "BRONNY",
+      "AVENGERS"
+    ],
+    "tiers": [
+      1,
+      3,
+      1,
+      2,
+      1,
+      3,
+      3,
+      1
+    ],
+    "objective": 1.6291,
+    "quality_score": 0.875,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.19,
+        "p_in_band": 0.582,
+        "expected_dist_from_band": 0.608
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.336,
+        "p_in_band": 0.622,
+        "expected_dist_from_band": 0.49
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.282,
+        "p_in_band": 0.642,
+        "expected_dist_from_band": 0.424
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0690"
+  },
+  {
+    "rank": 7,
+    "answers": [
+      "JANHVI",
+      "HAMILTON",
+      "IPHONE",
+      "AMRITA",
+      "BRONNY",
+      "MARSH",
+      "TEXAS",
+      "NCERT"
+    ],
+    "tiers": [
+      3,
+      1,
+      1,
+      1,
+      3,
+      3,
+      1,
+      1
+    ],
+    "objective": 1.6257,
+    "quality_score": 0.825,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.458,
+        "p_in_band": 0.586,
+        "expected_dist_from_band": 0.53
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.562,
+        "p_in_band": 0.618,
+        "expected_dist_from_band": 0.472
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.172,
+        "p_in_band": 0.632,
+        "expected_dist_from_band": 0.462
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0724"
+  },
+  {
+    "rank": 8,
+    "answers": [
+      "KAALA",
+      "ARSENAL",
+      "GENELIA",
+      "HAMILTON",
+      "NCERT",
+      "TRUMP",
+      "GLAZER",
+      "IPHONE"
+    ],
+    "tiers": [
+      3,
+      3,
+      1,
+      1,
+      3,
+      1,
+      2,
+      2
+    ],
+    "objective": 1.6137,
+    "quality_score": 0.825,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.316,
+        "p_in_band": 0.642,
+        "expected_dist_from_band": 0.462
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.654,
+        "p_in_band": 0.56,
+        "expected_dist_from_band": 0.57
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.456,
+        "p_in_band": 0.624,
+        "expected_dist_from_band": 0.442
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0844"
+  },
+  {
+    "rank": 9,
+    "answers": [
+      "PONTING",
+      "NCERT",
+      "IPHONE",
+      "KAVYA",
+      "TRUMP",
+      "TEXAS",
+      "BRONNY",
+      "AVENGERS"
+    ],
+    "tiers": [
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "objective": 1.6063,
+    "quality_score": 0.875,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.364,
+        "p_in_band": 0.606,
+        "expected_dist_from_band": 0.548
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.456,
+        "p_in_band": 0.61,
+        "expected_dist_from_band": 0.486
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.448,
+        "p_in_band": 0.604,
+        "expected_dist_from_band": 0.472
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0918"
+  },
+  {
+    "rank": 10,
+    "answers": [
+      "GLAZER",
+      "GENELIA",
+      "NCERT",
+      "CITIZEN",
+      "LAKERS",
+      "KAALA",
+      "AGARKAR",
+      "HAMILTON"
+    ],
+    "tiers": [
+      1,
+      3,
+      3,
+      2,
+      1,
+      1,
+      2,
+      1
+    ],
+    "objective": 1.6062,
+    "quality_score": 0.85,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.47,
+        "p_in_band": 0.634,
+        "expected_dist_from_band": 0.448
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.566,
+        "p_in_band": 0.57,
+        "expected_dist_from_band": 0.554
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 5.244,
+        "p_in_band": 0.616,
+        "expected_dist_from_band": 0.492
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0919"
+  }
+]

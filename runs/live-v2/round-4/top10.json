@@ -1,0 +1,462 @@
+[
+  {
+    "rank": 1,
+    "answers": [
+      "ASSOCHAM",
+      "SALMAN",
+      "MEITY",
+      "ABVP",
+      "HASINA",
+      "BUMRAH",
+      "PONTING",
+      "ASHENA"
+    ],
+    "tiers": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      3
+    ],
+    "objective": 1.2037,
+    "quality_score": 0.925,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 6.272,
+        "p_in_band": 0.478,
+        "expected_dist_from_band": 0.688
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.514,
+        "p_in_band": 0.618,
+        "expected_dist_from_band": 0.532
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.626,
+        "p_in_band": 0.412,
+        "expected_dist_from_band": 0.764
+      }
+    ],
+    "reason": "Winner"
+  },
+  {
+    "rank": 2,
+    "answers": [
+      "UPASANA",
+      "PONTING",
+      "BUMRAH",
+      "NADELLA",
+      "LOK",
+      "ASHENA",
+      "MEITY",
+      "GANGA"
+    ],
+    "tiers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "objective": 1.1467,
+    "quality_score": 0.875,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 6.334,
+        "p_in_band": 0.464,
+        "expected_dist_from_band": 0.71
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.634,
+        "p_in_band": 0.59,
+        "expected_dist_from_band": 0.528
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.632,
+        "p_in_band": 0.404,
+        "expected_dist_from_band": 0.756
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0570"
+  },
+  {
+    "rank": 3,
+    "answers": [
+      "SALMAN",
+      "MEITY",
+      "MOHANLAL",
+      "BUMRAH",
+      "AARADHYA",
+      "ABVP",
+      "DALIP",
+      "LOK"
+    ],
+    "tiers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "objective": 1.1427,
+    "quality_score": 0.875,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.714,
+        "p_in_band": 0.504,
+        "expected_dist_from_band": 0.7
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 6.47,
+        "p_in_band": 0.472,
+        "expected_dist_from_band": 0.692
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.374,
+        "p_in_band": 0.486,
+        "expected_dist_from_band": 0.642
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0610"
+  },
+  {
+    "rank": 4,
+    "answers": [
+      "MOHANLAL",
+      "HAMILTON",
+      "LOK",
+      "SIMI",
+      "SAEED",
+      "ASHENA",
+      "MEITY",
+      "NVIDIA"
+    ],
+    "tiers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "objective": 1.142,
+    "quality_score": 0.9,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 6.078,
+        "p_in_band": 0.5,
+        "expected_dist_from_band": 0.712
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 6.168,
+        "p_in_band": 0.518,
+        "expected_dist_from_band": 0.6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.612,
+        "p_in_band": 0.444,
+        "expected_dist_from_band": 0.738
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0617"
+  },
+  {
+    "rank": 5,
+    "answers": [
+      "LOK",
+      "MEITY",
+      "DEEPIKA",
+      "PONTING",
+      "ASHENA",
+      "SALMAN",
+      "NIKHIL",
+      "GANGA"
+    ],
+    "tiers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "objective": 1.1418,
+    "quality_score": 0.85,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 6.08,
+        "p_in_band": 0.44,
+        "expected_dist_from_band": 0.728
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 6.256,
+        "p_in_band": 0.526,
+        "expected_dist_from_band": 0.602
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.388,
+        "p_in_band": 0.484,
+        "expected_dist_from_band": 0.636
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0619"
+  },
+  {
+    "rank": 6,
+    "answers": [
+      "NIKHIL",
+      "NVIDIA",
+      "DEEPIKA",
+      "KOLKATA",
+      "SAEED",
+      "ASHENA",
+      "SIMI",
+      "MEITY"
+    ],
+    "tiers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "objective": 1.1211,
+    "quality_score": 0.875,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 5.898,
+        "p_in_band": 0.49,
+        "expected_dist_from_band": 0.734
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 6.292,
+        "p_in_band": 0.512,
+        "expected_dist_from_band": 0.612
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.518,
+        "p_in_band": 0.44,
+        "expected_dist_from_band": 0.696
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0826"
+  },
+  {
+    "rank": 7,
+    "answers": [
+      "LOK",
+      "MEITY",
+      "DEEPIKA",
+      "PONTING",
+      "ASHENA",
+      "KOLKATA",
+      "NIKHIL",
+      "KROGER"
+    ],
+    "tiers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "objective": 1.1198,
+    "quality_score": 0.85,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 6.088,
+        "p_in_band": 0.45,
+        "expected_dist_from_band": 0.716
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 6.006,
+        "p_in_band": 0.572,
+        "expected_dist_from_band": 0.536
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.602,
+        "p_in_band": 0.412,
+        "expected_dist_from_band": 0.744
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0839"
+  },
+  {
+    "rank": 8,
+    "answers": [
+      "ASSOCHAM",
+      "SALMAN",
+      "MEITY",
+      "ABVP",
+      "BUMRAH",
+      "ADITYA",
+      "PONTING",
+      "CUTTACK"
+    ],
+    "tiers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "objective": 1.1177,
+    "quality_score": 0.925,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 6.322,
+        "p_in_band": 0.468,
+        "expected_dist_from_band": 0.708
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.848,
+        "p_in_band": 0.558,
+        "expected_dist_from_band": 0.554
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.624,
+        "p_in_band": 0.408,
+        "expected_dist_from_band": 0.782
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0860"
+  },
+  {
+    "rank": 9,
+    "answers": [
+      "REUTERS",
+      "AARADHYA",
+      "DEEPIKA",
+      "DALIP",
+      "ASHENA",
+      "HASINA",
+      "IRELAND",
+      "ASSOCHAM"
+    ],
+    "tiers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "objective": 1.1171,
+    "quality_score": 0.875,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 6.228,
+        "p_in_band": 0.444,
+        "expected_dist_from_band": 0.75
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 6.416,
+        "p_in_band": 0.5,
+        "expected_dist_from_band": 0.654
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.338,
+        "p_in_band": 0.492,
+        "expected_dist_from_band": 0.628
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0866"
+  },
+  {
+    "rank": 10,
+    "answers": [
+      "BUMRAH",
+      "ASHENA",
+      "ARJUN",
+      "KROGER",
+      "UPASANA",
+      "SIMI",
+      "MEITY",
+      "FICCI"
+    ],
+    "tiers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "objective": 1.1109,
+    "quality_score": 0.825,
+    "predictions": [
+      {
+        "persona": "sports_fan",
+        "expected_solved": 6.196,
+        "p_in_band": 0.448,
+        "expected_dist_from_band": 0.752
+      },
+      {
+        "persona": "entertainment_fan",
+        "expected_solved": 5.874,
+        "p_in_band": 0.618,
+        "expected_dist_from_band": 0.476
+      },
+      {
+        "persona": "current_affairs_fan",
+        "expected_solved": 6.674,
+        "p_in_band": 0.372,
+        "expected_dist_from_band": 0.82
+      }
+    ],
+    "reason": "Delta objective vs winner: -0.0928"
+  }
+]

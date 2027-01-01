@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-26",
+  "grid": [
+    "T##D#N###",
+    "R##H#C###",
+    "IPHONE#G#",
+    "S##N#R#E#",
+    "HAMILTON#",
+    "U######E#",
+    "LAKERS#L#",
+    "S######I#",
+    "##AGARKAR"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "TRISHULS",
+      "clue": "Symbols cited in a legal notice sent by advocate Amita Sachdeva",
+      "topic": "entertainment",
+      "source": {
+        "title": "King to delete Durga Puja scene after controversy: \u2018Don\u2019t want to hurt religious sentiments\u2019",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-siddharth-anand-delete-durga-puja-scene-after-controversy-11021808/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "DHONI",
+      "clue": "Former India captain serving as a CSK mentor",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018They have gone back to the older philosophy\u2019: Aakash Chopra on CSK",
+        "url": "https://indianexpress.com/article/sports/cricket/aakash-chopra-nitish-rana-csk-ipl-2027-auction-11021711/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "NCERT",
+      "clue": "Educational council cracking down on fake textbooks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FIRs, seizures, letters to police chiefs: Big NCERT crackdown on textbook piracy",
+        "url": "https://indianexpress.com/article/india/ncert-textbook-piracy-crackdown-11021984/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "IPHONE",
+      "clue": "Smartphone requiring iOS 18 to host Muse",
+      "topic": "current_affairs",
+      "source": {
+        "title": "I let Meta\u2019s Muse AI manage parts of my daily life. Here\u2019s what happened",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/i-let-metas-muse-ai-manage-parts-of-my-daily-life-11021484/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "GENELIA",
+      "clue": "Riteish's spouse who issued a clarification via Instagram Stories",
+      "topic": "entertainment",
+      "source": {
+        "title": "Genelia Deshmukh addresses feminism row, says she will call out \u2018uncalled-for male-bashing\u2019",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/genelia-deshmukh-addresses-feminism-row-says-she-will-call-out-uncalled-for-male-bashing-11021961/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "HAMILTON",
+      "clue": "New Zealand city where Chakaravarthy conceded 45 runs in four overs",
+      "topic": "sports",
+      "source": {
+        "title": "Varun, Kuldeep, Washington or Dhir: who is Axar Patel\u2019s T20I spin partner?",
+        "url": "https://indianexpress.com/article/sports/cricket/axar-patel-t20i-spin-partner-india-varun-kuldeep-washington-dhir-11022027/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "LAKERS",
+      "clue": "Los Angeles franchise routed 126-104 by the 76ers",
+      "topic": "sports",
+      "source": {
+        "title": "Who won the NBA\u2019s first father-son duel when LeBron James faced off against Bronny?",
+        "url": "https://indianexpress.com/article/sports/basketball/lebron-bronny-first-father-son-nba-game-76ers-beat-lakers-11021907/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "AGARKAR",
+      "clue": "Pundit Ajit who headed the selection committee for three years",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018Siraj has been in and out for a long time\u2019: Agarkar urges India to test bench strength in 3rd T20I",
+        "url": "https://indianexpress.com/article/sports/cricket/mohammed-siraj-india-sri-lanka-3rd-t20i-squad-ajit-agarkar-gautam-gambhir-shreyas-iyer-11021618/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NCERT"
+        },
+        {
+          "word": "6A",
+          "guess": "HAMILTON"
+        },
+        {
+          "word": "2D",
+          "guess": "DHONI"
+        },
+        {
+          "word": "5D",
+          "guess": "GENELIA"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "8A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "4A",
+          "guess": "IPHONE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NCERT"
+        },
+        {
+          "word": "5D",
+          "guess": "GENELIA"
+        },
+        {
+          "word": "1D",
+          "guess": "TRISHULS"
+        },
+        {
+          "word": "2D",
+          "guess": "DHONI"
+        },
+        {
+          "word": "6A",
+          "guess": "HAMILTON"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "8A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "4A",
+          "guess": "IPHONE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NCERT"
+        },
+        {
+          "word": "4A",
+          "guess": "IPHONE"
+        },
+        {
+          "word": "2D",
+          "guess": "DHONI"
+        },
+        {
+          "word": "5D",
+          "guess": "GENELIA"
+        },
+        {
+          "word": "6A",
+          "guess": "HAMILTON"
+        },
+        {
+          "word": "7A",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "8A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

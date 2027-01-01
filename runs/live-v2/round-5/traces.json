@@ -1,0 +1,352 @@
+[
+  {
+    "persona": "sports_fan",
+    "words_solved": 7,
+    "gave_up": false,
+    "final_streak": 1,
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": "NCERT",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "NCERT",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "6A",
+        "guess": "HAMILTON",
+        "correct": true,
+        "pattern_before": "_____T__",
+        "candidates": [
+          {
+            "guess": "HAMILTON",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 2
+      },
+      {
+        "word": "2D",
+        "guess": "DHONI",
+        "correct": true,
+        "pattern_before": "____I",
+        "candidates": [
+          {
+            "guess": "DHONI",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 3
+      },
+      {
+        "word": "5D",
+        "guess": "GENELIA",
+        "correct": true,
+        "pattern_before": "__N____",
+        "candidates": [
+          {
+            "guess": "GENELIA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "7A",
+        "guess": "LAKERS",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "LAKERS",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 5
+      },
+      {
+        "word": "8A",
+        "guess": "AGARKAR",
+        "correct": true,
+        "pattern_before": "_____A_",
+        "candidates": [
+          {
+            "guess": "AGARKAR",
+            "confidence": 0.98
+          }
+        ],
+        "confidence": 0.98,
+        "turn": 6
+      },
+      {
+        "word": "4A",
+        "guess": "IPHONE",
+        "correct": true,
+        "pattern_before": "___O_E",
+        "candidates": [
+          {
+            "guess": "IPHONE",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 7
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "__I_H_L_",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "entertainment_fan",
+    "words_solved": 8,
+    "gave_up": false,
+    "final_streak": 0,
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": "NCERT",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "NCERT",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "5D",
+        "guess": "GENELIA",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "GENELIA",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 2
+      },
+      {
+        "word": "1D",
+        "guess": "TRISHULS",
+        "correct": true,
+        "pattern_before": "________",
+        "candidates": [
+          {
+            "guess": "TRISHULS",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 3
+      },
+      {
+        "word": "2D",
+        "guess": "DHONI",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "DHONI",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "6A",
+        "guess": "HAMILTON",
+        "correct": true,
+        "pattern_before": "H__I_T_N",
+        "candidates": [
+          {
+            "guess": "HAMILTON",
+            "confidence": 0.98
+          }
+        ],
+        "confidence": 0.98,
+        "turn": 5
+      },
+      {
+        "word": "7A",
+        "guess": "LAKERS",
+        "correct": true,
+        "pattern_before": "L_____",
+        "candidates": [
+          {
+            "guess": "LAKERS",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 6
+      },
+      {
+        "word": "8A",
+        "guess": "AGARKAR",
+        "correct": true,
+        "pattern_before": "_____A_",
+        "candidates": [
+          {
+            "guess": "AGARKAR",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 7
+      },
+      {
+        "word": "4A",
+        "guess": "IPHONE",
+        "correct": true,
+        "pattern_before": "I__O_E",
+        "candidates": [
+          {
+            "guess": "IPHONE",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "current_affairs_fan",
+    "words_solved": 7,
+    "gave_up": false,
+    "final_streak": 1,
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": "NCERT",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "NCERT",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "4A",
+        "guess": "IPHONE",
+        "correct": true,
+        "pattern_before": "_____E",
+        "candidates": [
+          {
+            "guess": "IPHONE",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "2D",
+        "guess": "DHONI",
+        "correct": true,
+        "pattern_before": "__O__",
+        "candidates": [
+          {
+            "guess": "DHONI",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 3
+      },
+      {
+        "word": "5D",
+        "guess": "GENELIA",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "GENELIA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "6A",
+        "guess": "HAMILTON",
+        "correct": true,
+        "pattern_before": "___I_T_N",
+        "candidates": [
+          {
+            "guess": "HAMILTON",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 5
+      },
+      {
+        "word": "7A",
+        "guess": "LAKERS",
+        "correct": true,
+        "pattern_before": "______",
+        "candidates": [
+          {
+            "guess": "LAKERS",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 6
+      },
+      {
+        "word": "8A",
+        "guess": "AGARKAR",
+        "correct": true,
+        "pattern_before": "_____A_",
+        "candidates": [
+          {
+            "guess": "AGARKAR",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 7
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "__I_H_L_",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  }
+]

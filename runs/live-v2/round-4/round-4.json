@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#ASSOCHAM",
+    "###A####E",
+    "#A#L#H##I",
+    "#BUMRAH#T",
+    "#V#A#S##Y",
+    "#PONTING#",
+    "#####N###",
+    "ASHENA###",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "ASSOCHAM",
+      "clue": "Group joining CSIR and FICCI against PGO limits",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US patent demands resurface; India Inc, researchers push back",
+        "url": "https://indianexpress.com/article/business/us-patent-demands-resurface-india-inc-researchers-push-back-11020253/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SALMAN",
+      "clue": "Television presenter who offered a musical gig to Qazi",
+      "topic": "entertainment",
+      "source": {
+        "title": "Qazi Touqeer applauds Yung DSA\u2019s Bigg Boss win: \u2018He has seen poverty very closely\u2019",
+        "url": "https://indianexpress.com/article/entertainment/television/qazi-touqeer-applauds-yung-dsa-bigg-boss-win-seen-poverty-very-closely-11020432/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "MEITY",
+      "clue": "Authority probing safeguards for autonomous AI agents",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Government seeks views on mandatory access to cyber-capable AI models, safeguards for encryption",
+        "url": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "ABVP",
+      "clue": "Student body credited with leading the 1990 Kashmir Chalo",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rajnath Singh warns students against ideologies glorifying violence, cites SIMI as example",
+        "url": "https://indianexpress.com/article/india/rajnath-singh-abvp-conference-hyderabad-simi-extremism-membership-record-11021083/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "HASINA",
+      "clue": "Awami League leader facing a death sentence",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina will return to Bangladesh via Bengal land crossing on Dec 28, says her party",
+        "url": "https://indianexpress.com/article/india/sheikh-hasina-awami-league-petrapole-benapole-border-return-bangladesh-unrest-11021099/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "BUMRAH",
+      "clue": "Bowling star joining the domestic Test preparation squad",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018Has to play with some authority to validate his selection\u2019: Mohit Sharma on Ruturaj Gaikwad",
+        "url": "https://indianexpress.com/article/sports/cricket/mohit-sharma-backs-ruturaj-gaikwad-selection-india-vs-zimbabwe-odi-squad-11020492/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "PONTING",
+      "clue": "Pundit who questioned hefty deals for Cummins and Head",
+      "topic": "sports",
+      "source": {
+        "title": "Pat Cummins hits back at Ricky Ponting\u2019s criticism of Australia\u2019s pay structure",
+        "url": "https://indianexpress.com/article/sports/cricket/pat-cummins-ricky-ponting-cricket-australia-pay-travis-head-injuries-11020783/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ASHENA",
+      "clue": "Craft whose ill-fated voyage remains shrouded in foggy details",
+      "topic": "sports",
+      "source": {
+        "title": "What if rescue efforts had reached sailing champ Cdr Mahesh Ramchandran, sooner",
+        "url": "https://indianexpress.com/article/sports/2026-reimagined-sailing-champ-mahesh-ramchandran-maldives-accident-rescue-11020634/",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "PONTING"
+        },
+        {
+          "word": "1A",
+          "guess": "INDIAINC"
+        },
+        {
+          "word": "8A",
+          "guess": "ASHENA"
+        },
+        {
+          "word": "5D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "4D",
+          "guess": "ABVP"
+        },
+        {
+          "word": "6A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "3D",
+          "guess": "USFDA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "7A",
+          "guess": "PONTING"
+        },
+        {
+          "word": "5D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "4D",
+          "guess": "ABVP"
+        },
+        {
+          "word": "6A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "3D",
+          "guess": "MEITY"
+        },
+        {
+          "word": "8A",
+          "guess": "MARIKA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ASSOCHAM"
+        },
+        {
+          "word": "3D",
+          "guess": "MEITY"
+        },
+        {
+          "word": "4D",
+          "guess": "ABVP"
+        },
+        {
+          "word": "5D",
+          "guess": "HASINA"
+        },
+        {
+          "word": "7A",
+          "guess": "PONTING"
+        },
+        {
+          "word": "6A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "2D",
+          "guess": "SIDMAN"
+        },
+        {
+          "word": "8A",
+          "guess": "REGATA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

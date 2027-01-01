@@ -1,0 +1,347 @@
+[
+  {
+    "persona": "sports_fan",
+    "words_solved": 8,
+    "gave_up": false,
+    "final_streak": 0,
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": "AADHAAR",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "AADHAAR",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "1A",
+        "guess": "KAMINDU",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "KAMINDU",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "1D",
+        "guess": "KOLKATA",
+        "correct": true,
+        "pattern_before": "K______",
+        "candidates": [
+          {
+            "guess": "KOLKATA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 3
+      },
+      {
+        "word": "2D",
+        "guess": "DEVAJIT",
+        "correct": true,
+        "pattern_before": "D______",
+        "candidates": [
+          {
+            "guess": "DEVAJIT",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "6A",
+        "guess": "JUHU",
+        "correct": true,
+        "pattern_before": "J_H_",
+        "candidates": [
+          {
+            "guess": "JUHU",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 5
+      },
+      {
+        "word": "5A",
+        "guess": "KERALA",
+        "correct": true,
+        "pattern_before": "K____A",
+        "candidates": [
+          {
+            "guess": "KERALA",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 6
+      },
+      {
+        "word": "4D",
+        "guess": "CANADA",
+        "correct": true,
+        "pattern_before": "_A____",
+        "candidates": [
+          {
+            "guess": "CANADA",
+            "confidence": 0.85
+          }
+        ],
+        "confidence": 0.85,
+        "turn": 7
+      },
+      {
+        "word": "7A",
+        "guess": "QAZI",
+        "correct": true,
+        "pattern_before": "_A_I",
+        "candidates": [
+          {
+            "guess": "QAZI",
+            "confidence": 0.6
+          }
+        ],
+        "confidence": 0.6,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "entertainment_fan",
+    "words_solved": 6,
+    "gave_up": false,
+    "final_streak": 1,
+    "attempts": [
+      {
+        "word": "6A",
+        "guess": "JUHU",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "JUHU",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "1D",
+        "guess": "KOLKATA",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "KOLKATA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "7A",
+        "guess": "QAZI",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "QAZI",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 3
+      },
+      {
+        "word": "4D",
+        "guess": "CANADA",
+        "correct": true,
+        "pattern_before": "___A__",
+        "candidates": [
+          {
+            "guess": "CANADA",
+            "confidence": 0.5
+          }
+        ],
+        "confidence": 0.5,
+        "turn": 4
+      },
+      {
+        "word": "3D",
+        "guess": "AADHAAR",
+        "correct": true,
+        "pattern_before": "___H___",
+        "candidates": [
+          {
+            "guess": "AADHAAR",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 5
+      },
+      {
+        "word": "1A",
+        "guess": "KAMLESH",
+        "correct": false,
+        "pattern_before": "K______",
+        "candidates": [
+          {
+            "guess": "KAMLESH",
+            "confidence": 0.5
+          }
+        ],
+        "confidence": 0.5,
+        "turn": 6
+      },
+      {
+        "word": "5A",
+        "guess": "KERALA",
+        "correct": true,
+        "pattern_before": "K__A__",
+        "candidates": [
+          {
+            "guess": "KERALA",
+            "confidence": 0.3
+          }
+        ],
+        "confidence": 0.3,
+        "turn": 7
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "___AJI_",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "current_affairs_fan",
+    "words_solved": 6,
+    "gave_up": false,
+    "final_streak": 2,
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "KOLKATA",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "KOLKATA",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "5A",
+        "guess": "KERALA",
+        "correct": true,
+        "pattern_before": "K_____",
+        "candidates": [
+          {
+            "guess": "KERALA",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 2
+      },
+      {
+        "word": "4D",
+        "guess": "CANADA",
+        "correct": true,
+        "pattern_before": "_A____",
+        "candidates": [
+          {
+            "guess": "CANADA",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 3
+      },
+      {
+        "word": "6A",
+        "guess": "JUHU",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "JUHU",
+            "confidence": 0.6
+          }
+        ],
+        "confidence": 0.6,
+        "turn": 4
+      },
+      {
+        "word": "3D",
+        "guess": "AADHAAR",
+        "correct": true,
+        "pattern_before": "___H___",
+        "candidates": [
+          {
+            "guess": "AADHAAR",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 5
+      },
+      {
+        "word": "2D",
+        "guess": "DEVAJIT",
+        "correct": true,
+        "pattern_before": "___AJ__",
+        "candidates": [
+          {
+            "guess": "DEVAJIT",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 6
+      },
+      {
+        "word": "1A",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "K____D_",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 7
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "_A_I",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  }
+]

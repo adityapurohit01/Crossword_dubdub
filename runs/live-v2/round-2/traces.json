@@ -1,0 +1,352 @@
+[
+  {
+    "persona": "sports_fan",
+    "words_solved": 7,
+    "gave_up": false,
+    "final_streak": 1,
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": "HEATHROW",
+        "correct": true,
+        "pattern_before": "________",
+        "candidates": [
+          {
+            "guess": "HEATHROW",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 1
+      },
+      {
+        "word": "4D",
+        "guess": "ANAND",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "ANAND",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "5D",
+        "guess": "HEMA",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "HEMA",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 3
+      },
+      {
+        "word": "2A",
+        "guess": "SIDDHARTH",
+        "correct": true,
+        "pattern_before": "____H____",
+        "candidates": [
+          {
+            "guess": "SIDDHARTH",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "7A",
+        "guess": "NCERT",
+        "correct": true,
+        "pattern_before": "N_E_T",
+        "candidates": [
+          {
+            "guess": "NCERT",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 5
+      },
+      {
+        "word": "8A",
+        "guess": "AWAMI",
+        "correct": true,
+        "pattern_before": "_W___",
+        "candidates": [
+          {
+            "guess": "AWAMI",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 6
+      },
+      {
+        "word": "6D",
+        "guess": "GAUTAM",
+        "correct": true,
+        "pattern_before": "_____M",
+        "candidates": [
+          {
+            "guess": "GAUTAM",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 7
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "_H_____",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "entertainment_fan",
+    "words_solved": 7,
+    "gave_up": false,
+    "final_streak": 1,
+    "attempts": [
+      {
+        "word": "5D",
+        "guess": "HEMA",
+        "correct": true,
+        "pattern_before": "____",
+        "candidates": [
+          {
+            "guess": "HEMA",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "2A",
+        "guess": "SIDDHARTH",
+        "correct": true,
+        "pattern_before": "_________",
+        "candidates": [
+          {
+            "guess": "SIDDHARTH",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "4D",
+        "guess": "ANAND",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "ANAND",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 3
+      },
+      {
+        "word": "8A",
+        "guess": "AWAMI",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "AWAMI",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 4
+      },
+      {
+        "word": "3D",
+        "guess": "HEATHROW",
+        "correct": true,
+        "pattern_before": "H______W",
+        "candidates": [
+          {
+            "guess": "HEATHROW",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 5
+      },
+      {
+        "word": "7A",
+        "guess": "NCERT",
+        "correct": true,
+        "pattern_before": "N_E_T",
+        "candidates": [
+          {
+            "guess": "NCERT",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 6
+      },
+      {
+        "word": "6D",
+        "guess": "GAUTAM",
+        "correct": true,
+        "pattern_before": "_____M",
+        "candidates": [
+          {
+            "guess": "GAUTAM",
+            "confidence": 0.85
+          }
+        ],
+        "confidence": 0.85,
+        "turn": 7
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "correct": false,
+        "pattern_before": "_H_____",
+        "candidates": [],
+        "confidence": 0.0,
+        "turn": 8
+      }
+    ]
+  },
+  {
+    "persona": "current_affairs_fan",
+    "words_solved": 8,
+    "gave_up": false,
+    "final_streak": 0,
+    "attempts": [
+      {
+        "word": "7A",
+        "guess": "NCERT",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "NCERT",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 1
+      },
+      {
+        "word": "1D",
+        "guess": "KHATTAR",
+        "correct": true,
+        "pattern_before": "_______",
+        "candidates": [
+          {
+            "guess": "KHATTAR",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 2
+      },
+      {
+        "word": "8A",
+        "guess": "AWAMI",
+        "correct": true,
+        "pattern_before": "_____",
+        "candidates": [
+          {
+            "guess": "AWAMI",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 3
+      },
+      {
+        "word": "3D",
+        "guess": "HEATHROW",
+        "correct": true,
+        "pattern_before": "___T___W",
+        "candidates": [
+          {
+            "guess": "HEATHROW",
+            "confidence": 0.95
+          }
+        ],
+        "confidence": 0.95,
+        "turn": 4
+      },
+      {
+        "word": "5D",
+        "guess": "HEMA",
+        "correct": true,
+        "pattern_before": "_E__",
+        "candidates": [
+          {
+            "guess": "HEMA",
+            "confidence": 0.99
+          }
+        ],
+        "confidence": 0.99,
+        "turn": 5
+      },
+      {
+        "word": "4D",
+        "guess": "ANAND",
+        "correct": true,
+        "pattern_before": "_N___",
+        "candidates": [
+          {
+            "guess": "ANAND",
+            "confidence": 0.9
+          }
+        ],
+        "confidence": 0.9,
+        "turn": 6
+      },
+      {
+        "word": "6D",
+        "guess": "GAUTAM",
+        "correct": true,
+        "pattern_before": "_____M",
+        "candidates": [
+          {
+            "guess": "GAUTAM",
+            "confidence": 0.7
+          }
+        ],
+        "confidence": 0.7,
+        "turn": 7
+      },
+      {
+        "word": "2A",
+        "guess": "SIDDHARTH",
+        "correct": true,
+        "pattern_before": "____H___H",
+        "candidates": [
+          {
+            "guess": "SIDDHARTH",
+            "confidence": 0.8
+          }
+        ],
+        "confidence": 0.8,
+        "turn": 8
+      }
+    ]
+  }
+]

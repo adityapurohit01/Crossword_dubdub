@@ -1,0 +1,590 @@
+[
+  {
+    "answer": "GAVASKAR",
+    "article_id": "829bbf857fbf",
+    "topic": "sports",
+    "evidence_span": "However, former India captain and batting great Sunil Gavaskar feels that Iyer needs to be given a long rope",
+    "clues": {
+      "1": "Batting legend Sunil backing Shreyas Iyer",
+      "2": "Former India captain defending a struggling batter",
+      "3": "JioStar pundit who noted Iyer has all the shots in the book"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "HAMILTON",
+    "article_id": "97a8abed817a",
+    "topic": "sports",
+    "evidence_span": "The 50 off 23 balls came against New Zealand in Hamilton.",
+    "clues": {
+      "1": "New Zealand city where Shreyas smashed a rapid fifty",
+      "2": "North Island venue of a T20I short-ball dismissal",
+      "3": "Spot where Nathan Smith induced a top edge off Iyer"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ISTANBUL",
+    "article_id": "63d4f046ea76",
+    "topic": "sports",
+    "evidence_span": "A 33-member chess contingent from India will be in action in Istanbul",
+    "clues": {
+      "1": "Turkish host city for the 2026 FIDE World Rapid Championship",
+      "2": "Bosphorus metropolis welcoming chess greats",
+      "3": "Event location where a 33-member Indian contingent gathered"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MALDIVES",
+    "article_id": "379bb1567d1d",
+    "topic": "sports",
+    "evidence_span": "remains missing off the Maldives coast after a speedboat accident from March",
+    "clues": {
+      "1": "Island nation off whose coast Cdr Mahesh Ramchandran went missing",
+      "2": "Indian Ocean archipelago site of a tragic speedboat mishap",
+      "3": "Where families of two missing victims finally arrived"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ZIMBABWE",
+    "article_id": "4257661acf2f",
+    "topic": "sports",
+    "evidence_span": "Ruturaj Gaikwad has been added to the Indian squad for the series against Zimbabwe.",
+    "clues": {
+      "1": "Three-match ODI series opponent for India",
+      "2": "African cricketing nation hosting a January tour",
+      "3": "Side against which Ruturaj Gaikwad was urged to score big"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CUMMINS",
+    "article_id": "6b8a1c44798f",
+    "topic": "sports",
+    "evidence_span": "Australia captain Pat Cummins has stated that he does wish",
+    "clues": {
+      "1": "Aussie skipper Pat hitting back at pay criticism",
+      "2": "Test captain managing shoulder and back injuries",
+      "3": "Melbourne Boxing Day Test leader addressing Ricky Ponting"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "CUTTACK",
+    "article_id": "97a8abed817a",
+    "topic": "sports",
+    "evidence_span": "The win over Sri Lanka in Cuttack marked Shreyas Iyer\u2019s fourth triumph",
+    "clues": {
+      "1": "Odisha venue of India's win over Sri Lanka",
+      "2": "Eastern Indian city hosting a recent bilateral triumph",
+      "3": "Ground where Dushmantha Chameera troubled Iyer with a rising ball"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GAIKWAD",
+    "article_id": "4257661acf2f",
+    "topic": "sports",
+    "evidence_span": "Former Indian cricketer Mohit Sharma hailed the decision to keep Gaikwad in the squad",
+    "clues": {
+      "1": "Ruturaj backed by Mohit Sharma for selection",
+      "2": "Elegant right-handed opener facing outside noise on form",
+      "3": "Batter whose spot is viewed as reserve behind Gill and Rohit"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "IRELAND",
+    "article_id": "829bbf857fbf",
+    "topic": "sports",
+    "evidence_span": "Yes, he started off on a not so successful note in Ireland and England",
+    "clues": {
+      "1": "European nation where Iyer had a shaky start",
+      "2": "Test-playing country of early overseas tours for Shreyas",
+      "3": "Spot marking an unconvincing beginning alongside England"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "JAVELIN",
+    "article_id": "8f247ddc9a90",
+    "topic": "sports",
+    "evidence_span": "Sachin Yadav threw a personal best in the javelin final",
+    "clues": {
+      "1": "Athletics field event featuring Neeraj Chopra",
+      "2": "Spear-throwing discipline where Sachin Yadav placed fourth",
+      "3": "Discipline carrying India's world-level medal record"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "LUCKNOW",
+    "article_id": "97a8abed817a",
+    "topic": "sports",
+    "evidence_span": "against West Indies in the first T20I at Lucknow in October",
+    "clues": {
+      "1": "Uttar Pradesh venue of Iyer's 102 not out",
+      "2": "City hosting an October T20I masterclass",
+      "3": "Where Shreyas struck 43 balls against West Indies"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "PONTING",
+    "article_id": "6b8a1c44798f",
+    "topic": "sports",
+    "evidence_span": "response to former captain Ricky Ponting criticising the fact",
+    "clues": {
+      "1": "Former Aussie captain Ricky questioning player pay structures",
+      "2": "Ex-skipper whose criticism prompted a sharp retort",
+      "3": "Pundit who questioned hefty deals for Cummins and Head"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SAILING",
+    "article_id": "379bb1567d1d",
+    "topic": "sports",
+    "evidence_span": "Tracing back his active years in Sailing, there\u2019s numerous accounts",
+    "clues": {
+      "1": "Water sport loved by missing commander Mahesh Ramchandran",
+      "2": "Discipline involving dinghies, tides, and wind gauges",
+      "3": "Field featuring Hyderabad's Naavika training project"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ASHENA",
+    "article_id": "379bb1567d1d",
+    "topic": "sports",
+    "evidence_span": "Serving as a skipper of the Ashena luxury superyacht",
+    "clues": {
+      "1": "Luxury superyacht skippered by Cdr Mahesh Ramchandran",
+      "2": "Vessel central to a tragic March night at sea",
+      "3": "Craft whose ill-fated voyage remains shrouded in foggy details"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "AUDREY",
+    "article_id": "77803322d9a0",
+    "topic": "sports",
+    "evidence_span": "just had our second child, little Audrey.",
+    "clues": {
+      "1": "Mitchell Marsh's newborn second child",
+      "2": "Little champion daughter welcomed by an Aussie all-rounder",
+      "3": "Family addition influencing a PSL career pivot"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "BUMRAH",
+    "article_id": "4257661acf2f",
+    "topic": "sports",
+    "evidence_span": "senior fast bowlers JasprIt Bumrah, Akash Deep, spinners",
+    "clues": {
+      "1": "Fast-bowling spearhead named for the red-ball camp",
+      "2": "Senior Indian pace ace unavailable for limited-overs tours",
+      "3": "Bowling star joining the domestic Test preparation squad"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "AARADHYA",
+    "article_id": "40311722097c",
+    "topic": "entertainment",
+    "evidence_span": "Aaradhya Bachchan, daughter of Aishwarya Rai and Abhishek Bachchan",
+    "clues": {
+      "1": "Bachchan's famous granddaughter dances to a 1970s tune",
+      "2": "Miss World's daughter showcased her moves at a school event",
+      "3": "Abhishek's daughter who doesn't own a mobile phone"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "AVENGERS",
+    "article_id": "2557eeb8a90f",
+    "topic": "entertainment",
+    "evidence_span": "Avengers Doomsday box office collection day 8",
+    "clues": {
+      "1": "Doomsday superhero film hits box office speed bumps",
+      "2": "Marvel ensemble loses thousands of screens to a rival release",
+      "3": "Blockbuster saga that grossed 499.60 crore in its first week"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KASHMIRI",
+    "article_id": "64e775688029",
+    "topic": "entertainment",
+    "evidence_span": "where he was seen connecting over their Kashmiri roots",
+    "clues": {
+      "1": "Roots connecting reality TV contestants",
+      "2": "Heritage shared during a popular television show",
+      "3": "Background element mentioned during a chat with Yung DSA"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MOHANLAL",
+    "article_id": "657a9d746d2c",
+    "topic": "entertainment",
+    "evidence_span": "Athimanoharam box office collection Day 1: Mohanlal film grosses Rs 10.85 cr",
+    "clues": {
+      "1": "Star whose film grossed 10.85 cr on day one",
+      "2": "South Indian actor beating box office competition",
+      "3": "Lead of Athimanoharam who overshadowed Thudarum"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "DEEPIKA",
+    "article_id": "44bd1feb912c",
+    "topic": "entertainment",
+    "evidence_span": "including Suhana Khan, Deepika Padukone, Abhishek Bachchan, Anil Kapoor",
+    "clues": {
+      "1": "Star actress mentioned in Ram Gopal Varma's veiled dig",
+      "2": "Acclaimed performer caught in an online industry debate",
+      "3": "Prominent name sharing credits alongside Suhana and Abhishek"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "UPASANA",
+    "article_id": "72c565fe7578",
+    "topic": "entertainment",
+    "evidence_span": "Upasana Konidela, who praised Allu Arjun and his wife Sneha Reddy",
+    "clues": {
+      "1": "Celebrity spouse praising true parenting values",
+      "2": "Ram Charan's wife commending a young boy's sacred vow",
+      "3": "Konidela who reacted to Sneha Reddy's family tradition"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ADITYA",
+    "article_id": "44bd1feb912c",
+    "topic": "entertainment",
+    "evidence_span": "Ram Gopal Varma has once again praised Aditya Dhar\u2019s Dhurandhar",
+    "clues": {
+      "1": "Filmmaker turning unknowns into stars according to RGV",
+      "2": "Dhurandhar director praised in a viral social media post",
+      "3": "Creative mind behind the mega success of Dhurandhar"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MARVEL",
+    "article_id": "2557eeb8a90f",
+    "topic": "entertainment",
+    "evidence_span": "Marvel film earns Rs 500 cr, loses 10K shows to King",
+    "clues": {
+      "1": "Studio behind the Doomsday cinematic juggernaut",
+      "2": "Comic book giant facing unexpected screen losses",
+      "3": "Entity tracking Sacnilk reports for Doomsday's collection"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MUMBAI",
+    "article_id": "13bd679dc242",
+    "topic": "entertainment",
+    "evidence_span": "He shared that he was born and brought up in Mahim, Mumbai but after his father\u2019s death",
+    "clues": {
+      "1": "City where Arjun Bijlani once lived in Mahim",
+      "2": "Metropolis of the actor's early struggles and eviction",
+      "3": "Urban backdrop of Mahim and Malad in an actor's youth"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NIKHIL",
+    "article_id": "657a9d746d2c",
+    "topic": "entertainment",
+    "evidence_span": "appearance as DJ Frankie \u201cRamdayal\u201d in director Nikhil Advani\u2019s Kal Ho Naa Ho",
+    "clues": {
+      "1": "Director Advani who helmed Kal Ho Naa Ho",
+      "2": "Filmmaker who directed DJ Frankie's original appearance",
+      "3": "Kal Ho Naa Ho helmer behind Ramdayal's genesis"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "RAKESH",
+    "article_id": "8729b389cbb0",
+    "topic": "entertainment",
+    "evidence_span": "Rakesh Bedi, who played Jameel Jamali in the Dhurandhar films, also reacted to Naseer\u2019s comments.",
+    "clues": {
+      "1": "Actor Bedi responding to a veteran's controversial remarks",
+      "2": "Jameel Jamali portrayer weighing in on a film row",
+      "3": "Hindustan Times interviewee asking who offered the film"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SALMAN",
+    "article_id": "64e775688029",
+    "topic": "entertainment",
+    "evidence_span": "Bigg Boss 20, hosted by Salman Khan, found its winner in the rapper Yung DSA",
+    "clues": {
+      "1": "Host Khan offering a song after a reality finale",
+      "2": "Mega star presiding over a reality TV house",
+      "3": "Television presenter who offered a musical gig to Qazi"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ARJUN",
+    "article_id": "13bd679dc242",
+    "topic": "entertainment",
+    "evidence_span": "Arjun Bijlani is one of the most popular television actors of his generation.",
+    "clues": {
+      "1": "Television star Bijlani recounting his early hardships",
+      "2": "Actor who rebuilt his family fortune after a bank eviction",
+      "3": "Vlog tour guide sharing memories of his late father"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "DALIP",
+    "article_id": "407375da691b",
+    "topic": "entertainment",
+    "evidence_span": "Veteran actor Dalip Tahil has joined the growing list of film industry members",
+    "clues": {
+      "1": "Tahil mocking a peer's recent controversial comments",
+      "2": "Veteran actor diagnosing a nostalgia dilemma syndrome",
+      "3": "Social media video creator referencing Albert Pinto"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "JOHAR",
+    "article_id": "8729b389cbb0",
+    "topic": "entertainment",
+    "evidence_span": "Now the Junoon actor, without explicitly using Johar\u2019s name, has hit back at the director.",
+    "clues": {
+      "1": "Filmmaker targeted by Naseeruddin's garbled semantics remark",
+      "2": "Director who shared a cryptic seniority note on Instagram",
+      "3": "Industry figure whose semantics sparked a sharp retort"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KARAN",
+    "article_id": "8729b389cbb0",
+    "topic": "entertainment",
+    "evidence_span": "Veteran actor Naseeruddin Shah\u2019s recent comments over Dhurandhar sparked a row across film industry, with film bodies condemning his choice of words and asking the actor to apologise to Aditya Dhar. Many filmmakers, including Karan Johar, shared their two cent on the controversy",
+    "clues": {
+      "1": "Director Johar caught in a war of words",
+      "2": "Filmmaker posting cryptic notes about seniority",
+      "3": "Instagram storyteller nudged by an editorial response"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SAEED",
+    "article_id": "407375da691b",
+    "topic": "entertainment",
+    "evidence_span": "Albert Pinto Ko Gussa Kyoon Aata Hai?, directed by Saeed Akhtar Mirza.",
+    "clues": {
+      "1": "Filmmaker Akhtar Mirza who directed a classic 1980 film",
+      "2": "Director associated with Albert Pinto Ko Gussa Kyoon Aata Hai?",
+      "3": "Director whose classic was invoked during a social media dig"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ASSOCHAM",
+    "article_id": "c3c2aa7275f6",
+    "topic": "current_affairs",
+    "evidence_span": "along with FICCI and ASSOCHAM",
+    "clues": {
+      "1": "Industry body opposing US patent demands",
+      "2": "Business association pushing back on IPR reforms",
+      "3": "Group joining CSIR and FICCI against PGO limits"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KOLKATA",
+    "article_id": "fcb92719f497",
+    "topic": "current_affairs",
+    "evidence_span": "reposition Kolkata and Haldia as premier maritime gateways",
+    "clues": {
+      "1": "City targeted as a premier maritime gateway",
+      "2": "West Bengal's manufacturing hub in ADB report",
+      "3": "Gateway mentioned alongside Haldia by Suvendu Adhikari"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NADELLA",
+    "article_id": "342903ccecba",
+    "topic": "current_affairs",
+    "evidence_span": "Nadella also criticised frontier AI labs",
+    "clues": {
+      "1": "Tech CEO who recently criticized frontier AI labs",
+      "2": "Executive whose company tracked hackers using AI",
+      "3": "Microsoft leader noted in report on cyber attack research"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NASSCOM",
+    "article_id": "de58c626c3a6",
+    "topic": "current_affairs",
+    "evidence_span": "according to the Nasscom-Zinnov GCC landscape report.",
+    "clues": {
+      "1": "Industry report source for India's GCC landscape",
+      "2": "Body tracking white-collar offshoring impacts",
+      "3": "Organization linked with Zinnov in GCC reporting"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "REUTERS",
+    "article_id": "169ff00a5fa3",
+    "topic": "current_affairs",
+    "evidence_span": "news agency Reuters reported",
+    "clues": {
+      "1": "News agency reporting on chip restrictions",
+      "2": "Global wire service covering Beijing's retaliation warnings",
+      "3": "Press outlet cited for details on Trump's AI bill signing"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "HASINA",
+    "article_id": "cbb490eac00d",
+    "topic": "current_affairs",
+    "evidence_span": "ousted Prime Minister Sheikh Hasina",
+    "clues": {
+      "1": "Ousted Prime Minister planning a border return",
+      "2": "Awami League leader facing a death sentence",
+      "3": "Figure whose passport revocation prevents flights to Dhaka"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "KROGER",
+    "article_id": "de58c626c3a6",
+    "topic": "current_affairs",
+    "evidence_span": "Why is Kroger in focus?",
+    "clues": {
+      "1": "Supermarket chain cited in offshoring review",
+      "2": "Retail giant eliminating corporate positions overseas",
+      "3": "Company facing a Department of Labor PERM investigation"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "NVIDIA",
+    "article_id": "169ff00a5fa3",
+    "topic": "current_affairs",
+    "evidence_span": "including Nvidia\u2019s Blackwell chips",
+    "clues": {
+      "1": "Chipmaker whose Blackwell processors face export scrutiny",
+      "2": "Semiconductor giant caught in US-China trade legislation",
+      "3": "Company whose advanced processors prompted export tightening"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "FICCI",
+    "article_id": "c3c2aa7275f6",
+    "topic": "current_affairs",
+    "evidence_span": "along with FICCI and ASSOCHAM",
+    "clues": {
+      "1": "Federation joining protests against patent changes",
+      "2": "Chamber of commerce opposing pre-grant opposition limits",
+      "3": "Organization listed alongside ASSOCHAM in IPR pushback"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "GANGA",
+    "article_id": "fcb92719f497",
+    "topic": "current_affairs",
+    "evidence_span": "coast and the Ganga\u2013Bhagirathi\u2013Hooghly belt",
+    "clues": {
+      "1": "River belt referenced in West Bengal's economic corridor",
+      "2": "Waterway flanking the processing potential hinterland",
+      "3": "River named in the Bhagirathi-Hooghly industrial belt"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "INDIA",
+    "article_id": "b77756a38713",
+    "topic": "current_affairs",
+    "evidence_span": "and digital public infrastructure (DPI) in India should mandatorily",
+    "clues": {
+      "1": "Nation seeking views on cyber-capable AI models",
+      "2": "South Asian country consulting on encryption safeguards",
+      "3": "Jurisdiction where MeitY released an AI regulatory paper"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MEITY",
+    "article_id": "b77756a38713",
+    "topic": "current_affairs",
+    "evidence_span": "MeitY has also sought views",
+    "clues": {
+      "1": "Ministry seeking views on AI regulatory frameworks",
+      "2": "Government IT department issuing a consultation paper",
+      "3": "Authority probing safeguards for autonomous AI agents"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "ABVP",
+    "article_id": "402d472f529a",
+    "topic": "current_affairs",
+    "evidence_span": "conference of the Akhil Bharatiya Vidyarthi Parishad (ABVP)",
+    "clues": {
+      "1": "Student organisation holding its 72nd national conference",
+      "2": "RSS-affiliated youth group praised by Rajnath Singh",
+      "3": "Student body credited with leading the 1990 Kashmir Chalo"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "SIMI",
+    "article_id": "402d472f529a",
+    "topic": "current_affairs",
+    "evidence_span": "citing the example of the Students Islamic Movement of India (SIMI)",
+    "clues": {
+      "1": "Banned movement cited as an example of extremist ideology",
+      "2": "Student group invoked by Rajnath Singh as a warning",
+      "3": "Movement whose acronym stands for an Islamic student body"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "MICROSOFT",
+    "article_id": "342903ccecba",
+    "topic": "current_affairs",
+    "evidence_span": "according to a new report by Microsoft.",
+    "clues": {
+      "1": "Tech giant that tracked hackers using AI agents",
+      "2": "Software firm publishing security research on AOF instances",
+      "3": "Company whose security researchers exposed agentic chats"
+    },
+    "verifier_score": 5.0
+  },
+  {
+    "answer": "LOK",
+    "article_id": "92b242e8a4fb",
+    "topic": "current_affairs",
+    "evidence_span": "procured for Lok Sabha 2024",
+    "clues": {
+      "1": "Chamber associated with 2024 poll EVM procurements",
+      "2": "House of Parliament linked to massive voting machine expenses",
+      "3": "Legislative assembly whose 2024 election drove PNC price fixes"
+    },
+    "verifier_score": 5.0
+  }
+]

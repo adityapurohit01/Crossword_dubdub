@@ -1,0 +1,9 @@
+{
+  "round_num": 3,
+  "news_date": "2026-12-24",
+  "git_commit": "dd95c929a55d4ff5ee317268937d209c7261be50",
+  "player_freeze_hash": "63eecd28bffc9a08a2516ca8d1d2dbdd7fd8d201cbad9e038d7b9b0c1399ad00",
+  "selection_reason": "Highest Stage-B MC objective (1.6488; quality=0.900) across 50 Stage-A finalists: sports_fan: E[solved]=5.61 (P[5-6]=0.62), entertainment_fan: E[solved]=5.90 (P[5-6]=0.64), current_affairs_fan: E[solved]=6.07 (P[5-6]=0.59)",
+  "round_spend_usd": 0.1277364,
+  "total_spend_usd": 0.3339724
+}

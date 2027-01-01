@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "########K",
+    "SIDDHARTH",
+    "####E###A",
+    "A#H#A#G#T",
+    "NCERT#A#T",
+    "A#M#H#U#A",
+    "N#A#R#T#R",
+    "D###O#A##",
+    "###AWAMI#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "KHATTAR",
+      "clue": "Housing and Urban Affairs Minister Manohar Lal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Some unauthorised Delhi buildings now get protection till 2030 as Lok Sabha clears Bill",
+        "url": "https://indianexpress.com/article/india/delhi-unauthorised-structure-encroachment-protection-lok-sabha-bill-nct-delhi-laws-special-provisions-second-amendment-bill-11018688/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "SIDDHARTH",
+      "clue": "Director Anand helms the action thriller King",
+      "topic": "entertainment",
+      "source": {
+        "title": "King movie release: When to watch Shah Rukh Khan and Suhana Khan\u2019s film, ticket prices and advance booking",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-movie-release-date-shah-rukh-khan-cast-ticket-price-advance-booking-11017893/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "HEATHROW",
+      "clue": "London airport on whose route Nihal Sarin lost his passport",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018No clue how I won vs Hans Niemann\u2019: Nihal Sarin\u2019s wild two weeks after passport theft",
+        "url": "https://indianexpress.com/article/sports/chess/how-won-hans-niemann-nihal-sarin-wild-2-weeks-passport-theft-11018437/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "ANAND",
+      "clue": "Five-time chess world champion Viswanathan",
+      "topic": "sports",
+      "source": {
+        "title": "Chennai to host one Total Chess World Championship Tour event for next 3 years",
+        "url": "https://indianexpress.com/article/sports/chess/chennai-total-chess-world-championship-tour-3-year-deal-11017767/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "HEMA",
+      "clue": "Malini rescues tied-up Amitabh and Jeetendra",
+      "topic": "entertainment",
+      "source": {
+        "title": "When Hema Malini rescued a tied-up Amitabh Bachchan, Jeetendra: \u2018Our films flopped so\u2026\u2019",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/hema-malini-rescued-a-tied-up-amitabh-bachchan-jeetendra-our-films-flopped-she-was-a-success-11018159/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "GAUTAM",
+      "clue": "Head coach Gambhir avoiding press conferences",
+      "topic": "sports",
+      "source": {
+        "title": "Culprits with butter fingers: India have shelled 66 catches in last 39 T20Is",
+        "url": "https://indianexpress.com/article/sports/cricket/india-dropped-catches-66-t20is-fielding-standards-2026-11018633/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "NCERT",
+      "clue": "Textbook body highlighting unsung heroes after NEP",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Under Congress rule, only a select few featured in school textbooks: Education Minister",
+        "url": "https://indianexpress.com/article/india/congress-era-textbooks-unsung-heroes-pralhad-joshi-11018650/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "AWAMI",
+      "clue": "Hasina's political league",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Bangladesh PM Sheikh Hasina to return home on Saturday after two years in exile: Report",
+        "url": "https://indianexpress.com/article/world/bangladesh-prime-minister-sheikh-hasina-to-return-dhaka-two-years-in-exile-11018709/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "HEATHROW"
+        },
+        {
+          "word": "4D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "5D",
+          "guess": "HEMA"
+        },
+        {
+          "word": "2A",
+          "guess": "SIDDHARTH"
+        },
+        {
+          "word": "7A",
+          "guess": "NCERT"
+        },
+        {
+          "word": "8A",
+          "guess": "AWAMI"
+        },
+        {
+          "word": "6D",
+          "guess": "GAUTAM"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "HEMA"
+        },
+        {
+          "word": "2A",
+          "guess": "SIDDHARTH"
+        },
+        {
+          "word": "4D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "8A",
+          "guess": "AWAMI"
+        },
+        {
+          "word": "3D",
+          "guess": "HEATHROW"
+        },
+        {
+          "word": "7A",
+          "guess": "NCERT"
+        },
+        {
+          "word": "6D",
+          "guess": "GAUTAM"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NCERT"
+        },
+        {
+          "word": "1D",
+          "guess": "KHATTAR"
+        },
+        {
+          "word": "8A",
+          "guess": "AWAMI"
+        },
+        {
+          "word": "3D",
+          "guess": "HEATHROW"
+        },
+        {
+          "word": "5D",
+          "guess": "HEMA"
+        },
+        {
+          "word": "4D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "6D",
+          "guess": "GAUTAM"
+        },
+        {
+          "word": "2A",
+          "guess": "SIDDHARTH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

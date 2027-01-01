@@ -82,5 +82,20 @@ def inspect(
     inspect_puzzle(puzzle_path=puzzle_json)
 
 
+@app.command()
+def showcase(
+    config: Path = typer.Option(Path("config.yaml"), "--config", help="Path to config.yaml."),
+    run_id: str = typer.Option("live-v1", "--run-id", help="Trained run ID to visualize."),
+    out: Path = typer.Option(
+        Path("deliverables/play.html"), "--out", help="Output HTML path."
+    ),
+) -> None:
+    """Build the self-contained offline Crossword Observatory (deliverables/play.html)."""
+    from xword.showcase import export_showcase
+
+    target = export_showcase(config_path=config, run_id=run_id, out_path=out)
+    typer.echo(f"Built offline Crossword Observatory at {target} ({target.stat().st_size:,} bytes)")
+
+
 if __name__ == "__main__":
     app()

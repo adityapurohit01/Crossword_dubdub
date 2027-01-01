@@ -1,0 +1,2180 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>dubdub — Self-Improving News Crossword Observatory</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-alt: #efece4;
+      --ink: #16181d;
+      --muted: #586070;
+      --border: #d5d0c5;
+      --border-strong: #9c9588;
+      --accent: #1d4ed8;
+      --accent-soft: #e0eaff;
+      --ok: #15803d;
+      --ok-soft: #dcfce7;
+      --warn: #b45309;
+      --warn-soft: #fef3c7;
+      --err: #b91c1c;
+      --err-soft: #fee2e2;
+      --purple: #6d28d9;
+      --purple-soft: #ede9fe;
+      --black-cell: #1c1f26;
+      --shadow: 0 2px 10px rgb(16 24 40 / 0.06);
+      --radius: 12px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --serif: Georgia, "Times New Roman", Times, serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color-scheme: light dark;
+      accent-color: var(--accent);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1217;
+        --surface: #171b22;
+        --surface-alt: #202631;
+        --ink: #eef2f6;
+        --muted: #9aa4b2;
+        --border: #2c3442;
+        --border-strong: #465268;
+        --accent: #60a5fa;
+        --accent-soft: #1a2d4c;
+        --ok: #4ade80;
+        --ok-soft: #133622;
+        --warn: #fbbf24;
+        --warn-soft: #3a2a0b;
+        --err: #f87171;
+        --err-soft: #3f161a;
+        --purple: #a78bfa;
+        --purple-soft: #291e48;
+        --black-cell: #080a0e;
+        --shadow: 0 4px 16px rgb(0 0 0 / 0.32);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(#f6f4ef, #0f1217);
+        --surface: light-dark(#ffffff, #171b22);
+        --surface-alt: light-dark(#efece4, #202631);
+        --ink: light-dark(#16181d, #eef2f6);
+        --muted: light-dark(#586070, #9aa4b2);
+        --border: light-dark(#d5d0c5, #2c3442);
+        --border-strong: light-dark(#9c9588, #465268);
+        --accent: light-dark(#1d4ed8, #60a5fa);
+        --accent-soft: light-dark(#e0eaff, #1a2d4c);
+        --ok: light-dark(#15803d, #4ade80);
+        --ok-soft: light-dark(#dcfce7, #133622);
+        --warn: light-dark(#b45309, #fbbf24);
+        --warn-soft: light-dark(#fef3c7, #3a2a0b);
+        --err: light-dark(#b91c1c, #f87171);
+        --err-soft: light-dark(#fee2e2, #3f161a);
+        --purple: light-dark(#6d28d9, #a78bfa);
+        --purple-soft: light-dark(#ede9fe, #291e48);
+        --black-cell: light-dark(#1c1f26, #080a0e);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+    .serif { font-family: var(--serif); }
+    .muted { color: var(--muted); }
+    .num { font-variant-numeric: tabular-nums; }
+
+    /* Top Masthead */
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .masthead-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem 0;
+    }
+    .masthead-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-bottom: 0.65rem;
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+    .brand h1 {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+    .brand-tag {
+      font-size: 0.74rem;
+      font-family: var(--mono);
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      font-size: 0.8rem;
+    }
+    .kpi-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 0.76rem;
+    }
+    .kpi-chip.ok { background: var(--ok-soft); color: var(--ok); border-color: transparent; }
+
+    /* Accessible Tablist */
+    .tablist {
+      display: flex;
+      gap: 0.25rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .tablist::-webkit-scrollbar { display: none; }
+    .tablist [role="tab"] {
+      position: relative;
+      flex: none;
+      background: transparent;
+      border: 0;
+      border-radius: 8px 8px 0 0;
+      color: var(--muted);
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.6rem 0.95rem 0.75rem;
+      cursor: pointer;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .tablist [role="tab"]:hover { color: var(--ink); background: var(--surface-alt); }
+    .tablist [role="tab"][aria-selected="true"] {
+      color: var(--accent);
+    }
+    .tablist [role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0.4rem 0;
+      border-block-end: 3px solid var(--accent);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 1.25rem;
+    }
+    .panel-wrap {
+      padding: 0;
+    }
+
+    /* Cards & Layouts */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.2rem;
+      box-shadow: var(--shadow);
+    }
+    .card h2, .card h3 {
+      margin: 0 0 0.5rem;
+      letter-spacing: -0.01em;
+    }
+    .card h2 { font-size: 1.1rem; font-family: var(--serif); }
+    .card h3 { font-size: 0.95rem; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.85rem;
+    }
+    .split-main {
+      display: grid;
+      grid-template-columns: minmax(380px, 430px) minmax(0, 1fr);
+      gap: 1.25rem;
+      align-items: start;
+    }
+    @media (max-width: 1020px) {
+      .split-main, .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    }
+
+    /* Buttons & Inputs */
+    button, .btn {
+      font: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 0.42rem 0.8rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+    }
+    button:hover { background: var(--surface-alt); border-color: var(--border-strong); }
+    button:active { transform: scale(0.98); }
+    button.primary { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    button.primary:hover { filter: brightness(1.06); background: var(--accent); }
+    button.active-pill { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    select, input[type="range"] { font: inherit; }
+    select {
+      padding: 0.38rem 0.65rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.85rem;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.12rem 0.48rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      font-family: var(--mono);
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      white-space: nowrap;
+    }
+    .badge.ok { background: var(--ok-soft); color: var(--ok); border-color: transparent; }
+    .badge.warn { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
+    .badge.err { background: var(--err-soft); color: var(--err); border-color: transparent; }
+    .badge.accent { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+    .badge.purple { background: var(--purple-soft); color: var(--purple); border-color: transparent; }
+
+    /* Puzzle Bar */
+    .pill-row {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+    .puzzle-pill {
+      padding: 0.42rem 0.72rem;
+      border-radius: 10px;
+      font-size: 0.82rem;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.1rem;
+    }
+    .puzzle-pill .sub {
+      font-size: 0.7rem;
+      font-family: var(--mono);
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .puzzle-pill.active-pill .sub { color: var(--accent); }
+
+    /* 9x9 Crossword Board */
+    .xgrid {
+      display: grid;
+      grid-template-columns: repeat(9, 41px);
+      grid-template-rows: repeat(9, 41px);
+      gap: 2px;
+      background: var(--border-strong);
+      border: 2px solid var(--border-strong);
+      border-radius: 6px;
+      overflow: hidden;
+      width: fit-content;
+      margin: 0 auto;
+    }
+    @media (max-width: 440px) {
+      .xgrid {
+        grid-template-columns: repeat(9, 34px);
+        grid-template-rows: repeat(9, 34px);
+      }
+    }
+    .xcell {
+      position: relative;
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease;
+    }
+    .xcell.black { background: var(--black-cell); }
+    .xcell.in-word { background: var(--accent-soft); }
+    .xcell.focused { background: var(--accent-soft); outline: 2px solid var(--accent); z-index: 2; }
+    .xcell.replay-target { outline: 2px dashed var(--purple); z-index: 2; }
+    .xcell .cnum {
+      position: absolute;
+      top: 1px;
+      left: 3px;
+      font-size: 0.58rem;
+      font-weight: 700;
+      color: var(--muted);
+      pointer-events: none;
+      line-height: 1;
+    }
+    .xcell input, .xcell .replay-letter {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      background: transparent;
+      text-align: center;
+      font-size: 1.08rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--ink);
+      caret-color: transparent;
+      outline: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--mono);
+    }
+    .xcell input.ok, .xcell .replay-letter.ok { color: var(--ok); }
+    .xcell input.bad, .xcell .replay-letter.bad { color: var(--err); }
+    .xcell .replay-letter.hint-char { color: var(--purple); opacity: 0.85; }
+
+    /* Clues */
+    .clue-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+    @media (max-width: 720px) { .clue-cols { grid-template-columns: 1fr; } }
+    .clue-list { list-style: none; padding: 0; margin: 0.45rem 0 0; display: grid; gap: 0.4rem; }
+    .clue-item {
+      padding: 0.5rem 0.65rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      cursor: pointer;
+      font-size: 0.86rem;
+      transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+    }
+    .clue-item:hover { border-color: var(--border-strong); }
+    .clue-item.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .clue-item.solved-replay {
+      border-left: 4px solid var(--ok);
+    }
+    .clue-meta {
+      display: flex;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 0.25rem;
+      font-size: 0.72rem;
+    }
+    .clue-src-link {
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--border-strong);
+    }
+    .clue-src-link:hover { color: var(--accent); }
+
+    /* Replay Theatre */
+    .replay-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 0.85rem;
+      background: var(--surface-alt);
+      border-radius: 10px;
+      margin-bottom: 0.85rem;
+    }
+    .streak-meter {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+    }
+    .streak-pip {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+    .streak-pip.filled { background: var(--err); border-color: var(--err); }
+    .cand-bar-row {
+      display: grid;
+      grid-template-columns: 100px 1fr 48px;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      font-family: var(--mono);
+      margin-top: 0.3rem;
+    }
+    .bar-track {
+      height: 8px;
+      background: var(--surface-alt);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 999px;
+      transform-origin: left center;
+      transition: transform 0.28s ease;
+    }
+
+    /* Tables */
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.83rem;
+    }
+    table.data-table th, table.data-table td {
+      padding: 0.48rem 0.6rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    table.data-table th {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      font-family: var(--mono);
+    }
+    table.data-table tr:hover td { background: var(--surface-alt); }
+    table.data-table tr.winner-row td { background: var(--ok-soft); font-weight: 600; }
+
+    /* Waterfall & Heatmaps */
+    .waterfall-row {
+      display: grid;
+      grid-template-columns: 170px 58px 1fr 68px;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.78rem;
+      margin: 0.28rem 0;
+    }
+    .diverging-track {
+      position: relative;
+      height: 14px;
+      background: var(--surface-alt);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .diverging-zero {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background: var(--border-strong);
+      z-index: 2;
+    }
+    .diverging-bar {
+      position: absolute;
+      top: 2px;
+      bottom: 2px;
+      border-radius: 2px;
+      transition: left 0.25s ease, width 0.25s ease, background-color 0.2s ease;
+    }
+    .cov-grid {
+      display: grid;
+      grid-template-columns: 95px repeat(10, minmax(22px, 1fr));
+      gap: 2px;
+      font-family: var(--mono);
+      font-size: 0.66rem;
+    }
+    .cov-cell {
+      aspect-ratio: 1;
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+    .cov-cell:hover { border-color: var(--ink); }
+
+    /* Heatmap 18-cell Eval */
+    .heat-cell {
+      padding: 0.35rem 0.5rem;
+      border-radius: 6px;
+      font-family: var(--mono);
+      font-weight: 700;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+    .heat-in { background: var(--ok-soft); color: var(--ok); }
+    .heat-near { background: var(--warn-soft); color: var(--warn); }
+    .heat-far { background: var(--err-soft); color: var(--err); }
+
+    /* SVG Charts */
+    .chart-box {
+      width: 100%;
+      overflow-x: auto;
+    }
+    svg.chart {
+      width: 100%;
+      height: auto;
+      display: block;
+      font-family: var(--mono);
+    }
+
+    /* Equation Pill */
+    .eq-box {
+      padding: 0.6rem 0.85rem;
+      border-radius: 8px;
+      background: var(--surface-alt);
+      border-left: 3px solid var(--accent);
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      overflow-x: auto;
+    }
+
+    /* Pipeline Diagram */
+    .pipe-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      gap: 0.55rem;
+    }
+    .pipe-node {
+      flex: 1 1 155px;
+      padding: 0.7rem 0.8rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+    .pipe-node.firewall {
+      border: 2px solid var(--err);
+      background: var(--err-soft);
+    }
+    .pipe-node strong { display: block; font-size: 0.84rem; margin-bottom: 0.2rem; }
+    .pipe-node span { font-size: 0.76rem; color: var(--muted); }
+
+    /* Compositor Animations + Reduced Motion Discipline */
+    @keyframes tile-pop {
+      0% { transform: scale(0.84); opacity: 0.5; }
+      60% { transform: scale(1.08); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes fade-slide-in {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes line-draw {
+      from { stroke-dashoffset: var(--dash-len, 800); }
+      to { stroke-dashoffset: 0; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html[data-motion="on"] .anim-pop {
+        animation: tile-pop 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      html[data-motion="on"] .stagger-grid > * {
+        --stagger-step: 0.045s;
+        animation: fade-slide-in 0.32s ease both;
+        animation-delay: calc(var(--sibling-index, 1) * var(--stagger-step));
+      }
+      @supports (animation-delay: calc(sibling-index() * 0.1s)) {
+        html[data-motion="on"] .stagger-grid > * {
+          animation-delay: calc(sibling-index() * var(--stagger-step));
+        }
+      }
+      html[data-motion="on"] .svg-draw {
+        stroke-dasharray: var(--dash-len, 800);
+        animation: line-draw 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="masthead-top">
+      <div class="brand">
+        <h1>dubdub Self-Improving News Crossword Observatory</h1>
+        <span class="brand-tag" id="run-badge">run: live-v1</span>
+      </div>
+      <div class="header-meta">
+        <span class="kpi-chip ok" id="hdr-brier">Brier: 0.250 → 0.076</span>
+        <span class="kpi-chip ok" id="hdr-eval">Held-Out [5,6]: 38.9% → 55.6%</span>
+        <span class="kpi-chip" id="hdr-spend">Total API Spend: $2.57</span>
+        <button type="button" id="motion-toggle">Animations: On</button>
+      </div>
+    </div>
+
+    <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="Observatory sections" id="main-tabs">
+      <button type="button" role="tab" id="tab-play" aria-selected="true" focusgroupstart data-panel="panel-play">1. Play &amp; Replay (8 Puzzles)</button>
+      <button type="button" role="tab" id="tab-math" aria-selected="false" data-panel="panel-math">2. Math &amp; Optimizer Lab</button>
+      <button type="button" role="tab" id="tab-learn" aria-selected="false" data-panel="panel-learn">3. Learning Loop (R1→R5)</button>
+      <button type="button" role="tab" id="tab-eval" aria-selected="false" data-panel="panel-eval">4. Held-Out Proof (v0 vs static vs v5)</button>
+      <button type="button" role="tab" id="tab-audit" aria-selected="false" data-panel="panel-audit">5. System &amp; API Audit</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- VIEW 1: PLAY & REPLAY -->
+  <section id="panel-play" role="tabpanel" aria-labelledby="tab-play" class="panel-wrap">
+    <div id="puzzle-selector" class="pill-row"></div>
+    <div class="split-main">
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 id="board-title">Puzzle</h2>
+            <div class="muted" style="font-size:0.8rem" id="board-subtitle"></div>
+          </div>
+          <div style="display:flex;gap:0.35rem">
+            <button type="button" id="mode-play-btn" class="active-pill">Interactive Play</button>
+            <button type="button" id="mode-replay-btn">Persona Replay</button>
+          </div>
+        </div>
+
+        <div id="replay-controls" hidden>
+          <div class="replay-bar">
+            <select id="replay-persona" aria-label="Replay persona">
+              <option value="sports_fan">sports_fan (3-miss cap)</option>
+              <option value="entertainment_fan">entertainment_fan (4-miss cap)</option>
+              <option value="current_affairs_fan">current_affairs_fan (6-miss cap)</option>
+            </select>
+            <button type="button" id="replay-play-btn" class="primary">Play</button>
+            <button type="button" id="replay-prev-btn">Step -1</button>
+            <button type="button" id="replay-next-btn">Step +1</button>
+            <button type="button" id="replay-reset-btn">Reset</button>
+            <select id="replay-speed" aria-label="Replay speed">
+              <option value="1300">0.75x</option>
+              <option value="850" selected>1x</option>
+              <option value="420">2x</option>
+              <option value="180">4x</option>
+            </select>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.6rem;gap:0.75rem;flex-wrap:wrap">
+            <div class="streak-meter" id="replay-streak-ui"></div>
+            <div class="mono" style="font-size:0.8rem" id="replay-score-ui"></div>
+          </div>
+        </div>
+
+        <div id="xgrid" class="xgrid" role="grid" aria-label="9 by 9 crossword grid"></div>
+
+        <div id="play-controls" style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-top:0.85rem;justify-content:center">
+          <button type="button" id="btn-dir">Direction: Across</button>
+          <button type="button" id="btn-check" class="primary">Check Word</button>
+          <button type="button" id="btn-reveal-letter">Reveal Letter</button>
+          <button type="button" id="btn-reveal-all">Reveal Puzzle</button>
+          <button type="button" id="btn-clear">Clear</button>
+        </div>
+
+        <div id="board-status" class="muted" style="margin-top:0.7rem;font-size:0.84rem;min-height:1.4em;text-align:center" aria-live="polite"></div>
+
+        <div id="replay-trace-card" hidden style="margin-top:0.85rem;padding-top:0.8rem;border-top:1px solid var(--border)"></div>
+
+        <div id="puzzle-benchmarks" style="margin-top:0.85rem;padding-top:0.8rem;border-top:1px solid var(--border)"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-head">
+          <h2>Clues &amp; News Attribution</h2>
+          <span class="muted mono" style="font-size:0.76rem" id="puzzle-meta-line"></span>
+        </div>
+        <div class="clue-cols">
+          <div>
+            <strong>Across</strong>
+            <ul id="across-list" class="clue-list"></ul>
+          </div>
+          <div>
+            <strong>Down</strong>
+            <ul id="down-list" class="clue-list"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: MATH & OPTIMIZER LAB -->
+  <section id="panel-math" role="tabpanel" aria-labelledby="tab-math" hidden="until-found" class="panel-wrap">
+    <div class="grid-2 stagger-grid">
+      <!-- 2A: Interactive Feature & Sigmoid -->
+      <div class="card">
+        <div class="section-head">
+          <h2>2A. Feature Vector &amp; Logistic Sigmoid: P(solve) = &sigma;(w<sup>T</sup>x)</h2>
+          <span class="badge accent" id="math-prob-badge">P = 0.000</span>
+        </div>
+        <div class="eq-box" style="margin-bottom:0.75rem">
+          z = &Sigma;<sub>j=1..10</sub> w<sub>j</sub> &middot; x<sub>j</sub> &nbsp;|&nbsp; P(solve | x) = 1 / (1 + e<sup>&minus;z</sup>)
+        </div>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.75rem">
+          <select id="math-puzzle-sel" aria-label="Select puzzle"></select>
+          <select id="math-word-sel" aria-label="Select word"></select>
+          <select id="math-persona-sel" aria-label="Select persona">
+            <option value="sports_fan">sports_fan</option>
+            <option value="entertainment_fan">entertainment_fan</option>
+            <option value="current_affairs_fan">current_affairs_fan</option>
+          </select>
+          <select id="math-round-weights" aria-label="Select surrogate weights"></select>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0.5rem;margin-bottom:0.75rem;padding:0.65rem;background:var(--surface-alt);border-radius:8px;font-size:0.78rem">
+          <label>Tier:
+            <select id="sim-tier">
+              <option value="1">Tier 1 (Plain)</option>
+              <option value="2">Tier 2 (Paraphrase)</option>
+              <option value="3">Tier 3 (Oblique)</option>
+            </select>
+          </label>
+          <label>Revealed: <span class="mono" id="sim-rev-val">0%</span>
+            <input type="range" id="sim-rev" min="0" max="1" step="0.1" value="0" style="width:100%">
+          </label>
+          <label><input type="checkbox" id="sim-reading"> in_reading_set</label>
+        </div>
+        <div id="waterfall-container"></div>
+        <div class="chart-box" style="margin-top:0.75rem">
+          <svg id="svg-sigmoid" class="chart" viewBox="0 0 540 165" aria-label="Logistic sigmoid curve"></svg>
+        </div>
+      </div>
+
+      <!-- 2B: Newton MAP + Laplace Covariance + Thompson -->
+      <div class="card">
+        <div class="section-head">
+          <h2>2B. Newton-Raphson MAP, Laplace &Sigma; &amp; Thompson Draw</h2>
+          <div style="display:flex;gap:0.4rem">
+            <button type="button" id="btn-run-newton" class="primary">Animate IRLS Fit (n=120)</button>
+            <button type="button" id="btn-thompson">Draw Thompson Sample</button>
+          </div>
+        </div>
+        <div class="eq-box" style="margin-bottom:0.75rem">
+          g = X<sup>T</sup>(p &minus; y) + &frac12;w &nbsp;|&nbsp; H = X<sup>T</sup>diag(p(1&minus;p))X + &frac12;I &nbsp;|&nbsp; &Sigma; = H<sup>&minus;1</sup> &nbsp;|&nbsp; w<sub>TS</sub> = w<sub>MAP</sub> + L&middot;z
+        </div>
+        <div id="newton-status" class="mono muted" style="font-size:0.78rem;margin-bottom:0.5rem">
+          Click "Animate IRLS Fit" to compute Newton-Raphson live from w = 0 on the 120 logged attempts.
+        </div>
+        <div id="newton-chart-wrap" class="chart-box" style="margin-bottom:0.75rem">
+          <svg id="svg-newton" class="chart" viewBox="0 0 520 130" aria-label="Newton gradient norm convergence"></svg>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:0.8rem;align-items:start">
+          <div>
+            <strong style="font-size:0.82rem">10&times;10 Laplace Covariance &Sigma; (Round 5)</strong>
+            <div class="muted" style="font-size:0.74rem;margin-bottom:0.35rem" id="cov-hover-info">Hover any cell to inspect Cov(w_i, w_j) and 95% credible width.</div>
+            <div id="cov-heatmap"></div>
+          </div>
+          <div id="thompson-box" style="min-width:190px;max-width:240px;font-size:0.75rem"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2C: Two-Stage Selector & In-Browser 500x MC Simulator -->
+    <div class="card" style="margin-top:1.1rem">
+      <div class="section-head">
+        <div>
+          <h2>2C. Two-Stage Puzzle Selector &amp; In-Browser 500&times; Monte Carlo Simulator</h2>
+          <div class="muted" style="font-size:0.8rem">Evaluates Stage A (&le;2,000 grids &rarr; Top 50) + Stage B (500 vectorized rollouts simulating crossing reveals &amp; 3/4/6 miss limits).</div>
+        </div>
+        <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap">
+          <select id="mc-puzzle-sel" aria-label="Select puzzle for Monte Carlo"></select>
+          <button type="button" id="btn-run-mc" class="primary">Run 500 Rollouts Now</button>
+        </div>
+      </div>
+      <div class="eq-box" style="margin-bottom:0.85rem">
+        Objective = &Sigma;<sub>p</sub> [ P(5 &le; solved<sub>p</sub> &le; 6) &minus; 0.2 &middot; E[dist<sub>[5,6]</sub>] ] + 0.1 &middot; quality_score &nbsp;&nbsp;(quality = 0.5&middot;verifier + 0.3&middot;crossings + 0.2&middot;balance)
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>Simulated Solve Distribution (500 Rollouts / Persona)</h3>
+          <div id="mc-summary" class="mono muted" style="font-size:0.78rem;margin-bottom:0.5rem"></div>
+          <div class="chart-box">
+            <svg id="svg-mc-hist" class="chart" viewBox="0 0 540 240" aria-label="Monte Carlo solve count histograms"></svg>
+          </div>
+        </div>
+        <div>
+          <h3>Logged Stage-B Top Finalists (Rank #1 vs Runners-Up)</h3>
+          <div id="top10-table-wrap" style="max-height:285px;overflow:auto"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: LEARNING LOOP -->
+  <section id="panel-learn" role="tabpanel" aria-labelledby="tab-learn" hidden="until-found" class="panel-wrap">
+    <div class="grid-4 stagger-grid" id="learn-kpis" style="margin-bottom:1.1rem"></div>
+
+    <div class="grid-2 stagger-grid">
+      <div class="card">
+        <div class="section-head">
+          <h2>Pre-Play Brier Calibration Trajectory (R1 &rarr; R5)</h2>
+          <span class="badge ok">0.2500 &rarr; 0.0764 (&minus;69.4%)</span>
+        </div>
+        <div class="chart-box">
+          <svg id="svg-brier" class="chart" viewBox="0 0 540 220" aria-label="Pre-play Brier score across rounds"></svg>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-head">
+          <h2>Predicted vs. Actual Solves per Round ([5, 6] Target Band)</h2>
+          <span class="badge">Unattended 5-Day Loop</span>
+        </div>
+        <div class="chart-box">
+          <svg id="svg-solves-traj" class="chart" viewBox="0 0 540 220" aria-label="Predicted vs actual solves per round"></svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2 stagger-grid" style="margin-top:1.1rem">
+      <div class="card">
+        <div class="section-head">
+          <h2>Bayesian Surrogate Weight Evolution (w<sub>MAP</sub> &plusmn; 1.96&sigma;)</h2>
+          <span class="muted mono" style="font-size:0.75rem">R0 Prior N(0,2I) &rarr; R5 (n=120)</span>
+        </div>
+        <div class="chart-box">
+          <svg id="svg-weights" class="chart" viewBox="0 0 560 270" aria-label="Surrogate weights across rounds"></svg>
+        </div>
+        <div id="weight-table-wrap" style="margin-top:0.6rem;overflow:auto"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-head">
+          <h2>ACE Delta Playbook &amp; Evidence Validator Audit</h2>
+          <span class="badge warn">0 Accepted / 9 Guard-Rejected</span>
+        </div>
+        <p class="muted" style="font-size:0.84rem;margin:0 0 0.75rem">
+          Honoring zero manual prompt intervention, invalid reflector ops (citing answer strings instead of grid IDs like <code>1A</code>) were rejected automatically. All Round 1&rarr;5 gains came purely from the Bayesian surrogate + 500&times; MC selector.
+        </p>
+        <div id="ace-audit-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: HELD-OUT PROOF -->
+  <section id="panel-eval" role="tabpanel" aria-labelledby="tab-eval" hidden="until-found" class="panel-wrap">
+    <div class="grid-3 stagger-grid" id="eval-kpis" style="margin-bottom:1.1rem"></div>
+
+    <div class="grid-2 stagger-grid">
+      <div class="card">
+        <div class="section-head">
+          <h2>Paired Bootstrap 95% CIs (2,000 Day Resamples)</h2>
+          <span class="badge accent">6 Disjoint Days: Dec 13&ndash;18</span>
+        </div>
+        <div class="chart-box">
+          <svg id="svg-forest" class="chart" viewBox="0 0 560 260" aria-label="Bootstrap 95% confidence interval forest plot"></svg>
+        </div>
+        <div id="eval-deltas-box" style="margin-top:0.75rem"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-head">
+          <h2>Per-Persona Mean Solves &amp; Target Centering</h2>
+          <span class="badge ok">v5 Centered: 5.00 / 5.00 / 5.00</span>
+        </div>
+        <div id="eval-persona-table"></div>
+        <h3 style="margin-top:1rem">Honest Analysis</h3>
+        <ul class="muted" style="font-size:0.83rem;margin:0.4rem 0 0;padding-left:1.2rem">
+          <li><strong>v5 vs. v0</strong>: Raises <code>[5, 6]</code> hit rate by <strong>+16.7 pp</strong> (38.9% &rarr; 55.6%), reduces mean distance (&minus;0.278), and cuts Brier error by <strong>&minus;0.1010</strong>.</li>
+          <li><strong>v5 vs. static</strong>: Ties at 55.6% hit rate because <code>n=120</code> correlated observations leave posterior variance (<code>&Sigma;_jj &approx; 0.33&ndash;1.21</code>) and the ACE playbook stayed empty, while <code>static</code> saw target-band instructions directly during clue drafting.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:1.1rem">
+      <div class="section-head">
+        <h2>18-Cell Held-Out Solve Matrix (6 Days &times; 3 Personas &times; 3 Arms)</h2>
+        <span class="muted" style="font-size:0.78rem">Green = [5, 6] Target Band | Amber = 1 away | Red = 2+ away</span>
+      </div>
+      <div id="eval-matrix-wrap" style="overflow-x:auto"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 5: SYSTEM & AUDIT -->
+  <section id="panel-audit" role="tabpanel" aria-labelledby="tab-audit" hidden="until-found" class="panel-wrap">
+    <div class="card" style="margin-bottom:1.1rem">
+      <div class="section-head">
+        <h2>End-to-End Architecture &amp; Zero-Leakage Firewall</h2>
+        <span class="badge ok" id="audit-freeze-badge">Player Frozen</span>
+      </div>
+      <div class="pipe-row stagger-grid">
+        <div class="pipe-node">
+          <strong>1. News Layer (M0)</strong>
+          <span>Indian Express Archive + RSS + trafilatura; 24–30 articles/day; editorial safety filter drops deaths/crime/disasters before agents see text.</span>
+        </div>
+        <div class="pipe-node">
+          <strong>2. Creator Extract &amp; Verify</strong>
+          <span>7 LLM calls/day (3 extract + 3 tiered clues + 1 batched verifier &ge;4/5) + 1 ACE reflect call in training.</span>
+        </div>
+        <div class="pipe-node">
+          <strong>3. Grid + Bayes + 500&times; MC</strong>
+          <span>Seeded MRV grid search (&le;2,000 legal 9&times;9 layouts) &rarr; Stage A Top 50 &rarr; Stage B 500&times; vectorized NumPy MC. Zero LLM calls.</span>
+        </div>
+        <div class="pipe-node firewall">
+          <strong>FIREWALL &rarr; Frozen Player</strong>
+          <span>AST-isolated <code>src/xword/player/</code> sees only <code>PublicPuzzle</code> + persona reading set. SHA-256 hash verified every round.</span>
+        </div>
+        <div class="pipe-node">
+          <strong>4. Deterministic Check Gate</strong>
+          <span><code>assignment/check_puzzle.py</code> runs on every puzzle before export; Rule #6 streak cap enforced before append.</span>
+        </div>
+      </div>
+      <div id="audit-dates-bar" style="margin-top:0.9rem;display:flex;flex-wrap:wrap;gap:0.5rem"></div>
+    </div>
+
+    <div class="grid-2 stagger-grid">
+      <div class="card">
+        <div class="section-head">
+          <h2>Exact API Call, Token &amp; Spend Ledger</h2>
+          <span class="badge">gemini-3.5-flash-lite</span>
+        </div>
+        <div id="audit-spend-summary"></div>
+        <h3 style="margin-top:0.9rem">Per-Puzzle API Call Breakdown (Final Batch &amp; Training Rounds)</h3>
+        <div id="audit-per-puzzle" style="overflow-x:auto"></div>
+      </div>
+
+      <div class="card">
+        <h2>Key Design Decisions &amp; Where Player &ne; Human</h2>
+        <div style="font-size:0.84rem;display:grid;gap:0.55rem">
+          <div><strong>Why Hybrid Bayesian + ACE?</strong> 5 rounds yield only ~120 correlated outcomes; naive full-prompt rewrites oscillate. Separating numeric calibration (Newton MAP + Laplace + Thompson) from cited delta rules preserves stability.</div>
+          <div><strong>Why Deterministic Grids &amp; No Player-in-the-Loop?</strong> LLMs fail adjacency/numbering invariants on 9&times;9 grids; generating valid grids in Python eliminates structural bugs and forbids cheating via simulated Player peeks.</div>
+          <hr style="border:0;border-top:1px solid var(--border);margin:0.25rem 0">
+          <div><strong>Human vs. Frozen LLM Player Gaps:</strong></div>
+          <ul class="muted" style="margin:0;padding-left:1.2rem;display:grid;gap:0.25rem">
+            <li>Verbatim article recall in context vs. human gist memory.</li>
+            <li>Simultaneous ranking over all clues vs. thematic hopping.</li>
+            <li>Mechanical miss streaks (3/4/6) &amp; per-word check button feedback.</li>
+            <li>Parametric pretraining leakage beyond headlines &amp; subword tokenization vs. letter counting.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script id="observatory-data" type="application/json">/*__OBSERVATORY_DATA__*/</script>
+<script>
+"use strict";
+
+const DATA = JSON.parse(document.getElementById("observatory-data").textContent);
+const PUZZLES = DATA.puzzles || [];
+const FEAT_NAMES = DATA.feature_names || [];
+const PERSONA_ORDER = ["sports_fan", "entertainment_fan", "current_affairs_fan"];
+
+function esc(s) {
+  return String(s ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
+}
+
+function transitionDOM(fn) {
+  const motionOn = document.documentElement.dataset.motion === "on"
+    && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (motionOn && typeof document.startViewTransition === "function") {
+    document.startViewTransition(fn);
+  } else {
+    fn();
+  }
+}
+
+/* ===========================
+   HEADER & GLOBAL MOTION TOGGLE
+=========================== */
+(function initHeader() {
+  document.getElementById("run-badge").textContent = `run: ${DATA.run_id}`;
+  const logs = DATA.learning_log || [];
+  if (logs.length >= 2) {
+    document.getElementById("hdr-brier").textContent =
+      `Brier: ${logs[0].brier_score.toFixed(3)} → ${logs[logs.length - 1].brier_score.toFixed(3)}`;
+  }
+  if (DATA.eval_results?.arms?.v0 && DATA.eval_results?.arms?.v5) {
+    const a0 = DATA.eval_results.arms.v0.in_band_share.mean * 100;
+    const a5 = DATA.eval_results.arms.v5.in_band_share.mean * 100;
+    document.getElementById("hdr-eval").textContent = `Held-Out [5,6]: ${a0.toFixed(1)}% → ${a5.toFixed(1)}%`;
+  }
+  const sp = DATA.audit?.spend || {};
+  const totCost = (sp.train?.cost_usd || 0) + (sp.eval?.cost_usd || 0) + (sp.final?.cost_usd || 0);
+  document.getElementById("hdr-spend").textContent = `Total API Spend: $${totCost.toFixed(2)}`;
+
+  const mBtn = document.getElementById("motion-toggle");
+  mBtn.addEventListener("click", () => {
+    const isOn = document.documentElement.dataset.motion === "on";
+    document.documentElement.dataset.motion = isOn ? "paused" : "on";
+    mBtn.textContent = isOn ? "Animations: Paused" : "Animations: On";
+  });
+
+  if (!CSS.supports("animation-delay: calc(sibling-index() * 0.1s)")) {
+    document.querySelectorAll(".stagger-grid").forEach(grid => {
+      [...grid.children].forEach((el, idx) => el.style.setProperty("--sibling-index", String(idx + 1)));
+    });
+  }
+})();
+
+/* ===========================
+   ACCESSIBLE TABS (MODERN WEB GUIDANCE)
+=========================== */
+(function initTabs() {
+  const tablist = document.getElementById("main-tabs");
+  const tabs = [...tablist.querySelectorAll('[role="tab"]')];
+  const panels = tabs.map(t => document.getElementById(t.dataset.panel));
+
+  function activateTab(targetTab, focusIt = false) {
+    transitionDOM(() => {
+      tabs.forEach((t, i) => {
+        const sel = t === targetTab;
+        t.setAttribute("aria-selected", sel ? "true" : "false");
+        t.toggleAttribute("focusgroupstart", sel);
+        t.tabIndex = sel ? 0 : -1;
+        panels[i].hidden = sel ? false : "until-found";
+        if (sel) panels[i].setAttribute("tabindex", "0");
+        else panels[i].removeAttribute("tabindex");
+      });
+    });
+    if (focusIt) targetTab.focus();
+  }
+
+  tabs.forEach((t, idx) => {
+    t.tabIndex = idx === 0 ? 0 : -1;
+    t.addEventListener("click", () => activateTab(t));
+    t.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+        e.preventDefault();
+        const nextIdx = (idx + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+        activateTab(tabs[nextIdx], true);
+      } else if (e.key === "Home") {
+        e.preventDefault();
+        activateTab(tabs[0], true);
+      } else if (e.key === "End") {
+        e.preventDefault();
+        activateTab(tabs[tabs.length - 1], true);
+      }
+    });
+  });
+
+  panels.forEach((panel, i) => {
+    panel.addEventListener("beforematch", () => activateTab(tabs[i]));
+  });
+})();
+
+/* ===========================
+   VIEW 1: PLAY & REPLAY
+=========================== */
+let activePuzzleIdx = 0;
+let activeDir = "across";
+let activeWordId = null;
+let focusedRC = null;
+let boardMode = "play"; // "play" | "replay"
+let cellInputs = Array.from({ length: 9 }, () => Array(9).fill(null));
+let replayPersona = "sports_fan";
+let replayStep = 0;
+let replayTimer = null;
+
+function curPuzzle() { return PUZZLES[activePuzzleIdx]; }
+
+function wordCells(w) {
+  const out = [];
+  const dr = w.direction === "down" ? 1 : 0;
+  const dc = w.direction === "across" ? 1 : 0;
+  for (let i = 0; i < w.answer.length; i++) out.push([w.row - 1 + dr * i, w.col - 1 + dc * i]);
+  return out;
+}
+
+function wordsAtCell(p, r, c) {
+  return p.words.filter(w => wordCells(w).some(([wr, wc]) => wr === r && wc === c));
+}
+
+function stopReplayTimer() {
+  if (replayTimer) {
+    clearInterval(replayTimer);
+    replayTimer = null;
+  }
+  document.getElementById("replay-play-btn").textContent = "Play";
+}
+
+function renderPuzzlePills() {
+  const row = document.getElementById("puzzle-selector");
+  row.innerHTML = "";
+  PUZZLES.forEach((p, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "puzzle-pill" + (idx === activePuzzleIdx ? " active-pill" : "");
+    const solves = p.plays.map(pl => pl.words_solved).join("/");
+    btn.innerHTML = `<span>${esc(p.puzzle_id)} <small class="muted">(${esc(p.news_date)})</small></span>`
+      + `<span class="sub">${p.kind === "final" ? "FINAL" : "TRAIN"} · solved ${esc(solves)}</span>`;
+    btn.addEventListener("click", () => {
+      stopReplayTimer();
+      activePuzzleIdx = idx;
+      replayStep = 0;
+      transitionDOM(renderView1);
+    });
+    row.appendChild(btn);
+  });
+}
+
+function selectPlayCell(r, c, preferDir = null) {
+  const p = curPuzzle();
+  const matches = wordsAtCell(p, r, c);
+  if (!matches.length) return;
+  if (preferDir) {
+    const m = matches.find(w => w.direction === preferDir);
+    if (m) { activeDir = m.direction; activeWordId = m.id; }
+  } else if (!matches.some(w => w.id === activeWordId)) {
+    const m = matches.find(w => w.direction === activeDir) || matches[0];
+    activeDir = m.direction;
+    activeWordId = m.id;
+  }
+  focusedRC = [r, c];
+  const inp = cellInputs[r][c];
+  if (inp) {
+    for (let rr = 0; rr < 9; rr++) for (let cc = 0; cc < 9; cc++) {
+      if (cellInputs[rr][cc]) cellInputs[rr][cc].tabIndex = cellInputs[rr][cc] === inp ? 0 : -1;
+    }
+    inp.focus();
+  }
+  highlightBoard();
+}
+
+function highlightBoard() {
+  const p = curPuzzle();
+  const aw = p.words.find(w => w.id === activeWordId);
+  const wSet = new Set(aw ? wordCells(aw).map(([r, c]) => `${r},${c}`) : []);
+  document.querySelectorAll("#xgrid .xcell").forEach(el => el.classList.remove("in-word", "focused"));
+  for (let r = 0; r < 9; r++) {
+    for (let c = 0; c < 9; c++) {
+      const inp = cellInputs[r][c];
+      if (!inp) continue;
+      const cell = inp.parentElement;
+      if (wSet.has(`${r},${c}`)) cell.classList.add("in-word");
+      if (focusedRC && focusedRC[0] === r && focusedRC[1] === c) cell.classList.add("focused");
+    }
+  }
+  document.querySelectorAll(".clue-item").forEach(el => {
+    el.classList.toggle("active", el.dataset.wid === activeWordId);
+  });
+  document.getElementById("btn-dir").textContent = `Direction: ${activeDir === "across" ? "Across" : "Down"}`;
+}
+
+function buildNumberMap(p) {
+  const m = {};
+  p.words.forEach(w => { m[`${w.row - 1},${w.col - 1}`] = parseInt(w.id, 10); });
+  return m;
+}
+
+function renderInteractiveGrid() {
+  const p = curPuzzle();
+  const gridEl = document.getElementById("xgrid");
+  gridEl.innerHTML = "";
+  cellInputs = Array.from({ length: 9 }, () => Array(9).fill(null));
+  const numMap = buildNumberMap(p);
+  let first = true;
+
+  for (let r = 0; r < 9; r++) {
+    for (let c = 0; c < 9; c++) {
+      const cell = document.createElement("div");
+      if (p.grid[r][c] === "#") {
+        cell.className = "xcell black";
+        cell.setAttribute("role", "gridcell");
+        cell.setAttribute("aria-disabled", "true");
+        gridEl.appendChild(cell);
+        continue;
+      }
+      cell.className = "xcell";
+      cell.setAttribute("role", "gridcell");
+      if (numMap[`${r},${c}`]) {
+        const sp = document.createElement("span");
+        sp.className = "cnum";
+        sp.textContent = numMap[`${r},${c}`];
+        cell.appendChild(sp);
+      }
+      const inp = document.createElement("input");
+      inp.maxLength = 1;
+      inp.setAttribute("aria-label", `Row ${r + 1} Column ${c + 1}`);
+      inp.tabIndex = first ? 0 : -1;
+      first = false;
+
+      inp.addEventListener("click", () => {
+        if (focusedRC && focusedRC[0] === r && focusedRC[1] === c) {
+          const matches = wordsAtCell(p, r, c);
+          const alt = matches.find(w => w.direction !== activeDir);
+          if (alt) selectPlayCell(r, c, alt.direction);
+        } else {
+          selectPlayCell(r, c);
+        }
+      });
+
+      inp.addEventListener("keydown", (e) => {
+        if (["ArrowRight", "ArrowLeft", "ArrowDown", "ArrowUp"].includes(e.key)) {
+          e.preventDefault();
+          const [dr, dc] = e.key === "ArrowRight" ? [0, 1]
+            : e.key === "ArrowLeft" ? [0, -1]
+            : e.key === "ArrowDown" ? [1, 0] : [-1, 0];
+          let rr = r + dr, cc = c + dc;
+          while (rr >= 0 && rr < 9 && cc >= 0 && cc < 9) {
+            if (cellInputs[rr][cc]) { selectPlayCell(rr, cc); break; }
+            rr += dr; cc += dc;
+          }
+          return;
+        }
+        if (e.key === "Backspace") {
+          e.preventDefault();
+          inp.classList.remove("ok", "bad");
+          if (inp.value) { inp.value = ""; return; }
+          const aw = p.words.find(x => x.id === activeWordId);
+          if (aw) {
+            const cells = wordCells(aw);
+            const pos = cells.findIndex(([wr, wc]) => wr === r && wc === c);
+            if (pos > 0) selectPlayCell(cells[pos - 1][0], cells[pos - 1][1], activeDir);
+          }
+          return;
+        }
+        if (/^[a-zA-Z]$/.test(e.key)) {
+          e.preventDefault();
+          inp.value = e.key.toUpperCase();
+          inp.classList.remove("ok", "bad", "anim-pop");
+          void inp.offsetWidth;
+          inp.classList.add("anim-pop");
+          const aw = p.words.find(x => x.id === activeWordId);
+          if (aw) {
+            const cells = wordCells(aw);
+            const pos = cells.findIndex(([wr, wc]) => wr === r && wc === c);
+            if (pos >= 0 && pos + 1 < cells.length) {
+              selectPlayCell(cells[pos + 1][0], cells[pos + 1][1], activeDir);
+            }
+          }
+        }
+      });
+
+      cell.appendChild(inp);
+      gridEl.appendChild(cell);
+      cellInputs[r][c] = inp;
+    }
+  }
+  if (p.words.length) selectPlayCell(p.words[0].row - 1, p.words[0].col - 1, p.words[0].direction);
+}
+
+function renderReplayState() {
+  const p = curPuzzle();
+  const trace = (p.traces || []).find(t => t.persona === replayPersona);
+  if (!trace) return;
+  const attempts = trace.attempts || [];
+  replayStep = Math.max(0, Math.min(replayStep, attempts.length));
+
+  const wordsById = Object.fromEntries(p.words.map(w => [w.id, w]));
+  const board = Array.from({ length: 9 }, (_, r) =>
+    Array.from({ length: 9 }, (__, c) => (p.grid[r][c] === "#" ? "#" : ""))
+  );
+  const solvedIds = new Set();
+  const limit = DATA.miss_limits[replayPersona] || 3;
+  let streak = 0;
+
+  for (let i = 0; i < replayStep; i++) {
+    const a = attempts[i];
+    if (a.correct) {
+      streak = 0;
+      solvedIds.add(a.word);
+      const w = wordsById[a.word];
+      if (w) wordCells(w).forEach(([r, c], k) => { board[r][c] = w.answer[k]; });
+    } else {
+      streak += 1;
+    }
+  }
+
+  const curAttempt = replayStep > 0 ? attempts[replayStep - 1] : null;
+  const targetWord = curAttempt ? wordsById[curAttempt.word] : null;
+  const targetCells = new Set(targetWord ? wordCells(targetWord).map(([r, c]) => `${r},${c}`) : []);
+
+  const gridEl = document.getElementById("xgrid");
+  gridEl.innerHTML = "";
+  const numMap = buildNumberMap(p);
+  for (let r = 0; r < 9; r++) {
+    for (let c = 0; c < 9; c++) {
+      const cell = document.createElement("div");
+      if (p.grid[r][c] === "#") {
+        cell.className = "xcell black";
+        gridEl.appendChild(cell);
+        continue;
+      }
+      cell.className = "xcell";
+      if (targetCells.has(`${r},${c}`)) cell.classList.add("replay-target");
+      if (numMap[`${r},${c}`]) {
+        const sp = document.createElement("span");
+        sp.className = "cnum";
+        sp.textContent = numMap[`${r},${c}`];
+        cell.appendChild(sp);
+      }
+      const ch = board[r][c];
+      if (ch) {
+        const div = document.createElement("div");
+        div.className = "replay-letter ok anim-pop";
+        div.textContent = ch;
+        cell.appendChild(div);
+      }
+      gridEl.appendChild(cell);
+    }
+  }
+
+  // Streak UI
+  const pips = Array.from({ length: limit }, (_, i) =>
+    `<span class="streak-pip ${i < streak ? "filled" : ""}"></span>`
+  ).join("");
+  document.getElementById("replay-streak-ui").innerHTML =
+    `Miss Streak: ${pips} <strong>${streak}/${limit}</strong> ${streak >= limit ? '<span class="badge err">GAVE UP</span>' : ""}`;
+  document.getElementById("replay-score-ui").textContent =
+    `Step ${replayStep}/${attempts.length} · Solved ${solvedIds.size}/8`;
+
+  document.querySelectorAll(".clue-item").forEach(el => {
+    el.classList.toggle("active", curAttempt && el.dataset.wid === curAttempt.word);
+    el.classList.toggle("solved-replay", solvedIds.has(el.dataset.wid));
+  });
+
+  const traceBox = document.getElementById("replay-trace-card");
+  if (!curAttempt) {
+    traceBox.innerHTML = `<div class="muted" style="font-size:0.84rem">Press <strong>Play</strong> or <strong>Step +1</strong> to watch <code>${esc(replayPersona)}</code> read its allowed news and attempt clues turn by turn.</div>`;
+  } else {
+    const cands = (curAttempt.candidates || []).slice(0, 5);
+    const candBars = cands.length
+      ? cands.map(c => {
+          const pct = Math.round((c.confidence || 0) * 100);
+          return `<div class="cand-bar-row"><span>${esc(c.guess)}</span><div class="bar-track"><div class="bar-fill" style="transform:scaleX(${c.confidence || 0})"></div></div><span>${pct}%</span></div>`;
+        }).join("")
+      : `<div class="muted" style="font-size:0.8rem;margin-top:0.3rem">Empty-guess padding (no valid candidates remaining; checked <code>streak &lt; ${limit}</code> before append).</div>`;
+
+    const badge = curAttempt.correct
+      ? `<span class="badge ok">SOLVED (+crossing letters)</span>`
+      : `<span class="badge err">MISS (streak &rarr; ${streak}/${limit})</span>`;
+    traceBox.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem">
+        <div><strong>Turn ${curAttempt.turn}:</strong> Word <code>${esc(curAttempt.word)}</code> &middot; Pattern before: <code>${esc(curAttempt.pattern_before)}</code></div>
+        ${badge}
+      </div>
+      <div style="margin-top:0.35rem;font-size:0.84rem">Submitted: <strong>${esc(curAttempt.guess || "(empty)")}</strong> ${targetWord ? `&middot; Answer: <code>${esc(targetWord.answer)}</code>` : ""}</div>
+      <div style="margin-top:0.4rem"><span class="muted" style="font-size:0.75rem">Top LLM Candidates (after pattern/length filter):</span>${candBars}</div>
+    `;
+  }
+}
+
+function renderView1() {
+  renderPuzzlePills();
+  const p = curPuzzle();
+  document.getElementById("board-title").textContent = `${p.puzzle_id} (${p.news_date})`;
+  document.getElementById("board-subtitle").textContent = p.meta?.selection_reason || "";
+  document.getElementById("puzzle-meta-line").textContent =
+    p.meta?.article_count ? `${p.meta.article_count} articles · ${p.meta.candidate_count} verified candidates` : `${p.words.length} words · 9×9 grid`;
+
+  // Clues
+  const aList = document.getElementById("across-list");
+  const dList = document.getElementById("down-list");
+  aList.innerHTML = "";
+  dList.innerHTML = "";
+  p.words.forEach(w => {
+    const li = document.createElement("li");
+    li.className = "clue-item";
+    li.dataset.wid = w.id;
+    const tierBadge = w.tier ? `<span class="badge purple">T${w.tier}</span>` : "";
+    const verBadge = w.verifier_score ? `<span class="badge">v=${w.verifier_score.toFixed(1)}</span>` : "";
+    li.innerHTML = `<div><strong>${esc(w.id)}</strong> <span class="muted">(${w.answer.length})</span> ${esc(w.clue)}</div>`
+      + `<div class="clue-meta"><span class="badge">${esc(w.topic)}</span>${tierBadge}${verBadge}`
+      + `<a class="clue-src-link" href="${esc(w.source.url)}" target="_blank" rel="noopener noreferrer">${esc(w.source.title.slice(0, 56))}${w.source.title.length > 56 ? "…" : ""}</a></div>`;
+    li.addEventListener("click", () => {
+      if (boardMode === "play") selectPlayCell(w.row - 1, w.col - 1, w.direction);
+    });
+    (w.direction === "across" ? aList : dList).appendChild(li);
+  });
+
+  // Benchmarks footer
+  const predsByP = Object.fromEntries((p.predictions || []).map(x => [x.persona, x]));
+  document.getElementById("puzzle-benchmarks").innerHTML =
+    `<strong style="font-size:0.82rem">Frozen Player Outcomes vs Target [5, 6]:</strong><div style="display:flex;gap:0.45rem;flex-wrap:wrap;margin-top:0.4rem">`
+    + p.plays.map(pl => {
+        const inBand = pl.words_solved >= 5 && pl.words_solved <= 6;
+        const pred = predsByP[pl.persona];
+        const predTxt = pred ? ` (pred ${pred.expected_solved.toFixed(2)})` : "";
+        return `<span class="badge ${inBand ? "ok" : "warn"}">${esc(pl.persona)}: ${pl.words_solved}/8${pl.gave_up ? " · gave up" : ""}${predTxt}</span>`;
+      }).join("") + `</div>`;
+
+  const isReplay = boardMode === "replay";
+  document.getElementById("mode-play-btn").classList.toggle("active-pill", !isReplay);
+  document.getElementById("mode-replay-btn").classList.toggle("active-pill", isReplay);
+  document.getElementById("replay-controls").hidden = !isReplay;
+  document.getElementById("replay-trace-card").hidden = !isReplay;
+  document.getElementById("play-controls").hidden = isReplay;
+
+  if (isReplay) renderReplayState();
+  else renderInteractiveGrid();
+}
+
+document.getElementById("mode-play-btn").addEventListener("click", () => {
+  stopReplayTimer(); boardMode = "play"; transitionDOM(renderView1);
+});
+document.getElementById("mode-replay-btn").addEventListener("click", () => {
+  boardMode = "replay"; replayStep = 0; transitionDOM(renderView1);
+});
+document.getElementById("replay-persona").addEventListener("change", (e) => {
+  stopReplayTimer(); replayPersona = e.target.value; replayStep = 0; renderReplayState();
+});
+document.getElementById("replay-next-btn").addEventListener("click", () => {
+  stopReplayTimer(); replayStep += 1; renderReplayState();
+});
+document.getElementById("replay-prev-btn").addEventListener("click", () => {
+  stopReplayTimer(); replayStep = Math.max(0, replayStep - 1); renderReplayState();
+});
+document.getElementById("replay-reset-btn").addEventListener("click", () => {
+  stopReplayTimer(); replayStep = 0; renderReplayState();
+});
+document.getElementById("replay-play-btn").addEventListener("click", () => {
+  if (replayTimer) { stopReplayTimer(); return; }
+  const trace = (curPuzzle().traces || []).find(t => t.persona === replayPersona);
+  const maxStep = trace ? trace.attempts.length : 0;
+  if (replayStep >= maxStep) replayStep = 0;
+  document.getElementById("replay-play-btn").textContent = "Pause";
+  const delay = Number(document.getElementById("replay-speed").value) || 850;
+  replayTimer = setInterval(() => {
+    if (replayStep >= maxStep) { stopReplayTimer(); return; }
+    replayStep += 1;
+    renderReplayState();
+  }, delay);
+});
+
+document.getElementById("btn-dir").addEventListener("click", () => {
+  if (!focusedRC) return;
+  const p = curPuzzle();
+  const alt = wordsAtCell(p, focusedRC[0], focusedRC[1]).find(w => w.direction !== activeDir);
+  if (alt) selectPlayCell(focusedRC[0], focusedRC[1], alt.direction);
+  else { activeDir = activeDir === "across" ? "down" : "across"; highlightBoard(); }
+});
+document.getElementById("btn-check").addEventListener("click", () => {
+  const w = curPuzzle().words.find(x => x.id === activeWordId);
+  if (!w) return;
+  let allOk = true;
+  wordCells(w).forEach(([r, c], i) => {
+    const inp = cellInputs[r][c];
+    const ok = inp.value.toUpperCase() === w.answer[i];
+    inp.classList.toggle("ok", ok);
+    inp.classList.toggle("bad", !ok && inp.value !== "");
+    if (!ok) allOk = false;
+  });
+  document.getElementById("board-status").textContent = allOk ? `${w.id} (${w.answer}) is correct!` : `${w.id} has missing or incorrect letters.`;
+});
+document.getElementById("btn-reveal-letter").addEventListener("click", () => {
+  if (!focusedRC) return;
+  const [r, c] = focusedRC;
+  const inp = cellInputs[r][c];
+  if (inp) { inp.value = curPuzzle().grid[r][c]; inp.classList.remove("bad"); inp.classList.add("ok"); }
+});
+document.getElementById("btn-reveal-all").addEventListener("click", () => {
+  const p = curPuzzle();
+  for (let r = 0; r < 9; r++) for (let c = 0; c < 9; c++) if (cellInputs[r][c]) {
+    cellInputs[r][c].value = p.grid[r][c]; cellInputs[r][c].classList.remove("bad"); cellInputs[r][c].classList.add("ok");
+  }
+  document.getElementById("board-status").textContent = "All answers revealed.";
+});
+document.getElementById("btn-clear").addEventListener("click", () => {
+  for (let r = 0; r < 9; r++) for (let c = 0; c < 9; c++) if (cellInputs[r][c]) {
+    cellInputs[r][c].value = ""; cellInputs[r][c].classList.remove("ok", "bad");
+  }
+  document.getElementById("board-status").textContent = "Grid cleared.";
+});
+
+/* ===========================
+   VIEW 2: MATH & OPTIMIZER LAB
+=========================== */
+function sigmoid(z) {
+  const c = Math.max(-35, Math.min(35, z));
+  return 1 / (1 + Math.exp(-c));
+}
+
+function solveLinearSystem(A, b) {
+  const n = b.length;
+  const M = A.map((row, i) => [...row, b[i]]);
+  for (let i = 0; i < n; i++) {
+    let piv = i;
+    for (let r = i + 1; r < n; r++) if (Math.abs(M[r][i]) > Math.abs(M[piv][i])) piv = r;
+    [M[i], M[piv]] = [M[piv], M[i]];
+    const diag = M[i][i] || 1e-12;
+    for (let j = i; j <= n; j++) M[i][j] /= diag;
+    for (let r = 0; r < n; r++) {
+      if (r === i) continue;
+      const f = M[r][i];
+      for (let j = i; j <= n; j++) M[r][j] -= f * M[i][j];
+    }
+  }
+  return M.map(row => row[n]);
+}
+
+function cholesky(cov) {
+  const n = cov.length;
+  const L = Array.from({ length: n }, () => Array(n).fill(0));
+  for (let i = 0; i < n; i++) {
+    for (let j = 0; j <= i; j++) {
+      let s = cov[i][j] + (i === j ? 1e-10 : 0);
+      for (let k = 0; k < j; k++) s -= L[i][k] * L[j][k];
+      L[i][j] = i === j ? Math.sqrt(Math.max(1e-12, s)) : s / (L[j][j] || 1e-12);
+    }
+  }
+  return L;
+}
+
+function randn() {
+  const u1 = Math.max(1e-12, Math.random());
+  const u2 = Math.random();
+  return Math.sqrt(-2 * Math.log(u1)) * Math.cos(2 * Math.PI * u2);
+}
+
+(function initMathLab() {
+  const pSel = document.getElementById("math-puzzle-sel");
+  const wSel = document.getElementById("math-word-sel");
+  const perSel = document.getElementById("math-persona-sel");
+  const rwSel = document.getElementById("math-round-weights");
+  const mcSel = document.getElementById("mc-puzzle-sel");
+
+  PUZZLES.forEach((p, idx) => {
+    const opt = new Option(`${p.puzzle_id} (${p.news_date})`, String(idx));
+    pSel.add(opt);
+    mcSel.add(new Option(`${p.puzzle_id} (${p.news_date})`, String(idx)));
+  });
+  // Default to round-5 for rich candidates/top10 inspector
+  const r5Idx = PUZZLES.findIndex(p => p.puzzle_id === "round-5");
+  if (r5Idx >= 0) { pSel.value = String(r5Idx); mcSel.value = String(r5Idx); }
+
+  const rounds = DATA.surrogate_history?.rounds || [];
+  rounds.forEach((r, idx) => {
+    const opt = new Option(`Round ${r.round_num} weights (n=${r.n_observations})`, String(idx));
+    rwSel.add(opt);
+  });
+  if (rounds.length) rwSel.value = String(rounds.length - 1);
+
+  function syncWordsDropdown() {
+    const p = PUZZLES[Number(pSel.value)] || PUZZLES[0];
+    wSel.innerHTML = "";
+    p.words.forEach((w, idx) => wSel.add(new Option(`${w.id}: ${w.answer} (${w.topic})`, String(idx))));
+    syncWordControlsFromData();
+  }
+
+  function syncWordControlsFromData() {
+    const p = PUZZLES[Number(pSel.value)] || PUZZLES[0];
+    const w = p.words[Number(wSel.value)] || p.words[0];
+    const pk = perSel.value;
+    const base = p.word_features?.[w.id]?.[pk] || Array(10).fill(0);
+    document.getElementById("sim-tier").value = w.tier ? String(w.tier) : (base[5] ? "3" : base[4] ? "2" : "1");
+    document.getElementById("sim-rev").value = String(base[8] || 0);
+    document.getElementById("sim-reading").checked = (base[2] || 0) > 0.5;
+    renderFeatureWaterfall();
+  }
+
+  function renderFeatureWaterfall() {
+    const p = PUZZLES[Number(pSel.value)] || PUZZLES[0];
+    const w = p.words[Number(wSel.value)] || p.words[0];
+    const pk = perSel.value;
+    const rSnap = rounds[Number(rwSel.value)] || rounds[rounds.length - 1];
+    const weights = rSnap ? rSnap.weight_mean : Array(10).fill(0);
+
+    const base = [...(p.word_features?.[w.id]?.[pk] || Array(10).fill(0))];
+    const tier = Number(document.getElementById("sim-tier").value);
+    const rev = Number(document.getElementById("sim-rev").value);
+    const inRead = document.getElementById("sim-reading").checked ? 1 : 0;
+    document.getElementById("sim-rev-val").textContent = `${Math.round(rev * 100)}%`;
+
+    base[2] = inRead;
+    base[4] = tier === 2 ? 1 : 0;
+    base[5] = tier === 3 ? 1 : 0;
+    base[8] = rev;
+
+    let z = 0;
+    const contribs = FEAT_NAMES.map((name, j) => {
+      const c = weights[j] * base[j];
+      z += c;
+      return { name, x: base[j], w: weights[j], c };
+    });
+    const prob = sigmoid(z);
+    document.getElementById("math-prob-badge").textContent = `z=${z >= 0 ? "+" : ""}${z.toFixed(2)} → P=${(prob * 100).toFixed(1)}%`;
+
+    const maxAbs = Math.max(0.8, ...contribs.map(d => Math.abs(d.c)));
+    document.getElementById("waterfall-container").innerHTML = contribs.map(d => {
+      const pct = (Math.abs(d.c) / maxAbs) * 48;
+      const left = d.c >= 0 ? 50 : 50 - pct;
+      const color = d.c >= 0 ? "var(--ok)" : "var(--err)";
+      return `<div class="waterfall-row">
+        <span class="mono">${esc(d.name)}</span>
+        <span class="mono muted">x=${d.x.toFixed(2)}</span>
+        <div class="diverging-track"><div class="diverging-zero"></div><div class="diverging-bar" style="left:${left}%;width:${pct}%;background:${color}"></div></div>
+        <span class="mono" style="text-align:right;color:${color}">${d.c >= 0 ? "+" : ""}${d.c.toFixed(2)}</span>
+      </div>`;
+    }).join("");
+
+    // SVG Logistic Sigmoid Curve
+    const svg = document.getElementById("svg-sigmoid");
+    const W = 540, H = 165, padL = 42, padR = 16, padT = 16, padB = 28;
+    const innerW = W - padL - padR, innerH = H - padT - padB;
+    const xMap = val => padL + ((val + 5) / 10) * innerW;
+    const yMap = val => padT + (1 - val) * innerH;
+    const pts = [];
+    for (let zv = -5; zv <= 5.01; zv += 0.25) pts.push(`${xMap(zv).toFixed(1)},${yMap(sigmoid(zv)).toFixed(1)}`);
+    const zClamp = Math.max(-5, Math.min(5, z));
+    const px = xMap(zClamp), py = yMap(prob);
+
+    svg.innerHTML = `
+      <line x1="${padL}" y1="${yMap(0.5)}" x2="${W - padR}" y2="${yMap(0.5)}" stroke="var(--border)" stroke-dasharray="4 4"/>
+      <line x1="${xMap(0)}" y1="${padT}" x2="${xMap(0)}" y2="${H - padB}" stroke="var(--border)" stroke-dasharray="4 4"/>
+      <path d="M ${pts.join(" L ")}" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+      <line x1="${px}" y1="${H - padB}" x2="${px}" y2="${py}" stroke="var(--purple)" stroke-dasharray="3 3"/>
+      <line x1="${padL}" y1="${py}" x2="${px}" y2="${py}" stroke="var(--purple)" stroke-dasharray="3 3"/>
+      <circle cx="${px}" cy="${py}" r="6" fill="var(--purple)" stroke="var(--surface)" stroke-width="2"/>
+      <text x="${padL}" y="${padT - 3}" fill="var(--muted)" font-size="10">1.0</text>
+      <text x="${padL}" y="${H - padB - 2}" fill="var(--muted)" font-size="10">0.0</text>
+      <text x="${xMap(-4.8)}" y="${H - 8}" fill="var(--muted)" font-size="10">z = -5</text>
+      <text x="${xMap(0) - 12}" y="${H - 8}" fill="var(--muted)" font-size="10">z = 0</text>
+      <text x="${xMap(3.6)}" y="${H - 8}" fill="var(--muted)" font-size="10">z = +5</text>
+      <text x="${Math.min(W - 140, px + 10)}" y="${Math.max(24, py - 8)}" fill="var(--purple)" font-size="11" font-weight="700">σ(${z.toFixed(2)}) = ${prob.toFixed(3)}</text>
+    `;
+  }
+
+  pSel.addEventListener("change", syncWordsDropdown);
+  wSel.addEventListener("change", syncWordControlsFromData);
+  perSel.addEventListener("change", syncWordControlsFromData);
+  rwSel.addEventListener("change", renderFeatureWaterfall);
+  ["sim-tier", "sim-rev", "sim-reading"].forEach(id => {
+    document.getElementById(id).addEventListener("input", renderFeatureWaterfall);
+    document.getElementById(id).addEventListener("change", renderFeatureWaterfall);
+  });
+
+  // Render Round-5 Covariance Heatmap
+  function renderCovHeatmap() {
+    const r5 = rounds[rounds.length - 1];
+    if (!r5) return;
+    const cov = r5.weight_cov;
+    const wMap = r5.weight_mean;
+    const shortNames = ["bias", "own_top", "in_read", "in_head", "tier2", "tier3", "common", "len_sc", "rev_fr", "overlap"];
+    const maxAbs = Math.max(0.5, ...cov.flat().map(Math.abs));
+    const el = document.getElementById("cov-heatmap");
+    el.className = "cov-grid";
+    let html = `<div></div>` + shortNames.map(n => `<div style="text-align:center;color:var(--muted)" title="${esc(n)}">${esc(n.slice(0, 5))}</div>`).join("");
+    for (let i = 0; i < 10; i++) {
+      html += `<div style="color:var(--muted);display:flex;align-items:center">${esc(shortNames[i])}</div>`;
+      for (let j = 0; j < 10; j++) {
+        const v = cov[i][j];
+        const alpha = Math.min(0.85, Math.abs(v) / maxAbs);
+        const bg = v >= 0 ? `rgba(29, 78, 216, ${alpha.toFixed(2)})` : `rgba(185, 28, 28, ${alpha.toFixed(2)})`;
+        const sd = Math.sqrt(Math.max(0, cov[i][i]));
+        html += `<div class="cov-cell" style="background:${bg};color:${alpha > 0.45 ? "#fff" : "var(--ink)"}" data-i="${i}" data-j="${j}" data-v="${v.toFixed(4)}" data-sd="${sd.toFixed(3)}" title="${FEAT_NAMES[i]} × ${FEAT_NAMES[j]}: ${v.toFixed(4)}">${i === j ? sd.toFixed(1) : ""}</div>`;
+      }
+    }
+    el.innerHTML = html;
+    el.querySelectorAll(".cov-cell").forEach(cell => {
+      cell.addEventListener("mouseenter", () => {
+        const i = Number(cell.dataset.i), j = Number(cell.dataset.j);
+        const sd = Math.sqrt(Math.max(0, cov[i][i]));
+        document.getElementById("cov-hover-info").innerHTML =
+          `<code>Cov(${esc(FEAT_NAMES[i])}, ${esc(FEAT_NAMES[j])}) = ${cell.dataset.v}</code> · Marginal <code>w[${i}] = ${wMap[i].toFixed(3)} &plusmn; ${(1.96 * sd).toFixed(3)}</code>`;
+      });
+    });
+  }
+
+  // Live Newton-Raphson Animator on 120 real observations
+  document.getElementById("btn-run-newton").addEventListener("click", () => {
+    const obs = DATA.surrogate_history?.observations || [];
+    if (!obs.length) return;
+    const X = obs.map(o => o.features);
+    const y = obs.map(o => o.solved);
+    const n = X.length, d = 10, priorPrec = 0.5;
+    let w = Array(d).fill(0);
+    const history = [];
+
+    function negLogPost(wv) {
+      let nll = 0;
+      for (let i = 0; i < n; i++) {
+        let z = 0;
+        for (let j = 0; j < d; j++) z += X[i][j] * wv[j];
+        const mx = Math.max(0, z);
+        const logSum = mx + Math.log(Math.exp(-mx) + Math.exp(z - mx));
+        nll += -(y[i] * z - logSum);
+      }
+      let pen = 0;
+      for (let j = 0; j < d; j++) pen += 0.5 * priorPrec * wv[j] * wv[j];
+      return nll + pen;
+    }
+
+    for (let iter = 0; iter < 15; iter++) {
+      const p = X.map(row => sigmoid(row.reduce((s, v, j) => s + v * w[j], 0)));
+      const grad = Array(d).fill(0);
+      for (let j = 0; j < d; j++) {
+        let s = priorPrec * w[j];
+        for (let i = 0; i < n; i++) s += X[i][j] * (p[i] - y[i]);
+        grad[j] = s;
+      }
+      const gnorm = Math.sqrt(grad.reduce((s, v) => s + v * v, 0));
+      history.push({ iter, gnorm, obj: negLogPost(w) });
+      if (gnorm < 1e-6) break;
+
+      const H = Array.from({ length: d }, (_, r) =>
+        Array.from({ length: d }, (__, c) => {
+          let s = r === c ? priorPrec : 0;
+          for (let i = 0; i < n; i++) s += X[i][r] * X[i][c] * Math.max(1e-9, Math.min(0.25, p[i] * (1 - p[i])));
+          return s;
+        })
+      );
+      const step = solveLinearSystem(H, grad.map(v => -v));
+      const slope = grad.reduce((s, g, j) => s + g * step[j], 0);
+      const objCurr = negLogPost(w);
+      let alpha = 1.0;
+      while (alpha > 1e-6) {
+        const wCand = w.map((v, j) => v + alpha * step[j]);
+        if (negLogPost(wCand) <= objCurr + 1e-4 * alpha * slope) break;
+        alpha *= 0.5;
+      }
+      w = w.map((v, j) => v + alpha * step[j]);
+    }
+
+    const last = history[history.length - 1];
+    document.getElementById("newton-status").textContent =
+      `Converged in ${history.length} damped Newton-Raphson iterations: ||grad|| = ${last.gnorm.toExponential(2)}, negLogPost = ${last.obj.toFixed(3)}`;
+
+    const svg = document.getElementById("svg-newton");
+    const W = 520, H = 130, padL = 48, padR = 16, padT = 14, padB = 24;
+    const maxG = Math.max(1, history[0].gnorm);
+    const xMap = i => padL + (i / Math.max(1, history.length - 1)) * (W - padL - padR);
+    // Linear mapping on log10(gnorm) from 2 down to -7
+    const logY = g => {
+      const lg = Math.max(-7, Math.min(2, Math.log10(Math.max(1e-7, g))));
+      return padT + ((2 - lg) / 9) * (H - padT - padB);
+    };
+    const pathPts = history.map(h => `${xMap(h.iter).toFixed(1)},${logY(h.gnorm).toFixed(1)}`).join(" L ");
+    svg.innerHTML = `
+      <line x1="${padL}" y1="${logY(1e-6)}" x2="${W - padR}" y2="${logY(1e-6)}" stroke="var(--ok)" stroke-dasharray="4 4"/>
+      <path class="svg-draw" style="--dash-len:700" d="M ${pathPts}" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+      ${history.map(h => `<circle cx="${xMap(h.iter)}" cy="${logY(h.gnorm)}" r="3.5" fill="var(--accent)"/>`).join("")}
+      <text x="${padL + 4}" y="${logY(1e-6) - 4}" fill="var(--ok)" font-size="9.5">tol = 1e-6</text>
+      <text x="${padL}" y="${H - 6}" fill="var(--muted)" font-size="9.5">Iter 0 (||g||=${maxG.toFixed(1)}) → Iter ${last.iter} (${last.gnorm.toExponential(1)})</text>
+    `;
+  });
+
+  // Thompson Sample Draw
+  function drawThompson() {
+    const r5 = rounds[rounds.length - 1];
+    if (!r5) return;
+    const L = cholesky(r5.weight_cov);
+    const z = Array.from({ length: 10 }, () => randn());
+    const wTs = r5.weight_mean.map((m, i) => {
+      let s = m;
+      for (let j = 0; j <= i; j++) s += L[i][j] * z[j];
+      return s;
+    });
+    document.getElementById("thompson-box").innerHTML =
+      `<strong>Latest Thompson Sample</strong><div class="muted" style="margin-bottom:0.35rem">w<sub>MAP</sub> vs drawn w<sub>TS</sub></div>`
+      + FEAT_NAMES.map((n, i) =>
+          `<div style="display:flex;justify-content:space-between;gap:0.4rem" class="mono"><span>${esc(n.slice(0, 12))}</span><span>${r5.weight_mean[i].toFixed(2)} / <strong style="color:var(--purple)">${wTs[i].toFixed(2)}</strong></span></div>`
+        ).join("");
+  }
+  document.getElementById("btn-thompson").addEventListener("click", drawThompson);
+
+  // Stage B Top-10 Table + Live 500x Monte Carlo Simulator
+  function renderTop10() {
+    const p = PUZZLES[Number(mcSel.value)] || PUZZLES[0];
+    const box = document.getElementById("top10-table-wrap");
+    if (!p.top10 || !p.top10.length) {
+      box.innerHTML = `<div class="muted" style="font-size:0.84rem;padding:0.6rem">Final puzzles use frozen <code>w_map</code> deterministically across layouts (Top-10 candidate logs are saved on training rounds <code>round-1..5</code>). Switch dropdown above to inspect <code>round-1..5</code> finalists.</div>`;
+      return;
+    }
+    box.innerHTML = `<table class="data-table"><thead><tr><th>Rank</th><th>Words</th><th>Tiers</th><th>Obj</th><th>Qual</th><th>Notes</th></tr></thead><tbody>`
+      + p.top10.slice(0, 10).map(row => `<tr class="${row.rank === 1 ? "winner-row" : ""}">
+          <td class="mono">#${row.rank}</td>
+          <td class="mono" style="font-size:0.74rem">${esc(row.answers.join(" "))}</td>
+          <td class="mono">${esc(row.tiers.join(","))}</td>
+          <td class="mono">${row.objective.toFixed(4)}</td>
+          <td class="mono">${row.quality_score.toFixed(3)}</td>
+          <td style="font-size:0.75rem">${esc(row.reason)}</td>
+        </tr>`).join("") + `</tbody></table>`;
+  }
+
+  function runMonteCarlo500() {
+    const p = PUZZLES[Number(mcSel.value)] || PUZZLES[0];
+    const r5 = rounds[rounds.length - 1];
+    const wVec = r5 ? r5.weight_mean : Array(10).fill(0);
+    const nRoll = 500, nWords = p.words.length;
+    const adj = p.crossings || Array.from({ length: nWords }, () => []);
+    const lens = p.words.map(w => w.answer.length);
+    const revW = wVec[8] || 0;
+
+    // Precompute base logits at rev=0 for [persona][word]
+    const baseLogits = PERSONA_ORDER.map(pk =>
+      p.words.map(w => {
+        const vec = p.word_features?.[w.id]?.[pk] || Array(10).fill(0);
+        return vec.reduce((s, val, j) => s + val * wVec[j], 0);
+      })
+    );
+
+    const hists = PERSONA_ORDER.map(() => Array(9).fill(0));
+    const sumSolves = [0, 0, 0], inBandCount = [0, 0, 0], sumDist = [0, 0, 0];
+
+    for (let r = 0; r < nRoll; r++) {
+      for (let pi = 0; pi < 3; pi++) {
+        const lim = DATA.miss_limits[PERSONA_ORDER[pi]];
+        const u = Array.from({ length: nWords }, () => Math.random());
+        const solved = Array(nWords).fill(false);
+        const attempted = Array(nWords).fill(false);
+        const crossSolvedCount = Array(nWords).fill(0);
+        const lastAttemptCross = Array(nWords).fill(-1);
+        let streak = 0;
+
+        for (let step = 0; step < 3 * nWords; step++) {
+          if (streak >= lim) break;
+          let bestW = -1, bestP = -1;
+          for (let wi = 0; wi < nWords; wi++) {
+            if (solved[wi]) continue;
+            const eligible = !attempted[wi] || crossSolvedCount[wi] > lastAttemptCross[wi];
+            if (!eligible) continue;
+            const revFrac = Math.min(1, crossSolvedCount[wi] / Math.max(1, lens[wi]));
+            const prob = sigmoid(baseLogits[pi][wi] + revW * revFrac);
+            if (prob > bestP) { bestP = prob; bestW = wi; }
+          }
+          if (bestW < 0) break;
+          attempted[bestW] = true;
+          lastAttemptCross[bestW] = crossSolvedCount[bestW];
+          if (u[bestW] < bestP) {
+            solved[bestW] = true;
+            streak = 0;
+            for (const nb of adj[bestW]) crossSolvedCount[nb] += 1;
+          } else {
+            streak += 1;
+          }
+        }
+        const tot = solved.filter(Boolean).length;
+        hists[pi][tot] += 1;
+        sumSolves[pi] += tot;
+        if (tot >= 5 && tot <= 6) inBandCount[pi] += 1;
+        else sumDist[pi] += tot < 5 ? 5 - tot : tot - 6;
+      }
+    }
+
+    const objTerms = PERSONA_ORDER.map((pk, pi) => {
+      const pBand = inBandCount[pi] / nRoll;
+      const eDist = sumDist[pi] / nRoll;
+      return `${pk}: E[S]=${(sumSolves[pi] / nRoll).toFixed(2)}, P[5-6]=${(pBand * 100).toFixed(1)}%`;
+    });
+    document.getElementById("mc-summary").textContent = objTerms.join("  |  ");
+
+    const svg = document.getElementById("svg-mc-hist");
+    const W = 540, H = 240, colW = W / 3;
+    const maxBin = Math.max(10, ...hists.flat());
+    let content = "";
+    PERSONA_ORDER.forEach((pk, pi) => {
+      const ox = pi * colW + 18, bw = (colW - 36) / 9;
+      const baseLine = 195, maxBarH = 140;
+      content += `<text x="${ox}" y="22" fill="var(--ink)" font-size="11" font-weight="700">${esc(pk)}</text>`;
+      content += `<rect x="${ox + 5 * bw - 2}" y="${baseLine - maxBarH - 6}" width="${2 * bw + 2}" height="${maxBarH + 10}" fill="var(--ok-soft)" rx="4"/>`;
+      for (let k = 0; k <= 8; k++) {
+        const bh = (hists[pi][k] / maxBin) * maxBarH;
+        const bx = ox + k * bw, by = baseLine - bh;
+        const inB = k === 5 || k === 6;
+        content += `<rect x="${bx}" y="${by}" width="${Math.max(4, bw - 3)}" height="${bh}" fill="${inB ? "var(--ok)" : "var(--accent)"}" rx="2"/>`;
+        content += `<text x="${bx + (bw - 3) / 2}" y="${baseLine + 14}" text-anchor="middle" fill="var(--muted)" font-size="9.5">${k}</text>`;
+      }
+    });
+    svg.innerHTML = content;
+  }
+
+  mcSel.addEventListener("change", () => { renderTop10(); runMonteCarlo500(); });
+  document.getElementById("btn-run-mc").addEventListener("click", runMonteCarlo500);
+
+  syncWordsDropdown();
+  renderCovHeatmap();
+  drawThompson();
+  renderTop10();
+  runMonteCarlo500();
+  document.getElementById("btn-run-newton").click();
+})();
+
+/* ===========================
+   VIEW 3: LEARNING LOOP
+=========================== */
+(function initLearningLoop() {
+  const logs = DATA.learning_log || [];
+  if (!logs.length) return;
+  const r1 = logs[0], r5 = logs[logs.length - 1];
+  const obsCount = r5 ? (DATA.surrogate_history?.observations?.length || 120) : 0;
+
+  document.getElementById("learn-kpis").innerHTML = `
+    <div class="card"><div class="muted" style="font-size:0.78rem">Pre-Play Brier Error</div><div class="mono" style="font-size:1.35rem;font-weight:800;color:var(--ok)">${r1.brier_score.toFixed(4)} &rarr; ${r5.brier_score.toFixed(4)}</div><div class="muted" style="font-size:0.76rem">&minus;69.4% probability error</div></div>
+    <div class="card"><div class="muted" style="font-size:0.78rem">Attempt Observations</div><div class="mono" style="font-size:1.35rem;font-weight:800">${obsCount}</div><div class="muted" style="font-size:0.76rem">24 per round (post-give-up censored)</div></div>
+    <div class="card"><div class="muted" style="font-size:0.78rem">Frozen Player Integrity</div><div class="mono" style="font-size:1.05rem;font-weight:800">${esc(r5.player_freeze_hash.slice(0, 14))}&hellip;</div><div class="muted" style="font-size:0.76rem">Identical SHA-256 across R1&ndash;R5</div></div>
+    <div class="card"><div class="muted" style="font-size:0.78rem">5-Round Training Spend</div><div class="mono" style="font-size:1.35rem;font-weight:800">$${(DATA.audit?.spend?.train?.cost_usd || 0).toFixed(3)}</div><div class="muted" style="font-size:0.76rem">${DATA.audit?.spend?.train?.total_calls || 0} LLM calls</div></div>
+  `;
+
+  // Brier SVG Chart
+  {
+    const svg = document.getElementById("svg-brier");
+    const W = 540, H = 220, padL = 48, padR = 24, padT = 22, padB = 34;
+    const xMap = i => padL + (i / (logs.length - 1)) * (W - padL - padR);
+    const yMap = b => padT + (1 - b / 0.28) * (H - padT - padB);
+    const pts = logs.map((l, i) => `${xMap(i).toFixed(1)},${yMap(l.brier_score).toFixed(1)}`);
+    const area = `${padL},${H - padB} L ${pts.join(" L ")} L ${xMap(logs.length - 1)},${H - padB} Z`;
+    svg.innerHTML = `
+      ${[0.05, 0.10, 0.15, 0.20, 0.25].map(v => `
+        <line x1="${padL}" y1="${yMap(v)}" x2="${W - padR}" y2="${yMap(v)}" stroke="var(--border)" stroke-dasharray="3 3"/>
+        <text x="6" y="${yMap(v) + 3}" fill="var(--muted)" font-size="10">${v.toFixed(2)}</text>
+      `).join("")}
+      <path d="M ${area}" fill="var(--ok-soft)" opacity="0.55"/>
+      <path class="svg-draw" style="--dash-len:700" d="M ${pts.join(" L ")}" fill="none" stroke="var(--ok)" stroke-width="3"/>
+      ${logs.map((l, i) => `
+        <circle cx="${xMap(i)}" cy="${yMap(l.brier_score)}" r="5.5" fill="var(--ok)" stroke="var(--surface)" stroke-width="2"/>
+        <text x="${xMap(i)}" y="${yMap(l.brier_score) - 10}" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">${l.brier_score.toFixed(3)}</text>
+        <text x="${xMap(i)}" y="${H - 10}" text-anchor="middle" fill="var(--muted)" font-size="10.5">R${l.round_num}</text>
+      `).join("")}
+    `;
+  }
+
+  // Predicted vs Actual Solves Chart
+  {
+    const svg = document.getElementById("svg-solves-traj");
+    const W = 540, H = 220, padL = 38, padR = 20, padT = 22, padB = 34;
+    const xMap = i => padL + ((i + 0.5) / logs.length) * (W - padL - padR);
+    const yMap = s => padT + (1 - s / 8) * (H - padT - padB);
+    const colors = { sports_fan: "var(--accent)", entertainment_fan: "var(--purple)", current_affairs_fan: "var(--warn)" };
+    let out = `<rect x="${padL}" y="${yMap(6)}" width="${W - padL - padR}" height="${yMap(5) - yMap(6)}" fill="var(--ok-soft)" opacity="0.8"/>`;
+    for (let k = 0; k <= 8; k += 2) {
+      out += `<line x1="${padL}" y1="${yMap(k)}" x2="${W - padR}" y2="${yMap(k)}" stroke="var(--border)" stroke-dasharray="2 3"/>`
+        + `<text x="10" y="${yMap(k) + 3}" fill="var(--muted)" font-size="10">${k}</text>`;
+    }
+    logs.forEach((l, i) => {
+      const cx = xMap(i);
+      out += `<text x="${cx}" y="${H - 10}" text-anchor="middle" fill="var(--muted)" font-size="10.5">R${l.round_num}</text>`;
+      PERSONA_ORDER.forEach((pk, pi) => {
+        const dx = (pi - 1) * 18;
+        const act = l.solved_per_persona[pk];
+        const pred = l.predicted_solves[pk];
+        out += `<line x1="${cx + dx}" y1="${yMap(pred)}" x2="${cx + dx}" y2="${yMap(act)}" stroke="${colors[pk]}" stroke-width="1.5" stroke-dasharray="2 2"/>`
+          + `<circle cx="${cx + dx}" cy="${yMap(pred)}" r="3.5" fill="var(--surface)" stroke="${colors[pk]}" stroke-width="2"/>`
+          + `<circle cx="${cx + dx}" cy="${yMap(act)}" r="5" fill="${colors[pk]}"/>`;
+      });
+    });
+    out += `<text x="${padL + 6}" y="${yMap(5.5) + 3}" fill="var(--ok)" font-size="10" font-weight="700">Target Band [5, 6]</text>`
+      + `<text x="${W - 220}" y="14" fill="var(--muted)" font-size="9.5">Solid=Actual · Ring=Predicted</text>`;
+    svg.innerHTML = out;
+  }
+
+  // Weight Evolution R0..R5
+  {
+    const rounds = DATA.surrogate_history?.rounds || [];
+    const svg = document.getElementById("svg-weights");
+    const W = 560, H = 270, padL = 42, padR = 132, padT = 18, padB = 30;
+    const allW = rounds.flatMap(r => r.weight_mean);
+    const minW = Math.min(-1.3, ...allW), maxW = Math.max(2.7, ...allW);
+    const xMap = i => padL + (i / Math.max(1, rounds.length - 1)) * (W - padL - padR);
+    const yMap = v => padT + (1 - (v - minW) / (maxW - minW)) * (H - padT - padB);
+    const palette = ["#64748b", "#2563eb", "#16a34a", "#0891b2", "#d97706", "#dc2626", "#7c3aed", "#db2777", "#4f46e5", "#0d9488"];
+    let html = `<line x1="${padL}" y1="${yMap(0)}" x2="${W - padR}" y2="${yMap(0)}" stroke="var(--border-strong)" stroke-dasharray="4 3"/>`;
+    [-1, 0, 1, 2].forEach(v => {
+      html += `<text x="6" y="${yMap(v) + 3}" fill="var(--muted)" font-size="10">${v > 0 ? "+" : ""}${v}</text>`;
+    });
+    rounds.forEach((r, i) => {
+      html += `<text x="${xMap(i)}" y="${H - 8}" text-anchor="middle" fill="var(--muted)" font-size="10">R${r.round_num}</text>`;
+    });
+    FEAT_NAMES.forEach((name, j) => {
+      const pts = rounds.map((r, i) => `${xMap(i).toFixed(1)},${yMap(r.weight_mean[j]).toFixed(1)}`).join(" L ");
+      const lastVal = rounds[rounds.length - 1].weight_mean[j];
+      const ly = yMap(lastVal);
+      html += `<path class="svg-draw" style="--dash-len:700" d="M ${pts}" fill="none" stroke="${palette[j]}" stroke-width="2"/>`
+        + `<circle cx="${xMap(rounds.length - 1)}" cy="${ly}" r="3.2" fill="${palette[j]}"/>`;
+      if (Math.abs(lastVal) >= 0.25) {
+        html += `<text x="${W - padR + 6}" y="${ly + 3}" fill="${palette[j]}" font-size="9.5" font-weight="700">${esc(name.slice(0, 14))} (${lastVal >= 0 ? "+" : ""}${lastVal.toFixed(2)})</text>`;
+      }
+    });
+    svg.innerHTML = html;
+
+    const rLast = rounds[rounds.length - 1];
+    document.getElementById("weight-table-wrap").innerHTML =
+      `<table class="data-table"><thead><tr><th>Feature</th><th>Final w_MAP</th><th>&plusmn;1.96&sigma;</th><th>Learned Direction</th></tr></thead><tbody>`
+      + FEAT_NAMES.map((fn, j) => {
+          const w = rLast.weight_mean[j];
+          const se = Math.sqrt(Math.max(0, rLast.weight_cov[j][j]));
+          return `<tr><td class="mono">${esc(fn)}</td><td class="mono" style="color:${w >= 0 ? "var(--ok)" : "var(--err)"}">${w >= 0 ? "+" : ""}${w.toFixed(3)}</td><td class="mono muted">&plusmn;${(1.96 * se).toFixed(3)}</td><td style="font-size:0.78rem">${w >= 0.2 ? "Easier to solve" : w <= -0.2 ? "Harder to solve" : "Weak / uncertain"}</td></tr>`;
+        }).join("") + `</tbody></table>`;
+  }
+
+  // ACE Audit
+  {
+    const props = DATA.surrogate_history?.ace_proposals || [];
+    document.getElementById("ace-audit-list").innerHTML = props.map(pr => `
+      <div style="padding:0.55rem 0.7rem;border:1px solid var(--border);border-radius:8px;margin-bottom:0.45rem;font-size:0.81rem">
+        <div style="display:flex;justify-content:space-between;gap:0.5rem;align-items:center">
+          <span class="mono"><strong>R${pr.round_num}</strong> (${esc(pr.news_date)}) &middot; ${esc(pr.op)} <code>${esc(pr.id)}</code></span>
+          <span class="badge warn">${esc(pr.status)}</span>
+        </div>
+      </div>
+    `).join("");
+  }
+})();
+
+/* ===========================
+   VIEW 4: HELD-OUT PROOF
+=========================== */
+(function initEvalView() {
+  const ev = DATA.eval_results;
+  if (!ev) return;
+  const v0 = ev.arms.v0, st = ev.arms.static, v5 = ev.arms.v5;
+  document.getElementById("eval-kpis").innerHTML = `
+    <div class="card"><div class="muted" style="font-size:0.78rem">v0 (Uncalibrated Baseline)</div><div class="mono" style="font-size:1.35rem;font-weight:800">${(v0.in_band_share.mean * 100).toFixed(1)}% in [5, 6]</div><div class="muted mono" style="font-size:0.76rem">dist=${v0.mean_dist.mean.toFixed(3)} · Brier=${v0.brier.mean.toFixed(4)}</div></div>
+    <div class="card"><div class="muted" style="font-size:0.78rem">static (Hand-Written Target Prompt)</div><div class="mono" style="font-size:1.35rem;font-weight:800">${(st.in_band_share.mean * 100).toFixed(1)}% in [5, 6]</div><div class="muted mono" style="font-size:0.76rem">dist=${st.mean_dist.mean.toFixed(3)} · Brier=${st.brier.mean.toFixed(4)}</div></div>
+    <div class="card"><div class="muted" style="font-size:0.78rem">v5 (Learned Bayesian Surrogate)</div><div class="mono" style="font-size:1.35rem;font-weight:800;color:var(--ok)">${(v5.in_band_share.mean * 100).toFixed(1)}% in [5, 6]</div><div class="muted mono" style="font-size:0.76rem">dist=${v5.mean_dist.mean.toFixed(3)} · Brier=${v5.brier.mean.toFixed(4)}</div></div>
+  `;
+
+  // Forest Plot
+  {
+    const svg = document.getElementById("svg-forest");
+    const W = 560, H = 260, padL = 165, padR = 24;
+    const rows = [
+      { label: "In-Band Share · v0", m: v0.in_band_share.mean, ci: v0.in_band_share.ci95, min: 0, max: 1, col: "var(--muted)" },
+      { label: "In-Band Share · static", m: st.in_band_share.mean, ci: st.in_band_share.ci95, min: 0, max: 1, col: "var(--accent)" },
+      { label: "In-Band Share · v5", m: v5.in_band_share.mean, ci: v5.in_band_share.ci95, min: 0, max: 1, col: "var(--ok)" },
+      { label: "Brier Error · v0", m: v0.brier.mean, ci: v0.brier.ci95, min: 0, max: 0.35, col: "var(--muted)" },
+      { label: "Brier Error · v5", m: v5.brier.mean, ci: v5.brier.ci95, min: 0, max: 0.35, col: "var(--ok)" },
+      { label: "Mean Dist · v0", m: v0.mean_dist.mean, ci: v0.mean_dist.ci95, min: 0, max: 1.6, col: "var(--muted)" },
+      { label: "Mean Dist · v5", m: v5.mean_dist.mean, ci: v5.mean_dist.ci95, min: 0, max: 1.6, col: "var(--ok)" },
+    ];
+    svg.innerHTML = rows.map((r, i) => {
+      const y = 26 + i * 32;
+      const xMap = val => padL + ((val - r.min) / (r.max - r.min)) * (W - padL - padR - 60);
+      const x0 = xMap(r.ci[0]), x1 = xMap(r.ci[1]), xm = xMap(r.m);
+      return `
+        <text x="6" y="${y + 4}" fill="var(--ink)" font-size="10.5">${esc(r.label)}</text>
+        <line x1="${x0}" y1="${y}" x2="${x1}" y2="${y}" stroke="${r.col}" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="${xm}" cy="${y}" r="5" fill="${r.col}"/>
+        <text x="${W - 54}" y="${y + 4}" fill="var(--muted)" font-size="10">${r.m.toFixed(3)}</text>
+      `;
+    }).join("");
+
+    const d0 = ev.comparisons.v5_minus_v0;
+    const ds = ev.comparisons.v5_minus_static;
+    document.getElementById("eval-deltas-box").innerHTML = `
+      <table class="data-table"><thead><tr><th>Paired Difference (v5 minus baseline)</th><th>Share &Delta; (95% CI)</th><th>Dist &Delta;</th><th>Brier &Delta;</th></tr></thead><tbody>
+        <tr><td><strong>v5 &minus; v0</strong></td><td class="mono" style="color:var(--ok)">+${(d0.in_band_share_diff[0] * 100).toFixed(1)}pp [${(d0.in_band_share_diff[1] * 100).toFixed(1)}, +${(d0.in_band_share_diff[2] * 100).toFixed(1)}]</td><td class="mono">${d0.mean_dist_diff[0].toFixed(3)}</td><td class="mono" style="color:var(--ok)">${d0.brier_diff[0].toFixed(4)}</td></tr>
+        <tr><td><strong>v5 &minus; static</strong></td><td class="mono">${(ds.in_band_share_diff[0] * 100).toFixed(1)}pp [${(ds.in_band_share_diff[1] * 100).toFixed(1)}, +${(ds.in_band_share_diff[2] * 100).toFixed(1)}]</td><td class="mono">+${ds.mean_dist_diff[0].toFixed(3)}</td><td class="mono" style="color:var(--ok)">${ds.brier_diff[0].toFixed(4)}</td></tr>
+      </tbody></table>
+    `;
+  }
+
+  // Per-persona summary
+  document.getElementById("eval-persona-table").innerHTML = `
+    <table class="data-table"><thead><tr><th>Persona</th><th>v0 Mean Solved</th><th>static Mean</th><th>v5 Mean Solved</th><th>v5 In-Band</th></tr></thead><tbody>
+    ${PERSONA_ORDER.map(pk => `<tr>
+      <td class="mono">${esc(pk)}</td>
+      <td class="mono">${v0.per_persona[pk].mean_solved.toFixed(2)}/8</td>
+      <td class="mono">${st.per_persona[pk].mean_solved.toFixed(2)}/8</td>
+      <td class="mono" style="color:var(--ok);font-weight:700">${v5.per_persona[pk].mean_solved.toFixed(2)}/8</td>
+      <td class="mono">${(v5.per_persona[pk].in_band_share * 100).toFixed(1)}%</td>
+    </tr>`).join("")}
+    </tbody></table>
+  `;
+
+  // 18-cell matrix
+  const hCls = s => (s >= 5 && s <= 6 ? "heat-in" : Math.abs(s - 5.5) <= 1.6 ? "heat-near" : "heat-far");
+  let mHtml = `<table class="data-table"><thead><tr><th>Held-Out Date</th><th colspan="3">v0 (Sports / Ent / Curr)</th><th colspan="3">static (Sports / Ent / Curr)</th><th colspan="3">v5 Learned (Sports / Ent / Curr)</th></tr></thead><tbody>`;
+  ev.dates.forEach((dt, idx) => {
+    const d0 = v0.days[idx], ds = st.days[idx], d5 = v5.days[idx];
+    const cells = [d0, ds, d5].flatMap(d => PERSONA_ORDER.map(pk => {
+      const val = d.solved[pk];
+      return `<td><div class="heat-cell ${hCls(val)}">${val}/8</div></td>`;
+    })).join("");
+    mHtml += `<tr><td class="mono">${esc(dt)}</td>${cells}</tr>`;
+  });
+  mHtml += `</tbody></table>`;
+  document.getElementById("eval-matrix-wrap").innerHTML = mHtml;
+})();
+
+/* ===========================
+   VIEW 5: SYSTEM & AUDIT
+=========================== */
+(function initAuditView() {
+  const au = DATA.audit || {};
+  document.getElementById("audit-freeze-badge").textContent =
+    `Player Hash: ${(au.player_freeze_hash || "").slice(0, 14)}…`;
+
+  const dates = DATA.config_summary?.dates || {};
+  document.getElementById("audit-dates-bar").innerHTML = [
+    ["Eval (6 days)", dates.eval || []],
+    ["Dev (2 days)", dates.dev || []],
+    ["Train (5 days)", dates.train || []],
+    ["Final (3 days)", dates.final || []],
+  ].map(([lbl, list]) => `<span class="badge accent">${esc(lbl)}: ${esc(list.join(", "))}</span>`).join("");
+
+  const sp = au.spend || {};
+  const stages = [["5-Round Training", sp.train], ["6-Day Held-Out Eval", sp.eval], ["Final Generation", sp.final]];
+  document.getElementById("audit-spend-summary").innerHTML = `
+    <table class="data-table"><thead><tr><th>Phase</th><th>Calls (Live / Cached)</th><th>Input / Output Tok</th><th>Spend (USD)</th></tr></thead><tbody>
+    ${stages.map(([lbl, s]) => s && s.present ? `<tr>
+      <td>${esc(lbl)}</td>
+      <td class="mono">${s.total_calls} (${s.live_calls} / ${s.cache_hits})</td>
+      <td class="mono">${(s.input_tokens / 1000).toFixed(1)}k / ${(s.output_tokens / 1000).toFixed(1)}k</td>
+      <td class="mono">$${s.cost_usd.toFixed(4)}</td>
+    </tr>` : "").join("")}
+    </tbody></table>
+  `;
+
+  const perP = [];
+  Object.entries(sp.train_by_round || {}).forEach(([id, v]) => perP.push({ id, ...v }));
+  Object.entries(sp.final_by_puzzle || {}).forEach(([id, v]) => perP.push({ id, ...v }));
+  document.getElementById("audit-per-puzzle").innerHTML = `
+    <table class="data-table"><thead><tr><th>Puzzle</th><th>Date</th><th>Creator</th><th>Player (S / E / C)</th><th>Total</th></tr></thead><tbody>
+    ${perP.map(r => `<tr>
+      <td class="mono">${esc(r.id)}</td>
+      <td class="mono">${esc(r.date)}</td>
+      <td class="mono">${r.creator_calls}</td>
+      <td class="mono">${r.player_calls} (${r.player_by_persona?.sports_fan || 0}/${r.player_by_persona?.entertainment_fan || 0}/${r.player_by_persona?.current_affairs_fan || 0})</td>
+      <td class="mono"><strong>${r.total_calls}</strong></td>
+    </tr>`).join("")}
+    </tbody></table>
+  `;
+})();
+
+renderView1();
+</script>
+</body>
+</html>

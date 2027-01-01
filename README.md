@@ -45,5 +45,5 @@ uv run xword inspect deliverables/final-1.json
 - `deliverables/final-1.json`, `final-2.json`, `final-3.json`: Frozen-creator final crosswords with embedded 3-persona plays (all passing `assignment/check_puzzle.py`).
 - `deliverables/improvement_log.md`: Code-generated per-round calibration & trace summary from `runs/live-v1/`.
 - `deliverables/ONE_PAGE.md`: One-page engineering & experimental writeup grounded in logged artifacts.
-- `deliverables/play.html`: Standalone zero-server browser crossword player for the 3 final puzzles (generated via `python scripts/build_play_html.py`).
+- `deliverables/play.html`: Standalone zero-server Crossword Observatory for all 8 final & training puzzles, interactive math/MC simulator, learning trajectories, and held-out CIs (generated via `uv run xword showcase` or `python scripts/build_showcase.py`).
 - `docs/WALKTHROUGH_NOTES.md`: Technical defense sheet covering the Player harness, Bayesian surrogate, and two-stage MC optimizer.
